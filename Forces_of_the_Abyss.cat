@@ -302,6 +302,21 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Infernal Immolation, Support Caster</characteristic>
       </characteristics>
     </profile>
+    <profile name="Tortured Souls" id="b6de-9391-f573-8c66" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">6+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">6+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">1</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">1D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Large Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Explode, Pathfinder, Swarm</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Fatal Attraction" id="7e77-f028-7a06-6cd2" hidden="false">
@@ -317,7 +332,7 @@
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
       </costs>
       <infoLinks>
-        <infoLink name="Piercing (1)" id="7bfe-eae9-2c63-b524" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+        <infoLink name="Piercing (n)" id="7bfe-eae9-2c63-b524" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -368,12 +383,12 @@
         <entryLink name="Items" id="b27e-a042-42ef-a4b5" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Regenerate (6+)" id="2372-dfbc-2aea-3df4" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="2372-dfbc-2aea-3df4" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Crushing Strength (1)" id="1067-4194-a1e3-77f6" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="1067-4194-a1e3-77f6" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -412,7 +427,7 @@
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink id="9dcf-81a2-ff75-2d2e" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="9dcf-81a2-ff75-2d2e" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
@@ -448,7 +463,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Smash" id="dc8d-9a31-ac52-861f" hidden="false" targetId="68df-368d-fd73-8e4b" type="rule"/>
-        <infoLink name="Regenerate (6+)" id="1ec8-53bb-f1bf-3b25" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="1ec8-53bb-f1bf-3b25" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
@@ -557,7 +572,7 @@
       <infoLinks>
         <infoLink name="6th Sense" id="1242-58ec-dac5-19d9" hidden="false" targetId="fa8a-67fe-b077-d4f8" type="rule"/>
         <infoLink name="Cavalry" id="5056-660f-52c8-5249" hidden="false" targetId="8a34-74be-5d22-bf2e" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="2b30-8b34-7089-8435" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="2b30-8b34-7089-8435" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -825,7 +840,7 @@
           </modifiers>
         </infoLink>
         <infoLink name="Inspiring" id="e97d-6629-99f0-cfdd" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
-        <infoLink name="Regenerate (6+)" id="2e3e-4902-33d6-ce51" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="2e3e-4902-33d6-ce51" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
@@ -853,7 +868,7 @@
         <infoLink name="FURY" id="0d52-670d-4265-76da" hidden="false" targetId="5919-d269-777a-a572" type="profile"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Tortured Soul *" id="6291-7ed4-b334-fc83" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+    <selectionEntry name="Tortured Souls *" id="6291-7ed4-b334-fc83" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Grunt" id="f9d1-8753-ed4f-291d" hidden="false" primary="true" targetId="acf5-674c-f31b-80a2"/>
         <categoryLink name="Troop" id="f1ad-6077-9d0a-3ed4" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
@@ -870,8 +885,10 @@
         <entryLink name="Items" id="47ea-63db-71f0-7671" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
+        <infoLink name="Tortured Souls" id="5603-8d77-d652-dd35" hidden="false" targetId="b6de-9391-f573-8c66" type="profile"/>
         <infoLink name="Explode" id="642c-ee2f-4b9c-39d3" hidden="false" targetId="e9a5-bac6-5fb1-cb03" type="rule"/>
         <infoLink name="Pathfinder" id="c6f1-5fc7-425d-956f" hidden="false" targetId="d784-105b-8a37-5071" type="rule"/>
+        <infoLink name="Swarm" id="2890-9253-f6e9-7a7c" hidden="false" targetId="1025-9473-ccb9-71b5" type="rule"/>
       </infoLinks>
       <modifiers>
         <modifier field="ebe8-e91b-eb6e-5415" type="increment" value="1">
@@ -880,23 +897,6 @@
           </repeats>
         </modifier>
       </modifiers>
-      <profiles>
-        <profile name="Tortured Soul" id="b6de-9391-f573-8c66" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
-          <characteristics>
-            <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
-            <characteristic name="Me" typeId="2554-7056-7252-7cb0">6+</characteristic>
-            <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
-            <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
-            <characteristic name="Ne" typeId="945e-25f3-67f4-228d">6+</characteristic>
-            <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">1</characteristic>
-            <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
-            <characteristic name="Melee" typeId="01d6-153a-0767-f01e">1D8</characteristic>
-            <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
-            <characteristic name="Base" typeId="b790-5251-7057-2f74">Heavy Infantry</characteristic>
-            <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Explode, Pathfinder</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
     </selectionEntry>
     <selectionEntry name="Infernal Berserker *" id="f969-de91-77bb-d271" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
@@ -915,12 +915,12 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Infernal Berserker *" id="deb9-46d1-3c52-5252" hidden="false" targetId="9bf2-0d1f-5a4a-a2d7" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="3e69-a682-93b1-eb45" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="3e69-a682-93b1-eb45" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Regenerate (6+)" id="84b6-07d7-1cc9-91d5" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="84b6-07d7-1cc9-91d5" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>

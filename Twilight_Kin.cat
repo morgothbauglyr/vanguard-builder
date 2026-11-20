@@ -15,16 +15,15 @@
     <entryLink name="Shadow" id="b377-b96c-be3d-b7ed" collective="false" hidden="false" targetId="8334-76d9-80d5-b442" type="selectionEntry"/>
     <entryLink name="Butcher" id="7537-7a74-f040-622e" hidden="false" import="true" targetId="46fe-ec09-37c5-aa45" type="selectionEntry"/>
     <entryLink name="Ravager *" id="adb9-90c1-6927-01f9" hidden="false" import="true" targetId="efb2-f856-9e7c-11e8" type="selectionEntry"/>
-    <entryLink name="Leithguard Archer *" id="80df-d69d-b211-523c" hidden="false" targetId="97b6-1d59-6a1c-9dda" type="selectionEntry"/>
+    <entryLink name="Leithguard Arbalist *" id="80df-d69d-b211-523c" hidden="false" targetId="97b6-1d59-6a1c-9dda" type="selectionEntry"/>
     <entryLink name="Sorceress *" id="5e70-e0ba-530f-f326" collective="false" hidden="false" targetId="f78e-96e3-b99a-6284" type="selectionEntry"/>
     <entryLink name="Shadowhound" id="fe9d-2303-92f2-481b" hidden="false" import="true" targetId="84d0-e79f-f11f-677e" type="selectionEntry"/>
     <entryLink name="Executioner" id="587b-0c2c-9351-c7fb" collective="false" hidden="false" targetId="4588-7fd5-5276-3d63" type="selectionEntry"/>
     <entryLink name="Impaler" id="1406-191f-864a-123c" collective="false" hidden="false" targetId="2020-1dfb-0ceb-8f59" type="selectionEntry"/>
     <entryLink name="Blade Dancer" id="6fc2-2122-fab8-3f28" collective="false" hidden="false" targetId="2889-9be3-269f-f281" type="selectionEntry"/>
-    <entryLink name="Phantom" id="d301-2849-81bf-4356" hidden="false" import="true" targetId="6742-6719-e2c6-c54d" type="selectionEntry"/>
     <entryLink name="Citizen Levy" id="237a-fe95-a856-cc8e" collective="false" hidden="false" targetId="ab8e-9780-0b13-8ba1" type="selectionEntry"/>
     <entryLink name="Master Assassin *" id="ea5e-7a3c-2e2a-fb4a" hidden="false" import="true" targetId="45a6-1d38-52fa-f4f2" type="selectionEntry"/>
-    <entryLink name="Twilight Archer" id="ebe2-bb84-5a4d-759b" hidden="false" import="true" targetId="211e-43aa-8fae-e9b2" type="selectionEntry"/>
+    <entryLink name="Twilight Archer *" id="ebe2-bb84-5a4d-759b" hidden="false" import="true" targetId="211e-43aa-8fae-e9b2" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
     <profile name="Summon the Reaper" id="089c-7efb-115e-68d4" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
