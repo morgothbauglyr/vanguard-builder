@@ -435,6 +435,28 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Select one friendly GOBLIN model in 6&quot;. That model immediately activates, even if it has already activated this Round. After it&apos;s activation the model must make a Ne test, if it fails it is knocked down and fatigued. If it already was fatigued, it suffers 1 wound instead.</characteristic>
       </characteristics>
     </profile>
+    <profile name="CHOPPENATOR" id="e6da-55c0-2a6e-da07" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
+      <characteristics>
+        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
+        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">This model makes a qualifiying Charge.</characteristic>
+        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Gain 3 bonus dice for the Melee attack. Cannot be used in conjunction with the **+1 Die** Standard Power Use</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Mincer" id="ce30-3549-9fca-00ff" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">6+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">5</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">3</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Chariot</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bulky, Cumbersome, Devastating Charge (2), Implacable</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Inspiring ( Sneaks Only )" id="03ff-213e-65cd-5787" hidden="false">
@@ -493,7 +515,7 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
       </costs>
       <infoLinks>
-        <infoLink name="Dodgy Grenades" id="09dc-7523-6ed9-8b1f" hidden="false" targetId="b10f-503e-b796-7ccf" type="rule"/>
+        <infoLink name="Oops" id="09dc-7523-6ed9-8b1f" hidden="false" targetId="b10f-503e-b796-7ccf" type="rule"/>
         <infoLink name="Dodgy Grenades" id="1875-90cf-e977-6b3a" hidden="false" targetId="a03e-59ee-5e9f-782a" type="profile"/>
         <infoLink name="Dodgy Grenades" id="88c1-c7a6-0690-df0b" hidden="false" targetId="4009-bb1e-4247-21fa" type="profile"/>
       </infoLinks>
@@ -526,7 +548,7 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
       </costs>
       <infoLinks>
         <infoLink name="Mawpup Launcher" id="7764-b4c0-e166-df88" hidden="false" targetId="801c-572e-78e8-18c7" type="profile"/>
-        <infoLink name="Piercing (1)" id="785a-2c50-b25f-f0f5" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+        <infoLink name="Piercing (n)" id="785a-2c50-b25f-f0f5" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -536,7 +558,7 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
     </selectionEntry>
     <selectionEntry name="Trap" id="b650-452b-e4f2-a3ad" collective="false" hidden="false" import="true" type="upgrade">
       <infoLinks>
-        <infoLink name="Dastardly Traps" id="e0ac-5f63-8db2-ff62" hidden="false" targetId="9f49-0a59-4edd-79c2" type="profile"/>
+        <infoLink name="Trap" id="e0ac-5f63-8db2-ff62" hidden="false" targetId="9f49-0a59-4edd-79c2" type="profile"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Spidro Gigante *" id="c885-9d28-a7ff-16f0" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
@@ -555,7 +577,7 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
         <infoLink name="Spidro Gigante" id="b029-6704-c8f4-c0c6" hidden="false" targetId="0dc9-6095-46f2-9d33" type="profile"/>
         <infoLink name="Pathfinder" id="136b-b4be-638e-87b5" hidden="false" targetId="d784-105b-8a37-5071" type="rule"/>
         <infoLink name="Climber" id="e4ad-a3ea-94a4-edd4" hidden="false" targetId="5db9-a777-85c4-8055" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="2136-c697-def2-d84f" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="2136-c697-def2-d84f" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -626,7 +648,7 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
       </costs>
       <entryLinks>
         <entryLink name="Items" id="60fa-3745-25df-8f89" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
-        <entryLink name="Power Dice Red/Black" id="848f-efe6-a3c4-1199" hidden="false" import="true" targetId="5c3f-b3c5-55fe-5053" type="selectionEntry">
+        <entryLink name="Power Dice - (Red/Black)" id="848f-efe6-a3c4-1199" hidden="false" import="true" targetId="5c3f-b3c5-55fe-5053" type="selectionEntry">
           <constraints>
             <constraint id="2ccd-9d15-5e07-7847-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2"/>
             <constraint id="2ccd-9d15-5e07-7847-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
@@ -637,7 +659,7 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
         <infoLink name="Biggit" id="42b0-90ca-70dd-9cca" hidden="false" targetId="6f9f-6a10-8412-c26e" type="profile"/>
         <infoLink name="Sneaky" id="5da5-ebe2-18e1-0f27" hidden="false" targetId="e8ea-0d93-409b-b7ab" type="rule"/>
         <infoLink name="Inspiring" id="587f-0b84-6a7a-2b91" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="3886-8052-37d9-6737" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="3886-8052-37d9-6737" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -790,7 +812,7 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
       <infoLinks>
         <infoLink name="Luggit" id="04e6-4cc8-6325-b80e" hidden="false" targetId="9274-7f95-3605-9294" type="profile"/>
         <infoLink name="Sneaky" id="79f5-b762-3127-1984" hidden="false" targetId="e8ea-0d93-409b-b7ab" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="fa2f-d328-b31b-427f" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="fa2f-d328-b31b-427f" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -832,7 +854,7 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
         <infoLink name="Vicious" id="4303-3301-890e-2695" hidden="false" targetId="7ab6-3cc6-82ce-2437" type="rule"/>
         <infoLink name="Inspiring" id="48b6-e9c3-c82a-9aac" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
         <infoLink name="Pack Leader" id="825f-0263-b1e6-2983" hidden="false" targetId="5f0c-936a-2cf6-fb0b" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="9157-310b-f67e-2b1e" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="9157-310b-f67e-2b1e" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -964,7 +986,7 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
             <constraint id="28f2-64be-4649-453f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Dastardly Traps" id="300e-0eb3-800e-6db5" hidden="false" targetId="3b26-96e1-2ad1-d070" type="rule"/>
+            <infoLink name="Ability: Dastardly Traps" id="300e-0eb3-800e-6db5" hidden="false" targetId="3b26-96e1-2ad1-d070" type="rule"/>
           </infoLinks>
         </entryLink>
       </entryLinks>
@@ -1203,7 +1225,7 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
       </entryLinks>
       <infoLinks>
         <infoLink name="Shroom Wiz" id="257c-0fc1-e559-91c9" hidden="false" targetId="bfa4-3c78-266d-f9fc" type="profile"/>
-        <infoLink name="I CAN SEE TIME!" id="5798-3b41-dfe3-8123" hidden="false" targetId="8099-47ea-d06a-95f1" type="profile"/>
+        <infoLink name="I CAN SEE TIME! *" id="5798-3b41-dfe3-8123" hidden="false" targetId="8099-47ea-d06a-95f1" type="profile"/>
         <infoLink name="WHEEEE! *" id="7930-e631-4efe-e944" hidden="false" targetId="9e8d-812c-1615-8e1c" type="profile"/>
         <infoLink name="Inspiring" id="a314-0e05-1716-f580" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
       </infoLinks>
@@ -1225,6 +1247,31 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
       </constraints>
       <infoLinks>
         <infoLink name="FLEE!" id="e878-c152-9b23-338a" hidden="false" targetId="a03e-6bd5-70a6-fb38" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Mincer *" id="ad6c-5461-86bd-39c0" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Large" id="1507-1efe-96f1-1cdc" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
+        <categoryLink name="Support" id="bc5f-99c7-9876-ebfc" hidden="false" primary="false" targetId="c194-28e4-665e-319c"/>
+        <categoryLink name="Cannot have Mount" id="1f36-2ddc-e8ee-d874" hidden="false" primary="false" targetId="62e6-0d2d-51f7-6eef"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="40"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="9bfe-b0f6-30e2-3e05" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Mincer" id="a965-bfcf-05b1-d799" hidden="false" targetId="ce30-3549-9fca-00ff" type="profile"/>
+        <infoLink name="Bulky" id="6d93-d4e8-aba0-6cf8" hidden="false" targetId="85da-ec46-39b1-f215" type="rule"/>
+        <infoLink name="CHOPPENATOR" id="f672-d536-7724-9b3c" hidden="false" targetId="e6da-55c0-2a6e-da07" type="profile"/>
+        <infoLink name="Cumbersome" id="e923-4d50-0141-3292" hidden="false" targetId="6c53-a6c0-aa68-6dc7" type="rule"/>
+        <infoLink name="Devastating Charge (n)" id="5822-70e5-990b-f2ef" hidden="false" targetId="7fb9-65c2-b83b-92a6" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(2"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Implacable" id="2edf-3a27-7554-294a" hidden="false" targetId="afa2-2e2c-3747-941a" type="rule"/>
       </infoLinks>
     </selectionEntry>
   </sharedSelectionEntries>
