@@ -15,9 +15,6 @@
     <entryLink name="Rhor Marksman" id="a2c6-87eb-6430-b1d6" collective="false" hidden="false" targetId="ab53-aa0d-2967-6d16" type="selectionEntry"/>
     <entryLink name="Halfling Brave" id="4723-bad5-7bdb-001e" collective="false" hidden="false" targetId="6c78-1eb6-c104-a3c2" type="selectionEntry"/>
   </entryLinks>
-  <infoLinks>
-    <infoLink name="IN RHOR&apos;S NAME! (2)" id="bcb5-bd03-e1ab-f55d" hidden="false" targetId="2619-2b58-6d58-4add" type="rule"/>
-  </infoLinks>
   <sharedProfiles>
     <profile name="IN RHOR’S NAME!" id="a8d4-189f-8bf5-4ba9" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
       <characteristics>
@@ -168,25 +165,15 @@ This ability may be used more than once per Round.</characteristic>
 game only, and does count towards the Warband limit for making Fallback checks.</characteristic>
       </characteristics>
     </profile>
+    <profile name="IN RHOR&apos;S NAME" id="ec91-6352-602c-2b28" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
+      <characteristics>
+        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
+        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">A friendly Human or Halfling model makes an Armour roll.</characteristic>
+        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">HUMAN models re-roll any dice which failed to save a wound being caused. In addition, remove any Fatigue counter the model has on it. 
+HALFLING models that are killed by a Melee attack can make a Nerve test, even if they were Knocked-down to try and get Down But Not Out result. If the model survives, place a Fatigue counter on and leave it Standing (is not Knocked-down). You may use this ability may be used more than once per Round.</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
-  <sharedRules>
-    <rule name="IN RHOR&apos;S NAME! (2)" id="2619-2b58-6d58-4add" hidden="false">
-      <description>Use this ability when a friendly Human or Halfling model makes an Armour roll. HUMAN models re-roll any dice which failed to save a wound being caused. In addition, remove any Fatigue counter the model has on it. HALFLING models that are killed by a Melee attack can make a Nerve test, even if they were Knocked-down to try and get Down But Not Out result. If the model survives, place a Fatigue counter on and leave it Standing (is not Knocked-down). You may use this ability may be used more than once per Round.</description>
-    </rule>
-    <rule name="Spell - Celestial Screen" id="c5cf-5b6d-017c-46e9" hidden="false">
-      <description>Target a friendly model within range, even if they are Engaged. The model receives a +1 Ar bonus until the end of the Round (i.e. 6+ becomes 5+) to a maximum of 2+.</description>
-    </rule>
-    <rule name="Weapon - Halberd" id="c781-cc2c-a8be-2851" hidden="false">
-      <description>The model has the Crushing Strength (1) and Vicious special rules when making a free Melee attack after a qualifying charge. In addition, enemy models that have the Cavalry special rule, do not get the +1 to-hit bonus for attacking this model in its front arc in Melee.</description>
-    </rule>
-    <rule name="THE BINDING (1)" id="82e5-eb2b-e91a-4383" hidden="false">
-      <description>Spend the Power when taking a Fatigue action on this model and recover 1 wound this model has previously suffered. Can be used with a Forced Fatigue action by spending the Power for both. Note the effect of this ability is in addition to the Fatigue action being taken, not as replacement for it.</description>
-    </rule>
-    <rule name="UNLEASH THE DOGS OF WAR (3)" id="7591-ccf1-c5b2-d254" hidden="false">
-      <description>Use this ability when this model activates to place a new House Guard model anywhere within 3” of the House Guard Captain (and more than 1” from any enemy models). Mark the new model as Activated. The new model is now a
-member of the warband for the duration of the current game only, and does count towards the warband limit for making Fallback checks.</description>
-    </rule>
-  </sharedRules>
   <sharedSelectionEntries>
     <selectionEntry name="Celestial Screen" id="dd1c-5ff2-e105-2c2d" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
@@ -222,6 +209,9 @@ member of the warband for the duration of the current game only, and does count 
         <constraint id="3367-90bf-b222-4809-min" field="selections" includeChildSelections="true" scope="roster" shared="true" type="min" value="1"/>
         <constraint id="3367-90bf-b222-4809-max" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
       </constraints>
+      <infoLinks>
+        <infoLink name="IN RHOR&apos;S NAME" id="1d98-9145-9069-aea6" hidden="false" targetId="ec91-6352-602c-2b28" type="profile"/>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry name="Rhor Marksman" id="ab53-aa0d-2967-6d16" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -395,7 +385,7 @@ member of the warband for the duration of the current game only, and does count 
       </entryLinks>
       <infoLinks>
         <infoLink name="Household Knight" id="531f-4dab-65b3-2d21" hidden="false" targetId="3476-db52-4b62-3c1f" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="73e6-bd79-da11-169a" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="73e6-bd79-da11-169a" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -479,7 +469,7 @@ member of the warband for the duration of the current game only, and does count 
         <infoLink name="House Guard Captain" id="6511-d407-61aa-c981" hidden="false" targetId="2157-5415-95f5-cb96" type="profile"/>
         <infoLink name="Headstrong" id="6e24-7b18-b89f-ae55" hidden="false" targetId="895c-93e1-e820-84d0" type="rule"/>
         <infoLink name="Inspiring" id="8f27-320b-f0e3-960f" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="531e-a844-1cad-6fb1" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="531e-a844-1cad-6fb1" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>

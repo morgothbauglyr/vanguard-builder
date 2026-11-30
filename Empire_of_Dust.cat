@@ -18,6 +18,7 @@
     <entryLink name="High priest" id="fc79-894d-fcef-854e" collective="false" hidden="false" targetId="8acc-af11-5460-356d" type="selectionEntry"/>
     <entryLink name="Tomb Scorpion *" id="d6a9-9997-3b59-ee6a" hidden="false" import="true" targetId="afc2-392e-3234-31a7" type="selectionEntry"/>
     <entryLink name="Vulture *" id="86d8-b30f-81e8-1de9" hidden="false" import="true" targetId="caf6-d32c-62cb-7920" type="selectionEntry"/>
+    <entryLink name="Revenant Chariot *" id="57f7-b41e-b39c-2da0" hidden="false" import="true" targetId="8595-ed05-1e10-f14a" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
     <profile name="ATTACK FROM BELOW" id="1e28-b689-4ab6-29ed" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
@@ -121,7 +122,7 @@
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">4</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
         <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
-        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">4-</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">4+</characteristic>
         <characteristic name="Ne" typeId="945e-25f3-67f4-228d">6+</characteristic>
         <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
         <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
@@ -249,6 +250,21 @@ In addition the target’s Sp stat is halved (rounding down) and it may not use 
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Fly</characteristic>
       </characteristics>
     </profile>
+    <profile name="Revenant Chariot" id="3a52-5721-c613-cc3c" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">5+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">4+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">6+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">4</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">3</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">4D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">2D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Chariot</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bulky, Cumbersome, Devastating Charge (1), Implacable</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Entomb" id="f132-80e5-8a95-bcb6" hidden="false">
@@ -347,7 +363,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
           </modifiers>
         </infoLink>
         <infoLink name="Inspiring" id="4ccf-93e0-ea57-08de" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
-        <infoLink name="Regenerate (6+)" id="4f2b-62e4-4561-d9d1" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="4f2b-62e4-4561-d9d1" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
@@ -383,12 +399,12 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
       </entryLinks>
       <infoLinks>
         <infoLink name="Mummy" id="2d25-4d51-90b4-8dee" hidden="false" targetId="623e-72a7-d906-89aa" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="d270-4260-49a8-3300" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="d270-4260-49a8-3300" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Regenerate (6+)" id="a21b-d287-8aa3-a52b" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="a21b-d287-8aa3-a52b" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
@@ -562,7 +578,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
       </entryLinks>
       <infoLinks>
         <infoLink name="Revenant champion" id="1782-e55a-66aa-fc43" hidden="false" targetId="3500-e2a2-0d52-855d" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="5a2b-c62b-1699-df47" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="5a2b-c62b-1699-df47" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -597,7 +613,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
       </entryLinks>
       <infoLinks>
         <infoLink name="Sand wraith" id="19ca-aa54-9dca-6871" hidden="false" targetId="6528-b20f-1f79-3a99" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="f433-3b32-bda3-5e99" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="f433-3b32-bda3-5e99" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -724,7 +740,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         <constraint id="0688-6d64-89ed-2b38" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="24"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="17"/>
       </costs>
       <infoLinks>
         <infoLink name="Vulture" id="1d57-23b8-f409-e89d" hidden="false" targetId="3aa5-7f5d-0dca-465b" type="profile"/>
@@ -733,6 +749,41 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
       </infoLinks>
       <modifiers>
         <modifier field="0688-6d64-89ed-2b38" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Revenant Chariot *" id="8595-ed05-1e10-f14a" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Large" id="6960-cd55-a824-ad50" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
+        <categoryLink name="Support" id="59f2-a71d-5f00-3d8f" hidden="false" primary="false" targetId="c194-28e4-665e-319c"/>
+        <categoryLink name="Cannot have Mount" id="882a-e248-e4aa-c984" hidden="false" primary="false" targetId="62e6-0d2d-51f7-6eef"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="df41-5c6d-7738-e02c" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="45"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="3adc-eaf5-dddc-5e3e" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name="Bow" id="9019-8ac9-7b30-9c33" hidden="false" import="true" targetId="7487-3e07-b4f1-eda5" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Bulky" id="537f-f881-3d67-672a" hidden="false" publicationId="4a94-de20-b936-ea2d" targetId="85da-ec46-39b1-f215" type="rule"/>
+        <infoLink name="Revenant Chariot" id="8c25-6f4d-4872-ed70" hidden="false" targetId="3a52-5721-c613-cc3c" type="profile"/>
+        <infoLink name="Cumbersome" id="709f-001b-dda5-8268" hidden="false" targetId="6c53-a6c0-aa68-6dc7" type="rule"/>
+        <infoLink name="Devastating Charge (n)" id="fd43-1fdb-0730-642e" hidden="false" targetId="7fb9-65c2-b83b-92a6" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Implacable" id="a0bf-e5d0-b811-0ab7" hidden="false" targetId="afa2-2e2c-3747-941a" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="df41-5c6d-7738-e02c" type="increment" value="1">
           <repeats>
             <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
           </repeats>

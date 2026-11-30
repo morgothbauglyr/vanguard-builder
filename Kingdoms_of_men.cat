@@ -344,9 +344,6 @@
     </profile>
   </sharedProfiles>
   <sharedRules>
-    <rule name="Devastating Charge" id="7fb9-65c2-b83b-92a6" hidden="false">
-      <description>This model gain Crushing Strength (2) for any free Melee action it gets following a qualifying Charge action.</description>
-    </rule>
     <rule name="Master of Magic" id="a1a9-27ee-64a9-c78e" hidden="false">
       <description>This model allows the re-rolling of an additional Power Dice when Rolling for Power.</description>
     </rule>
@@ -568,7 +565,11 @@
           </modifiers>
         </infoLink>
         <infoLink name="Smash" id="d1e0-c404-0a08-396b" hidden="false" targetId="68df-368d-fd73-8e4b" type="rule"/>
-        <infoLink name="Devastating Charge" id="54ec-e470-7af8-b9d4" hidden="false" targetId="7fb9-65c2-b83b-92a6" type="rule"/>
+        <infoLink name="Devastating Charge (n)" id="54ec-e470-7af8-b9d4" hidden="false" targetId="7fb9-65c2-b83b-92a6" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(2"/>
+          </modifiers>
+        </infoLink>
         <infoLink name="Headstrong" id="b847-ef59-1365-79a5" hidden="false" targetId="895c-93e1-e820-84d0" type="rule"/>
       </infoLinks>
       <modifiers>
@@ -668,7 +669,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Foot Guard" id="047e-fdb1-ef81-142a" hidden="false" targetId="ddbb-5787-711b-be01" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="5369-1bf1-8468-f4e8" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="5369-1bf1-8468-f4e8" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -789,7 +790,7 @@
         <infoLink name="Headstrong" id="c3ba-233d-bea1-c1f1" hidden="false" targetId="895c-93e1-e820-84d0" type="rule"/>
         <infoLink name="Cavalry" id="4634-e2d8-de98-44c3" hidden="false" targetId="8a34-74be-5d22-bf2e" type="rule"/>
         <infoLink name="Smash" id="90b0-bd02-2976-fa90" hidden="false" targetId="68df-368d-fd73-8e4b" type="rule"/>
-        <infoLink name="Devastating Charge" id="2854-ebd1-d42d-31ce" hidden="false" targetId="7fb9-65c2-b83b-92a6" type="rule"/>
+        <infoLink name="Devastating Charge (n)" id="2854-ebd1-d42d-31ce" hidden="false" targetId="7fb9-65c2-b83b-92a6" type="rule"/>
       </infoLinks>
       <modifiers>
         <modifier field="ce3a-69c6-f0c5-cae3" type="increment" value="1">
@@ -823,7 +824,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Leader of Men" id="f7a4-70e6-dd7a-679f" hidden="false" targetId="f923-b31f-7c41-d31f" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="daa3-ce60-0b80-fcd1" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="daa3-ce60-0b80-fcd1" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -885,7 +886,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Ogre Warrior" id="2cf0-8d2a-2607-7582" hidden="false" targetId="0098-f0c0-d012-70e1" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="64e5-65fd-4a39-908c" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="64e5-65fd-4a39-908c" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>

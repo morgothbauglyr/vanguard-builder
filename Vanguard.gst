@@ -1880,6 +1880,17 @@ player.</description>
     <rule name="Ability Attack" id="fbf1-70df-effd-cc1b" hidden="false">
       <description>This attack can only be used with the corresponding ability</description>
     </rule>
+    <rule name="Devastating Charge (n)" id="7fb9-65c2-b83b-92a6" hidden="false">
+      <description>This model gain Crushing Strength (n) for any free Melee action it gets following a qualifying Charge action.</description>
+      <alias>Devastating Charge</alias>
+      <alias>Devastating Charge (n)</alias>
+      <alias>Devastating Charge (1)</alias>
+      <alias>Devastating Charge (2)</alias>
+      <alias>Devastating Charge (3)</alias>
+    </rule>
+    <rule name="Bulky" id="85da-ec46-39b1-f215" hidden="false">
+      <description>This model cannot enter difficult terrain</description>
+    </rule>
   </sharedRules>
   <sharedSelectionEntries>
     <selectionEntry name="Spear" id="da36-7b90-c7e5-26c1" collective="false" displayGroup="Equipment" hidden="false" import="true" type="upgrade">
