@@ -758,7 +758,6 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
     <selectionEntry name="Revenant Chariot *" id="8595-ed05-1e10-f14a" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Large" id="6960-cd55-a824-ad50" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
-        <categoryLink name="Support" id="59f2-a71d-5f00-3d8f" hidden="false" primary="false" targetId="c194-28e4-665e-319c"/>
         <categoryLink name="Cannot have Mount" id="882a-e248-e4aa-c984" hidden="false" primary="false" targetId="62e6-0d2d-51f7-6eef"/>
       </categoryLinks>
       <constraints>
