@@ -22,8 +22,9 @@
     <entryLink name="Ghost" id="05d2-ab37-62bc-0b96" collective="false" hidden="false" targetId="9e5a-52fa-5fd8-2058" type="selectionEntry"/>
     <entryLink name="Goreblight" id="d885-527b-75b5-2e4f" collective="false" hidden="false" targetId="a6bb-2a98-d71a-ac42" type="selectionEntry"/>
     <entryLink name="Haunting Spirits *" id="43f3-d100-6744-05a4" hidden="false" import="true" targetId="ffcd-65e9-8d99-a929" type="selectionEntry"/>
-    <entryLink name="Banshee *" id="0152-817e-d403-0ba6" hidden="false" import="true" targetId="7bee-f4be-3a13-92dc" type="selectionEntry"/>
+    <entryLink name="Wailing Banshee *" id="0152-817e-d403-0ba6" hidden="false" import="true" targetId="7bee-f4be-3a13-92dc" type="selectionEntry"/>
     <entryLink name="Ghast *" id="13e2-5ac1-7b89-2c52" hidden="false" import="true" targetId="d298-3552-1509-f39c" type="selectionEntry"/>
+    <entryLink name="Wraithlord" id="2c50-1003-abb5-6b30" hidden="false" import="true" targetId="a999-a1ea-6960-ac9c" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
     <profile name="Ectoplasmic Blast" id="663f-70cd-9287-36a7" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -433,7 +434,7 @@
 Once the warband is broken however, all UNDEAD models that are reduced to zero (or fewer) wounds, automatically get a Too Much Damage result.</description>
     </rule>
     <rule name="Shallow Graves (short)" id="c2dd-c89e-2c7d-b490" hidden="false">
-      <description>, </description>
+      <description>,</description>
     </rule>
     <rule name="Chilling Presence" id="77cc-7ee8-a477-8446" hidden="false">
       <description>When an enemy model activates within  3&quot; of this model, it must make a Fallback! check, as though its warband were broken, before it makes any actions or uses abilities.</description>
@@ -591,7 +592,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
       </entryLinks>
       <infoLinks>
         <infoLink name="Barrow Wight" id="ac0b-1697-c005-073a" hidden="false" targetId="a0cc-fe04-4e83-5ffc" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="3197-569a-b9cc-4ec6" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="3197-569a-b9cc-4ec6" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -665,7 +666,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
             <constraint id="7119-2df3-ab5e-2ba1" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Power Cost (2)" id="d035-60c2-4758-b21d" hidden="false" targetId="520b-88f6-e24c-081b" type="rule"/>
+            <infoLink name="Power Cost (n)" id="d035-60c2-4758-b21d" hidden="false" targetId="520b-88f6-e24c-081b" type="rule"/>
           </infoLinks>
         </entryLink>
       </entryLinks>
@@ -733,7 +734,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
       <infoLinks>
         <infoLink name="Goreblight" id="6fee-ecf3-7c98-f2ef" hidden="false" targetId="602d-548f-aa2f-2ce5" type="profile"/>
         <infoLink name="Steady" id="f334-69b0-b7cc-0c56" hidden="false" targetId="b26e-9018-2d56-fa19" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="d729-8220-d0e8-c5fe" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="d729-8220-d0e8-c5fe" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -891,7 +892,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
       </entryLinks>
       <infoLinks>
         <infoLink name="Soul Reaver" id="179d-d4b4-f93a-1b08" hidden="false" targetId="9840-e5a6-02ad-67c5" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="dec3-3624-907c-7850" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="dec3-3624-907c-7850" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -933,7 +934,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
       <infoLinks>
         <infoLink name="Vampire" id="b09e-3cb6-69e7-403c" hidden="false" targetId="812c-bccd-9a5b-8037" type="profile"/>
         <infoLink name="Fly" id="4384-fd4a-a2dd-818f" hidden="false" targetId="5f24-221a-0b9f-3b93" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="ee3f-855b-13a3-f2ee" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="ee3f-855b-13a3-f2ee" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -1035,7 +1036,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
       <infoLinks>
         <infoLink name="Wraith" id="7a93-0718-a782-2fee" hidden="false" targetId="3f70-056d-ef98-a941" type="profile"/>
         <infoLink name="Fly" id="9768-52dd-c787-2677" hidden="false" targetId="5f24-221a-0b9f-3b93" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="6766-8044-5b75-432f" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="6766-8044-5b75-432f" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -1216,6 +1217,53 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
           </characteristics>
         </profile>
       </profiles>
+    </selectionEntry>
+    <selectionEntry name="Wraithlord *" id="a999-a1ea-6960-ac9c" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Command" id="938a-3743-f79a-a4dd" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
+        <categoryLink name="Undead" id="6d09-e4e7-13c1-9315" hidden="false" primary="false" targetId="c2fc-83d5-89a9-568a"/>
+        <categoryLink name="Model" id="83bc-76dd-d0a4-5e7d" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Has Crushing Strength" id="3ba9-f4d2-27f2-b7ee" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="43"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="0acf-dc1e-4dbf-5de5" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Crushing Strength (n)" id="a132-9310-1d35-2c72" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Fly" id="d757-b923-7d12-7e53" hidden="false" targetId="5f24-221a-0b9f-3b93" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Wraithlord" id="058c-73ee-5340-10bf" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+          <characteristics>
+            <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+            <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
+            <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
+            <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">3+</characteristic>
+            <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
+            <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">3</characteristic>
+            <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+            <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
+            <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
+            <characteristic name="Base" typeId="b790-5251-7057-2f74">Heavy Infantry</characteristic>
+            <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (1), Fly</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry name="Power Dice - (White/Orange)" id="6b5f-6c8a-4220-75fc" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="bc93-d2d8-dfd6-32a3-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="bc93-d2d8-dfd6-32a3-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
