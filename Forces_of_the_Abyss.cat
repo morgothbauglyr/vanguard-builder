@@ -17,9 +17,10 @@
     <entryLink name="Succubus Lurker" id="8801-36fe-2667-38ee" hidden="false" import="true" targetId="afc3-1423-01ff-3766" type="selectionEntry"/>
     <entryLink name="Tormentor" id="7493-e9d5-079e-f1d0" hidden="false" import="true" targetId="bb72-18af-1888-cf66" type="selectionEntry"/>
     <entryLink name="Faction Abilities" id="3313-110e-0507-2e65" hidden="false" import="true" targetId="2859-59a2-3fde-166d" type="selectionEntry"/>
-    <entryLink name="Tortured Soul *" id="ba98-0f21-1828-b8da" hidden="false" import="true" targetId="6291-7ed4-b334-fc83" type="selectionEntry"/>
+    <entryLink name="Tortured Souls *" id="ba98-0f21-1828-b8da" hidden="false" import="true" targetId="6291-7ed4-b334-fc83" type="selectionEntry"/>
     <entryLink name="Infernal Berserker *" id="a9e2-c431-46a0-75dd" hidden="false" import="true" targetId="f969-de91-77bb-d271" type="selectionEntry"/>
     <entryLink name="Efreet *" id="1120-693e-d250-5fb9" hidden="false" import="true" targetId="a6ee-de02-7dec-06df" type="selectionEntry"/>
+    <entryLink name="Nagarri" id="dae8-170e-6ad1-0fe4" hidden="false" import="true" targetId="6084-f013-1032-8c01" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
     <profile name="Abyssal Guard" id="da9e-96bd-fb77-08d4" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
@@ -315,6 +316,21 @@
         <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
         <characteristic name="Base" typeId="b790-5251-7057-2f74">Large Infantry</characteristic>
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Explode, Pathfinder, Swarm</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Nagarri" id="9f59-6c37-c232-038c" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">4</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">4</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">4D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Chariot</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Cavalry, Crushing Strength (2), Devastating Charge (1), Pathfinder</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -964,6 +980,34 @@
           </repeats>
         </modifier>
       </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Nagarri *" id="6084-f013-1032-8c01" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Large" id="6c44-fdbd-d007-44c0" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
+        <categoryLink name="Has Crushing Strength" id="b5b0-9c34-36fe-79ec" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
+        <categoryLink name="Cavalry" id="4c66-2f56-bb70-b6aa" hidden="false" primary="false" targetId="f0be-5450-0ab7-43f6"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="40"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="9ee7-c59e-a577-8e01" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Nagarri" id="177e-ce3b-d27e-6840" hidden="false" targetId="9f59-6c37-c232-038c" type="profile"/>
+        <infoLink name="Crushing Strength (n)" id="5858-c9b3-d2aa-3ed0" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(2"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Devastating Charge (n)" id="5a5d-656b-3f3d-bdb5" hidden="false" targetId="7fb9-65c2-b83b-92a6" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Pathfinder" id="cea2-95d3-5276-5923" hidden="false" targetId="d784-105b-8a37-5071" type="rule"/>
+        <infoLink name="Cavalry" id="473f-7d1a-270a-389d" hidden="false" targetId="8a34-74be-5d22-bf2e" type="rule"/>
+      </infoLinks>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

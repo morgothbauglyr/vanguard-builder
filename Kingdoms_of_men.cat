@@ -513,7 +513,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Ballista *" id="f65c-ee6f-660c-a9bc" hidden="false" import="true" type="model">
+    <selectionEntry name="Ballista *" id="f65c-ee6f-660c-a9bc" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Large" id="609b-9582-4656-ec77" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
         <categoryLink name="Machine" id="d53a-7be1-e327-8e5d" hidden="false" primary="false" targetId="f2ce-7a17-00cb-6f89"/>

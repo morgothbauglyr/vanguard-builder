@@ -24,6 +24,7 @@
     <entryLink name="Faction Abilities" id="20e0-f549-aaf4-c6da" hidden="false" import="true" targetId="9031-a02a-72ee-2c94" type="selectionEntry"/>
     <entryLink name="Blaggit" id="d1be-7c4f-b891-7cf8" hidden="false" import="true" targetId="ba79-c641-953d-57ca" type="selectionEntry"/>
     <entryLink name="Mawpup Launcher" id="b639-7089-bef4-a849" hidden="false" import="true" targetId="93ea-291e-3728-4920" type="selectionEntry"/>
+    <entryLink name="Mincer *" id="2079-12c1-b5ea-501c" hidden="false" import="true" targetId="ad6c-5461-86bd-39c0" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
     <profile name="Spidro Gigante" id="0dc9-6095-46f2-9d33" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
@@ -1249,7 +1250,7 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
         <infoLink name="FLEE!" id="e878-c152-9b23-338a" hidden="false" targetId="a03e-6bd5-70a6-fb38" type="profile"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Mincer *" id="ad6c-5461-86bd-39c0" hidden="false" import="true" type="model">
+    <selectionEntry name="Mincer *" id="ad6c-5461-86bd-39c0" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Large" id="1507-1efe-96f1-1cdc" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
         <categoryLink name="Support" id="bc5f-99c7-9876-ebfc" hidden="false" primary="false" targetId="c194-28e4-665e-319c"/>
