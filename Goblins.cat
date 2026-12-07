@@ -440,7 +440,8 @@ Dogdy Grenades Range 6”, Piercing (X), Area Effect (2” / 1D8 / Piercing (X))
       <characteristics>
         <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
         <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">This model makes a qualifiying Charge.</characteristic>
-        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Gain 3 bonus dice for the Melee attack. Cannot be used in conjunction with the **+1 Die** Standard Power Use</characteristic>
+        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Gain 3 bonus dice for the Melee attack. Cannot be used in conjunction with the **+1 Die** Standard Power Use.
+Additionally rolls of 7 and 8 count as exploding dice.</characteristic>
       </characteristics>
     </profile>
     <profile name="Mincer" id="ce30-3549-9fca-00ff" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">

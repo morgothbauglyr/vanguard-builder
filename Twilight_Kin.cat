@@ -24,7 +24,7 @@
     <entryLink name="Citizen Levy" id="237a-fe95-a856-cc8e" collective="false" hidden="false" targetId="ab8e-9780-0b13-8ba1" type="selectionEntry"/>
     <entryLink name="Master Assassin *" id="ea5e-7a3c-2e2a-fb4a" hidden="false" import="true" targetId="45a6-1d38-52fa-f4f2" type="selectionEntry"/>
     <entryLink name="Twilight Archer *" id="ebe2-bb84-5a4d-759b" hidden="false" import="true" targetId="211e-43aa-8fae-e9b2" type="selectionEntry"/>
-    <entryLink name="Void Skiff" id="ddff-ebe0-2899-1e60" hidden="false" import="true" targetId="a590-716a-c03f-1b73" type="selectionEntry"/>
+    <entryLink name="Void Skiff *" id="ddff-ebe0-2899-1e60" hidden="false" import="true" targetId="a590-716a-c03f-1b73" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
     <profile name="Summon the Reaper" id="089c-7efb-115e-68d4" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -911,7 +911,7 @@ of 1 or 2, the Reaper is removed from play.</description>
         <categoryLink name="Cannot have Mount" id="1d3a-c6af-0c7c-7380" hidden="false" primary="false" targetId="62e6-0d2d-51f7-6eef"/>
       </categoryLinks>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="40"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="43"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="ce12-5545-cbe0-57e3" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>

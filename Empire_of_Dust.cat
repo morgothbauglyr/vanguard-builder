@@ -102,7 +102,7 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac"/>
       </characteristics>
     </profile>
-    <profile name="Enslaved guardian" id="3928-c0e3-fe2e-a3fb" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Tomb guardian" id="3928-c0e3-fe2e-a3fb" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">5</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
@@ -447,7 +447,8 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Enslaved guardian" id="2a74-92c8-6ef8-8d23" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Tomb guardian" id="2a74-92c8-6ef8-8d23" collective="false" hidden="false" import="true" type="model">
+      <comment>renamed from enslaved</comment>
       <categoryLinks>
         <categoryLink name="Large" id="8272-cf6e-f936-8838" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
         <categoryLink name="Has Crushing Strength" id="3685-5b87-5cfc-1c28" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
@@ -764,7 +765,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         <constraint id="df41-5c6d-7738-e02c" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="45"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="39"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="3adc-eaf5-dddc-5e3e" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>

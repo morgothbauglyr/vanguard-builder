@@ -20,7 +20,7 @@
     <entryLink name="Tortured Souls *" id="ba98-0f21-1828-b8da" hidden="false" import="true" targetId="6291-7ed4-b334-fc83" type="selectionEntry"/>
     <entryLink name="Infernal Berserker *" id="a9e2-c431-46a0-75dd" hidden="false" import="true" targetId="f969-de91-77bb-d271" type="selectionEntry"/>
     <entryLink name="Efreet *" id="1120-693e-d250-5fb9" hidden="false" import="true" targetId="a6ee-de02-7dec-06df" type="selectionEntry"/>
-    <entryLink name="Nagarri" id="dae8-170e-6ad1-0fe4" hidden="false" import="true" targetId="6084-f013-1032-8c01" type="selectionEntry"/>
+    <entryLink name="Nagarri *" id="dae8-170e-6ad1-0fe4" hidden="false" import="true" targetId="6084-f013-1032-8c01" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
     <profile name="Abyssal Guard" id="da9e-96bd-fb77-08d4" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
@@ -988,7 +988,7 @@
         <categoryLink name="Cavalry" id="4c66-2f56-bb70-b6aa" hidden="false" primary="false" targetId="f0be-5450-0ab7-43f6"/>
       </categoryLinks>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="40"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="42"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="9ee7-c59e-a577-8e01" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
