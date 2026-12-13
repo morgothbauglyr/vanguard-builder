@@ -286,7 +286,7 @@
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
       </costs>
       <infoLinks>
-        <infoLink name="Piercing (1)" id="9dd1-51e6-73ff-4291" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+        <infoLink name="Piercing (n)" id="9dd1-51e6-73ff-4291" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -440,7 +440,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Stealthy" id="fb14-a58d-a662-ab9d" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="b93d-bff6-0573-0a9f" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="b93d-bff6-0573-0a9f" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -518,7 +518,7 @@
         <infoLink name="Shadowhound" id="fca2-e070-69b2-2761" hidden="false" targetId="bcbe-9f2b-1e67-295b" type="profile"/>
         <infoLink name="Stealthy" id="a529-1ed7-6943-2156" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
         <infoLink name="Bloodlust" id="be61-54aa-f934-a969" hidden="false" targetId="4298-bc07-8bde-44db" type="rule"/>
-        <infoLink name="Regenerate (6+)" id="09ae-9737-40eb-b511" hidden="false" targetId="2314-80d9-833b-9841" type="rule"/>
+        <infoLink name="Regenerate (n+)" id="09ae-9737-40eb-b511" hidden="false" targetId="2314-80d9-833b-9841" type="rule"/>
       </infoLinks>
       <modifiers>
         <modifier field="2fc6-abfc-4307-d99f" type="increment" value="1">
@@ -665,7 +665,7 @@
         <infoLink name="SOUL THIRST" id="7c72-6eba-9871-d589" hidden="false" targetId="d7b1-de4d-8be5-b4b8" type="profile"/>
         <infoLink name="Reaper Souldrinker" id="09ad-0fbe-9065-5821" hidden="false" targetId="0b9a-2433-47ee-2622" type="profile"/>
         <infoLink name="Stealthy" id="78d6-52ee-ae52-c424" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="7ef2-b5d1-8234-605c" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="7ef2-b5d1-8234-605c" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -758,7 +758,7 @@
       </costs>
       <entryLinks>
         <entryLink name="Items" id="3a04-a600-ec72-6e43" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
-        <entryLink name="Firebolt" id="ebd5-7e9c-01cd-3a6d" collective="false" hidden="false" import="true" targetId="94a2-994e-20a1-3082" type="selectionEntry">
+        <entryLink name="Shadow Bolt" id="ebd5-7e9c-01cd-3a6d" collective="false" hidden="false" import="true" targetId="94a2-994e-20a1-3082" type="selectionEntry">
           <constraints>
             <constraint id="cbae-8536-a76f-2021" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="eb4b-9440-e77c-cdf8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
@@ -884,7 +884,7 @@
       </costs>
       <infoLinks>
         <infoLink name="Fiend" id="a69a-190f-11b7-315d" hidden="false" targetId="6a67-006b-b4f3-2286" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="a33b-6470-dd7e-7a3c" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="a33b-6470-dd7e-7a3c" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -925,9 +925,6 @@
       </entryLinks>
     </selectionEntryGroup>
     <selectionEntryGroup name=" Spell selection - Mind-screech" id="a4a7-2b8c-9e8b-68dd" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="1ecc-fae0-pubN70108">
-      <categoryLinks>
-        <categoryLink name="Spellcaster" id="ac91-4f53-8641-c689" hidden="false" primary="true" targetId="e745-e5aa-ccb6-cecb"/>
-      </categoryLinks>
       <entryLinks>
         <entryLink name=" Spellbook - Nightstalkers" id="e8c9-da1e-fe8a-62af" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="fe7f-acbe-55f0-1f3b" type="selectionEntryGroup"/>
         <entryLink name="Spellbook - Corrupt" id="2dbc-add9-4db1-fc40" collapsible="true" hidden="false" import="true" sortIndex="3" targetId="2924-30ce-7cca-d3bc" type="selectionEntryGroup"/>
