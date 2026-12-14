@@ -21,10 +21,10 @@
     <entryLink name="Executioner" id="587b-0c2c-9351-c7fb" collective="false" hidden="false" targetId="4588-7fd5-5276-3d63" type="selectionEntry"/>
     <entryLink name="Impaler" id="1406-191f-864a-123c" collective="false" hidden="false" targetId="2020-1dfb-0ceb-8f59" type="selectionEntry"/>
     <entryLink name="Blade Dancer" id="6fc2-2122-fab8-3f28" collective="false" hidden="false" targetId="2889-9be3-269f-f281" type="selectionEntry"/>
-    <entryLink name="Citizen Levy" id="237a-fe95-a856-cc8e" collective="false" hidden="false" targetId="ab8e-9780-0b13-8ba1" type="selectionEntry"/>
     <entryLink name="Master Assassin *" id="ea5e-7a3c-2e2a-fb4a" hidden="false" import="true" targetId="45a6-1d38-52fa-f4f2" type="selectionEntry"/>
     <entryLink name="Twilight Archer *" id="ebe2-bb84-5a4d-759b" hidden="false" import="true" targetId="211e-43aa-8fae-e9b2" type="selectionEntry"/>
     <entryLink name="Void Skiff *" id="ddff-ebe0-2899-1e60" hidden="false" import="true" targetId="a590-716a-c03f-1b73" type="selectionEntry"/>
+    <entryLink name="Blademaster *" id="efa0-5bda-6c50-7415" hidden="false" import="true" targetId="ad1c-800b-6a5a-1f1f" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
     <profile name="Summon the Reaper" id="089c-7efb-115e-68d4" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -297,6 +297,28 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">1D8</characteristic>
         <characteristic name="Base" typeId="b790-5251-7057-2f74">Chariot</characteristic>
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bulky, Cumbersome, Devastating Charge (2), Fly, Implacable, Vicious</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Blade Master" id="16fe-7627-49da-7897" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">3+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">6+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">4</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">5D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust, Dodge, Whirlwind of Steel</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="HUNDRED BLADES" id="09c1-2a6b-e02e-80bf" hidden="false" publicationId="4a94-de20-b936-ea2d" typeId="39ba-3647-6510-7709" typeName="Ability">
+      <characteristics>
+        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">n</characteristic>
+        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">Before making a melee attack.</characteristic>
+        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Make melee attacks against n different targets in base contact. Resolve the attacks one after the other including retaliations.</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -789,9 +811,9 @@ of 1 or 2, the Reaper is removed from play.</description>
     <selectionEntry name="Voidwalker *" id="1b35-b103-b847-b0af" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Elf" id="5cbc-fe15-7350-96ad" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
-        <categoryLink name="Warrior" id="8524-7c70-7e98-92f5" hidden="false" primary="true" targetId="29ef-0bb1-9ab6-8e5c"/>
         <categoryLink name="Troop" id="3b8e-8677-e701-3ccd" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
         <categoryLink name="Model" id="c4a3-16c4-9723-d48e" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Warrior" id="403d-2149-ff03-3041" hidden="false" primary="true" targetId="29ef-0bb1-9ab6-8e5c"/>
       </categoryLinks>
       <constraints>
         <constraint id="14cd-c285-47ca-1b3c" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
@@ -945,6 +967,38 @@ of 1 or 2, the Reaper is removed from play.</description>
           </profiles>
         </selectionEntry>
       </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Blademaster *" id="ad1c-800b-6a5a-1f1f" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Command" id="4b8e-611f-26ae-d4d9" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
+        <categoryLink name="Elf" id="ca3d-1d12-e791-e5c7" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Model" id="33c6-c553-0e01-fd87" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="7c2a-2f5f-55c7-6d4a" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="43"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="5bb2-78a4-d9cf-79d1" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="HUNDRED BLADES" id="177d-5f97-0f21-f516" hidden="false" targetId="09c1-2a6b-e02e-80bf" type="profile"/>
+        <infoLink name="Blade Master" id="3292-5aa4-ac19-845a" hidden="false" publicationId="4a94-de20-b936-ea2d" targetId="16fe-7627-49da-7897" type="profile"/>
+        <infoLink name="Bloodlust" id="3344-3420-b39e-6bab" hidden="false" targetId="4298-bc07-8bde-44db" type="rule"/>
+        <infoLink name="Dodge" id="36ea-16bb-fb7a-8731" hidden="false" targetId="7f0d-9c7d-2950-e021" type="rule"/>
+        <infoLink name="Whirlwind of Steel" id="0402-fdde-87bc-e895" hidden="false" targetId="0746-6214-0174-7e49" type="rule"/>
+        <infoLink name="Inspiring" id="2505-6fdf-2613-c534" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
+        <infoLink name="Parry" id="bb87-e12b-b50f-6026" hidden="false" targetId="ae52-7371-2843-ca27" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="7c2a-2f5f-55c7-6d4a" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
