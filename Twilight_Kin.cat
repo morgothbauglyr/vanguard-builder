@@ -927,7 +927,6 @@ of 1 or 2, the Reaper is removed from play.</description>
           </modifiers>
         </infoLink>
         <infoLink name="Vicious" id="e455-f4dc-af52-45af" hidden="false" targetId="7ab6-3cc6-82ce-2437" type="rule"/>
-        <infoLink name="Bulky" id="c5ab-097f-ad6c-9f8e" hidden="false" targetId="85da-ec46-39b1-f215" type="rule"/>
       </infoLinks>
       <selectionEntries>
         <selectionEntry name="Deck Harpoon" id="14a3-229b-c5f8-ed68" hidden="false" import="true" type="upgrade">

@@ -14,7 +14,7 @@
     <entryLink name="Desert swarm" id="ff26-9ecd-f0f7-127f" collective="false" hidden="false" targetId="9d96-52d9-ab5c-50a2" type="selectionEntry"/>
     <entryLink name="Mummy" id="32da-5cc8-01eb-b869" collective="false" hidden="false" targetId="dca2-329b-0796-a71e" type="selectionEntry"/>
     <entryLink name="Revenant" id="4c4b-7e12-71e9-eca7" collective="false" hidden="false" targetId="176d-642b-b360-c23b" type="selectionEntry"/>
-    <entryLink name="Enslaved guardian" id="1400-bef0-c8a5-0e7c" collective="false" hidden="false" targetId="2a74-92c8-6ef8-8d23" type="selectionEntry"/>
+    <entryLink name="Tomb guardian" id="1400-bef0-c8a5-0e7c" collective="false" hidden="false" targetId="2a74-92c8-6ef8-8d23" type="selectionEntry"/>
     <entryLink name="High priest" id="fc79-894d-fcef-854e" collective="false" hidden="false" targetId="8acc-af11-5460-356d" type="selectionEntry"/>
     <entryLink name="Tomb Scorpion *" id="d6a9-9997-3b59-ee6a" hidden="false" import="true" targetId="afc2-392e-3234-31a7" type="selectionEntry"/>
     <entryLink name="Vulture *" id="86d8-b30f-81e8-1de9" hidden="false" import="true" targetId="caf6-d32c-62cb-7920" type="selectionEntry"/>
@@ -471,7 +471,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         <entryLink name="Items" id="e564-c580-f7f9-c5de" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Enslaved guardian" id="5e52-48d4-bbb3-a864" hidden="false" targetId="3928-c0e3-fe2e-a3fb" type="profile"/>
+        <infoLink name="Tomb guardian" id="5e52-48d4-bbb3-a864" hidden="false" targetId="3928-c0e3-fe2e-a3fb" type="profile"/>
         <infoLink name="Crushing Strength (n)" id="8e7b-84c7-c62c-a3f8" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(2"/>
@@ -772,7 +772,6 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         <entryLink name="Bow" id="9019-8ac9-7b30-9c33" hidden="false" import="true" targetId="7487-3e07-b4f1-eda5" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Bulky" id="537f-f881-3d67-672a" hidden="false" publicationId="4a94-de20-b936-ea2d" targetId="85da-ec46-39b1-f215" type="rule"/>
         <infoLink name="Revenant Chariot" id="8c25-6f4d-4872-ed70" hidden="false" targetId="3a52-5721-c613-cc3c" type="profile"/>
         <infoLink name="Cumbersome" id="709f-001b-dda5-8268" hidden="false" targetId="6c53-a6c0-aa68-6dc7" type="rule"/>
         <infoLink name="Devastating Charge (n)" id="fd43-1fdb-0730-642e" hidden="false" targetId="7fb9-65c2-b83b-92a6" type="rule">

@@ -337,7 +337,7 @@
     </profile>
     <profile name="Ballista Shot" id="f4b5-58ae-e64f-b0d4" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
       <characteristics>
-        <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">48&quot;</characteristic>
+        <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">24&quot;</characteristic>
         <characteristic name="Dice" typeId="2088-497d-b499-8476">3D8</characteristic>
         <characteristic name="Rules" typeId="b478-b971-cc61-444f">Piercing (3), Slow Reload</characteristic>
       </characteristics>
