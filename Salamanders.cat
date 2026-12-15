@@ -1000,7 +1000,7 @@ All group members must finish their movement within 6” of each other.</charact
       </constraints>
       <entryLinks>
         <entryLink name=" Spellbook - Salamanders" id="bbb2-e97c-a07e-ff1a" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="c97d-225f-e168-e62e" type="selectionEntryGroup"/>
-        <entryLink name="Spellbook - Noble (Salamander)" id="09a6-6feb-71cc-7cc8" hidden="false" import="true" sortIndex="3" targetId="51f4-d9a7-14bd-e811" type="selectionEntryGroup"/>
+        <entryLink name="Spellbook - Noble (Mage-Priest)" id="09a6-6feb-71cc-7cc8" hidden="false" import="true" sortIndex="3" targetId="51f4-d9a7-14bd-e811" type="selectionEntryGroup"/>
       </entryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup name="Spellbook - Mage-Priest" id="1be4-d977-7bda-565c" hidden="false" sortIndex="1">

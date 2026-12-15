@@ -1971,7 +1971,7 @@ player.</description>
             <modifier arg="(n" field="name" type="replace" value="(2"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Breath" id="175b-d73b-692f-854a" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+        <infoLink name="Breath (n)" id="175b-d73b-692f-854a" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>

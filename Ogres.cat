@@ -437,7 +437,7 @@
       </costs>
       <infoLinks>
         <infoLink name="Sawn-off" id="e46e-1c0d-ab44-8fba" hidden="false" targetId="d889-7c43-ce3e-f05a" type="profile"/>
-        <infoLink name="Breath" id="01ad-f1cd-7a57-d009" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+        <infoLink name="Breath (n)" id="01ad-f1cd-7a57-d009" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>

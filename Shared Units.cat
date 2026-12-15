@@ -210,7 +210,7 @@ Elemental Fire, before any dice are rolled.</characteristic>
       </costs>
       <infoLinks>
         <infoLink name="Elemental Fire" id="ac75-7bd6-ca85-8e05" hidden="false" targetId="f46c-ab9b-b408-8840" type="profile"/>
-        <infoLink name="Breath" id="6063-82dc-f4ca-3732" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+        <infoLink name="Breath (n)" id="6063-82dc-f4ca-3732" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -330,7 +330,7 @@ Elemental Fire, before any dice are rolled.</characteristic>
         <entryLink name="Items" id="91c3-50f5-41c2-0b1f" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Citizen Levy" id="1b6e-2af6-d535-94f7" hidden="false" targetId="5ec0-421c-e488-a6bd" type="profile"/>
+        <infoLink name="Citizen Militia" id="1b6e-2af6-d535-94f7" hidden="false" targetId="5ec0-421c-e488-a6bd" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="7d97-651d-e086-57df" type="increment" value="1">

@@ -1049,7 +1049,7 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
       </costs>
       <infoLinks>
-        <infoLink name="Breath" id="3218-b537-41ec-f536" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+        <infoLink name="Breath (n)" id="3218-b537-41ec-f536" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -1972,7 +1972,7 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
       </costs>
       <infoLinks>
         <infoLink name="Lair" id="87d1-e6bc-95e8-ee62" hidden="false" targetId="f58e-a7f0-7515-7aca" type="profile"/>
-        <infoLink name="Breath" id="63f0-4929-70e7-72b1" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+        <infoLink name="Breath (n)" id="63f0-4929-70e7-72b1" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>

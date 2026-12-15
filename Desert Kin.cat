@@ -2,10 +2,10 @@
 <catalogue name="Desert Kin" id="d82b-6e39-48b1-a06d" battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="10" library="false" publicationId="4a94-de20-b936-ea2d" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Spells" id="9456-1120-a696-4fe5" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
-    <catalogueLink name="New Catalogue (link)" id="852d-a67f-cc24-89a4" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
+    <catalogueLink name="Shared Units" id="852d-a67f-cc24-89a4" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
   </catalogueLinks>
   <entryLinks>
-    <entryLink name="City Guard Arbalist *" id="575c-9010-83c0-5273" hidden="false" import="true" targetId="d5a2-91b9-3a6f-92fb" type="selectionEntry"/>
+    <entryLink name="City Guard Deadeye *" id="575c-9010-83c0-5273" hidden="false" import="true" targetId="d5a2-91b9-3a6f-92fb" type="selectionEntry"/>
     <entryLink name="Blademaster *" id="6e75-5825-c9d4-41d5" hidden="false" import="true" targetId="e732-e75d-4a45-5a44" type="selectionEntry"/>
     <entryLink name="City Guard *" id="4c4b-d2b2-f5f0-20aa" hidden="false" import="true" targetId="fb57-ddc8-e856-0d4c" type="selectionEntry"/>
     <entryLink name="Dunestalker *" id="593a-6ade-8d8f-93cc" hidden="false" import="true" targetId="a646-4bc4-3081-29b8" type="selectionEntry"/>
@@ -263,7 +263,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
       </entryLinks>
       <infoLinks>
         <infoLink name="Sword Dancer" id="eda9-2c58-4226-ec60" hidden="false" targetId="4812-6af1-b10f-17c4" type="profile"/>
-        <infoLink name="Quick Evade" id="1c93-9f9a-678c-2377" hidden="false" targetId="ffc0-22d9-92b0-a78f" type="rule"/>
+        <infoLink name="Lightning Reflexes" id="1c93-9f9a-678c-2377" hidden="false" targetId="ffc0-22d9-92b0-a78f" type="rule"/>
         <infoLink name="Stealthy" id="607c-77cf-f4e5-db0c" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
       </infoLinks>
       <modifiers>
@@ -619,8 +619,8 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
     <selectionEntry name="Twilight Assassin *" id="eea4-1d83-bfda-0b06" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Elf" id="8f73-5100-84c9-ade0" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
-        <categoryLink name="Support" id="6fa0-66e7-5fb6-d9af" hidden="false" primary="true" targetId="c194-28e4-665e-319c"/>
         <categoryLink name="Model" id="959a-812b-a217-45bc" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Support" id="5950-edaf-1543-9e33" hidden="false" primary="true" targetId="c194-28e4-665e-319c"/>
       </categoryLinks>
       <constraints>
         <constraint id="d4a8-7750-1d95-a7dd" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>

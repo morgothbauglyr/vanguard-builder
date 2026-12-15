@@ -13,7 +13,7 @@
     <entryLink name="Sea Guard" id="f4ed-59cf-9cfe-646e" collective="false" hidden="false" targetId="6ff2-0b55-6b93-4ce9" type="selectionEntry"/>
     <entryLink name="Kindred Tallspear" id="8c85-1259-f5c0-e396" collective="false" hidden="false" targetId="afc0-e86f-4d74-fe3d" type="selectionEntry"/>
     <entryLink name="Kindred Archer" id="3059-88a6-7912-4097" collective="false" hidden="false" targetId="6210-8581-6b63-c10d" type="selectionEntry"/>
-    <entryLink name="Citizen Levy" id="a126-6d3f-4e84-4ec6" collective="false" hidden="false" targetId="b600-5890-cd7f-d964" type="selectionEntry"/>
+    <entryLink name="Citizen Milita" id="a126-6d3f-4e84-4ec6" collective="false" hidden="false" targetId="b600-5890-cd7f-d964" type="selectionEntry"/>
     <entryLink name="Silverbreeze Gladewarden" id="aa7b-99a7-98b7-6e3a" collective="false" hidden="false" targetId="4795-fc4f-f360-6aa9" type="selectionEntry"/>
     <entryLink name="Battle-Mage" id="95e1-100d-0f7a-d4ca" collective="false" hidden="false" targetId="4ca2-b191-3281-5854" type="selectionEntry"/>
     <entryLink name="Faction Abilities" id="436b-4bef-63d3-272f" hidden="false" import="true" targetId="32df-0545-c392-240f" type="selectionEntry"/>

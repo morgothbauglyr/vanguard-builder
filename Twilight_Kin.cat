@@ -308,7 +308,7 @@ of 1 or 2, the Reaper is removed from play.</description>
         <infoLink name="Blade Dancer" id="ee37-e330-e000-98a6" hidden="false" targetId="7c4f-c85c-605f-c409" type="profile"/>
         <infoLink name="Bloodlust" id="0208-63f2-80df-2e45" hidden="false" targetId="4298-bc07-8bde-44db" type="rule"/>
         <infoLink name="Dodge" id="4505-9a7f-10b0-386e" hidden="false" targetId="7f0d-9c7d-2950-e021" type="rule"/>
-        <infoLink name="Quick Evade" id="5368-5a8f-e768-21b9" hidden="false" targetId="ffc0-22d9-92b0-a78f" type="rule"/>
+        <infoLink name="Lightning Reflexes" id="5368-5a8f-e768-21b9" hidden="false" targetId="ffc0-22d9-92b0-a78f" type="rule"/>
       </infoLinks>
       <modifiers>
         <modifier field="83e9-868e-b610-7651" type="increment" value="1">

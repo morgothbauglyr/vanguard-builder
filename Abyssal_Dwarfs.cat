@@ -371,7 +371,7 @@
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Breath" id="eff9-ddbd-881b-f425" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+        <infoLink name="Breath (n)" id="eff9-ddbd-881b-f425" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
