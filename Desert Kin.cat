@@ -753,6 +753,8 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
                 </conditionGroup>
               </conditionGroups>
             </modifier>
+            <modifier field="category" type="add" value="6abc-d2e3-789a-2564"/>
+            <modifier field="category" type="remove" value="1d27-4644-eec1-0394"/>
           </modifiers>
         </entryLink>
       </entryLinks>
