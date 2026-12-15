@@ -311,7 +311,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         <characteristic name="Melee" typeId="01d6-153a-0767-f01e">5D8</characteristic>
         <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
         <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
-        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust, Dodge, Whirlwind of Steel</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust, Dodge, Parry, Whirlwind of Steel</characteristic>
       </characteristics>
     </profile>
     <profile name="HUNDRED BLADES" id="09c1-2a6b-e02e-80bf" hidden="false" publicationId="4a94-de20-b936-ea2d" typeId="39ba-3647-6510-7709" typeName="Ability">

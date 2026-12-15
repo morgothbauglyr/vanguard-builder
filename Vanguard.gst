@@ -1442,9 +1442,9 @@ familiar next to the casting model (within 1”) as a reminder (it has no physic
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Gain 2 bonus dice for the Melee attack. Cannot be used in conjunction with the **+1 Die** Standard Power Use</characteristic>
       </characteristics>
     </profile>
-    <profile name="DRAW DARK POWER" id="5cd5-4c4f-7e1e-5b37" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
+    <profile name="ARCANE PROWESS" id="5cd5-4c4f-7e1e-5b37" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
       <characteristics>
-        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">1</characteristic>
+        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
         <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">When taking a Cast Action.</characteristic>
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">The model may Cast a long action spell as a short action.</characteristic>
       </characteristics>

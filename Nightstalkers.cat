@@ -817,7 +817,7 @@
         <infoLink name="Stealthy" id="ddc1-36f5-1e5b-b258" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
         <infoLink name="Fly" id="c612-9348-7271-7e51" hidden="false" targetId="5f24-221a-0b9f-3b93" type="rule"/>
         <infoLink name="All-seeing" id="0249-c795-3250-f1bb" hidden="false" targetId="2298-7df1-effa-eb3d" type="rule"/>
-        <infoLink name="DRAW DARK POWER" id="0798-e458-0115-69a3" hidden="false" targetId="5cd5-4c4f-7e1e-5b37" type="profile"/>
+        <infoLink name="DRAW POWER" id="0798-e458-0115-69a3" hidden="false" targetId="13b4-8630-5434-6ee2" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="371a-b62c-f01f-bdeb" type="increment" value="1">
