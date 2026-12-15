@@ -275,14 +275,14 @@
     </profile>
     <profile name="Infernal Berserker *" id="9bf2-0d1f-5a4a-a2d7" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
-        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
         <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
         <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
         <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
         <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">4</characteristic>
         <characteristic name="H" typeId="492c-c3ca-0905-99c9">3</characteristic>
-        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">5D8</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">4D8</characteristic>
         <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
         <characteristic name="Base" typeId="b790-5251-7057-2f74">Large Infantry</characteristic>
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (1), Regenerate (6+)</characteristic>
@@ -308,11 +308,11 @@
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">6+</characteristic>
         <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
-        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">6+</characteristic>
         <characteristic name="Ne" typeId="945e-25f3-67f4-228d">6+</characteristic>
         <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">1</characteristic>
         <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
-        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">1D8</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
         <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
         <characteristic name="Base" typeId="b790-5251-7057-2f74">Large Infantry</characteristic>
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Explode, Pathfinder, Swarm</characteristic>
@@ -320,7 +320,7 @@
     </profile>
     <profile name="Nagarri" id="9f59-6c37-c232-038c" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
-        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
         <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
         <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
@@ -941,7 +941,7 @@
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
         </infoLink>
-        <infoLink name="WILD CHARGE" id="182d-2540-d4a8-88d0" hidden="false" targetId="3cc4-3959-4c8e-b26e" type="profile"/>
+        <infoLink name="WILD CHARGE" id="5a2e-5721-fa28-1b84" hidden="false" targetId="3cc4-3959-4c8e-b26e" type="profile"/>
       </infoLinks>
       <modifiers>
         <modifier field="ace0-efc7-d431-a845" type="increment" value="1">

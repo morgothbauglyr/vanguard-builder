@@ -338,7 +338,7 @@
     <profile name="Ballista Shot" id="f4b5-58ae-e64f-b0d4" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
       <characteristics>
         <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">24&quot;</characteristic>
-        <characteristic name="Dice" typeId="2088-497d-b499-8476">3D8</characteristic>
+        <characteristic name="Dice" typeId="2088-497d-b499-8476">2D8</characteristic>
         <characteristic name="Rules" typeId="b478-b971-cc61-444f">Piercing (3), Slow Reload</characteristic>
       </characteristics>
     </profile>
@@ -424,10 +424,11 @@
         <entryLink name=" Spell selection - Archwizard" id="11f7-f3c3-f78b-a563" collective="false" hidden="false" import="true" targetId="72cc-e692-06a8-acbc" type="selectionEntryGroup"/>
         <entryLink name="Power Dice - (White/Orange)" id="139f-71be-d808-9dba" hidden="false" import="true" targetId="7d3b-91eb-6c4d-4118" type="selectionEntry">
           <constraints>
-            <constraint id="7c81-ca27-d4c9-2c69-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2"/>
-            <constraint id="7c81-ca27-d4c9-2c69-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+            <constraint id="7c81-ca27-d4c9-2c69-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="7c81-ca27-d4c9-2c69-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
         </entryLink>
+        <entryLink name="Power Dice - (Red/Black)" id="6d2e-04c8-ecaa-c0c5" hidden="false" import="true" targetId="5c3f-b3c5-55fe-5053" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="Master of Magic" id="3d54-ee27-83d7-c88c" hidden="false" targetId="a1a9-27ee-64a9-c78e" type="rule"/>

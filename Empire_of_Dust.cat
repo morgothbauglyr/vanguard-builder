@@ -225,7 +225,7 @@ In addition the target’s Sp stat is halved (rounding down) and it may not use 
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
         <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
-        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">4+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
         <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
         <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">4</characteristic>
         <characteristic name="H" typeId="492c-c3ca-0905-99c9">3</characteristic>
