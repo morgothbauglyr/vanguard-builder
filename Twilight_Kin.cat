@@ -982,6 +982,12 @@ of 1 or 2, the Reaper is removed from play.</description>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="5bb2-78a4-d9cf-79d1" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name="Power Dice - (White/Orange)" id="11ee-16fe-e775-8b78" hidden="false" import="true" targetId="7d3b-91eb-6c4d-4118" type="selectionEntry">
+          <constraints>
+            <constraint id="277a-96ff-4e7c-0f49-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="277a-96ff-4e7c-0f49-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
       </entryLinks>
       <infoLinks>
         <infoLink name="HUNDRED BLADES" id="177d-5f97-0f21-f516" hidden="false" targetId="09c1-2a6b-e02e-80bf" type="profile"/>
