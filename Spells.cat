@@ -991,7 +991,7 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
         <infoLink name="Chain Lightning" id="fc9e-0734-c2ac-edef" hidden="false" targetId="caa5-a074-f67e-4ea3" type="profile"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Dazzle" id="c2b8-c293-d9ce-92da" collective="false" defaultAmount="1" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
+    <selectionEntry name="Dazzle" id="c2b8-c293-d9ce-92da" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
       <categoryLinks>
         <categoryLink name="Spell" id="ae1c-076b-6002-34c7" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
         <categoryLink name="Spell - Noble" id="4ec6-fc05-c8f2-375e" hidden="false" primary="false" targetId="dfa3-5556-19d0-c3bd"/>
@@ -2076,16 +2076,16 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
         <constraint id="43b2-53eb-f733-557c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
       </constraints>
       <entryLinks>
-        <entryLink name="Chain Lightning" id="4367-17f4-b784-fedd" hidden="false" import="true" targetId="3c3a-f11b-6b5c-6355" type="selectionEntry"/>
-        <entryLink name="Dazzle" id="ea4c-0964-9808-087e" hidden="false" import="true" targetId="c2b8-c293-d9ce-92da" type="selectionEntry">
+        <entryLink name="Chain Lightning" id="4367-17f4-b784-fedd" hidden="false" import="true" sortIndex="3" targetId="3c3a-f11b-6b5c-6355" type="selectionEntry"/>
+        <entryLink name="Dazzle" id="ea4c-0964-9808-087e" hidden="false" import="true" sortIndex="4" targetId="c2b8-c293-d9ce-92da" type="selectionEntry">
           <costs>
             <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
           </costs>
         </entryLink>
-        <entryLink name="Deteriorate" id="3e2c-6928-8c64-d69e" hidden="false" import="true" targetId="a272-3ba8-9519-834c" type="selectionEntry"/>
-        <entryLink name="Transpose" id="c837-7d88-6f05-fe4a" hidden="false" import="true" targetId="6df9-6ad8-eef8-09f2" type="selectionEntry"/>
-        <entryLink name="Blur" id="26ef-b3f7-0495-d333" hidden="false" import="true" targetId="3601-86d0-95b0-fc28" type="selectionEntry"/>
-        <entryLink name="Teleport" id="dbf4-3ae0-a0d4-83ae" hidden="false" import="true" targetId="01a6-2c13-d66c-4161" type="selectionEntry"/>
+        <entryLink name="Deteriorate" id="3e2c-6928-8c64-d69e" hidden="false" import="true" sortIndex="5" targetId="a272-3ba8-9519-834c" type="selectionEntry"/>
+        <entryLink name="Transpose" id="c837-7d88-6f05-fe4a" hidden="false" import="true" sortIndex="7" targetId="6df9-6ad8-eef8-09f2" type="selectionEntry"/>
+        <entryLink name="Blur" id="26ef-b3f7-0495-d333" hidden="false" import="true" sortIndex="2" targetId="3601-86d0-95b0-fc28" type="selectionEntry"/>
+        <entryLink name="Teleport" id="dbf4-3ae0-a0d4-83ae" hidden="false" import="true" sortIndex="6" targetId="01a6-2c13-d66c-4161" type="selectionEntry"/>
       </entryLinks>
     </selectionEntryGroup>
     <selectionEntryGroup name="Spellbook - Primoridal" id="6890-416f-3aac-976f" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="true">
