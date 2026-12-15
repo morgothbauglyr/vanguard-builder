@@ -5,22 +5,22 @@
     <catalogueLink name="Shared Units" id="852d-a67f-cc24-89a4" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
   </catalogueLinks>
   <entryLinks>
-    <entryLink name="City Guard Deadeye *" id="575c-9010-83c0-5273" hidden="false" import="true" targetId="d5a2-91b9-3a6f-92fb" type="selectionEntry"/>
-    <entryLink name="Blademaster *" id="6e75-5825-c9d4-41d5" hidden="false" import="true" targetId="e732-e75d-4a45-5a44" type="selectionEntry"/>
-    <entryLink name="City Guard *" id="4c4b-d2b2-f5f0-20aa" hidden="false" import="true" targetId="fb57-ddc8-e856-0d4c" type="selectionEntry"/>
-    <entryLink name="Dunestalker *" id="593a-6ade-8d8f-93cc" hidden="false" import="true" targetId="a646-4bc4-3081-29b8" type="selectionEntry"/>
-    <entryLink name="Master Assassin *" id="3ea6-ceb6-b0ce-c843" hidden="false" import="true" targetId="6873-918b-6153-e614" type="selectionEntry"/>
-    <entryLink name="Sand Witch" id="d2c6-f9d2-63d5-48f4" hidden="false" import="true" targetId="762c-b9d8-f994-7577" type="selectionEntry"/>
-    <entryLink name="Sorceress *" id="5fbc-4f54-1f3c-e651" hidden="false" import="true" targetId="d683-aab0-0fe0-0e85" type="selectionEntry"/>
-    <entryLink name="Sunblaze Warden *" id="55e9-73d9-f51d-d025" hidden="false" import="true" targetId="922e-3623-af9c-71eb" type="selectionEntry"/>
-    <entryLink name="Sword Dancer *" id="4bba-fb16-992a-0f2c" hidden="false" import="true" targetId="16b4-887a-5071-2874" type="selectionEntry"/>
-    <entryLink name="Twilight Assassin *" id="54b8-1a8f-3930-dd51" hidden="false" import="true" targetId="eea4-1d83-bfda-0b06" type="selectionEntry"/>
-    <entryLink name="Warden Chief *" id="4c56-6d87-a70c-5823" hidden="false" import="true" targetId="770a-18b2-5a8c-bb2f" type="selectionEntry"/>
-    <entryLink name="Faction Abilities" id="8578-8af1-5cf3-d01f" hidden="false" import="true" targetId="22c8-1c41-6794-7f63" type="selectionEntry"/>
-    <entryLink name="Hydra" id="3cb3-0527-c227-058d" hidden="false" import="true" targetId="278f-0051-b081-0efa" type="selectionEntry"/>
-    <entryLink name="Citizen Levy" id="b4ae-6f31-4636-776d" hidden="false" import="true" targetId="b600-5890-cd7f-d964" type="selectionEntry"/>
-    <entryLink name="Battle-Cat" id="bbea-e796-51e3-6f1c" hidden="false" import="true" targetId="8679-4b69-160c-85f3" type="selectionEntry"/>
-    <entryLink name="Citizen Watchman" id="e66e-21b6-88a0-9c33" hidden="false" import="true" targetId="afe1-0d2f-57f5-8402" type="selectionEntry"/>
+    <entryLink name="Blademaster *" id="382e-5991-31f5-42c7" hidden="false" import="true" targetId="4f9f-21c4-86be-98e4" type="selectionEntry"/>
+    <entryLink name="City Guard *" id="6d44-8a95-cd1d-2aff" hidden="false" import="true" targetId="92d8-9581-8ff6-2022" type="selectionEntry"/>
+    <entryLink name="City Guard Deadeye *" id="5cd3-f636-344e-e975" hidden="false" import="true" targetId="1bd2-835a-f400-f6fe" type="selectionEntry"/>
+    <entryLink name="Dunestalker *" id="767c-f971-c017-2d56" hidden="false" import="true" targetId="a08c-8826-cfe9-c062" type="selectionEntry"/>
+    <entryLink name="Hydra" id="04c6-cf78-fae5-02f2" hidden="false" import="true" targetId="f361-7dd7-4e87-dfd5" type="selectionEntry"/>
+    <entryLink name="Master Assassin *" id="4478-407f-9682-a506" hidden="false" import="true" targetId="f6b5-e9fb-d67e-f066" type="selectionEntry"/>
+    <entryLink name="Sand Witch" id="8da6-eca5-ee32-5b33" hidden="false" import="true" targetId="ff54-951b-eb8d-2ff9" type="selectionEntry"/>
+    <entryLink name="Sorceress *" id="1a2e-9a57-68d6-11ef" hidden="false" import="true" targetId="bf94-2a0b-7177-98a5" type="selectionEntry"/>
+    <entryLink name="Sunblaze Warden *" id="6237-9fc1-92df-1887" hidden="false" import="true" targetId="ac2d-f4a3-c019-6f37" type="selectionEntry"/>
+    <entryLink name="Sword Dancer *" id="3b1c-f0c0-a511-5647" hidden="false" import="true" targetId="e257-608c-210d-be9a" type="selectionEntry"/>
+    <entryLink name="Twilight Assassin *" id="fbec-ca65-532c-76b8" hidden="false" import="true" targetId="2540-bce5-6563-1689" type="selectionEntry"/>
+    <entryLink name="Warden Chief *" id="22f2-b681-d744-0ff7" hidden="false" import="true" targetId="56ec-9547-be24-3c7b" type="selectionEntry"/>
+    <entryLink name="Faction Abilities" id="c1b3-5950-9cc4-b214" hidden="false" import="true" targetId="5986-3a0d-6fa6-de94" type="selectionEntry"/>
+    <entryLink name="Citizen Milita" id="5dba-e0f4-2857-336b" hidden="false" import="true" targetId="b600-5890-cd7f-d964" type="selectionEntry"/>
+    <entryLink name="Citizen Watchman *" id="ccaa-5701-f3da-785b" hidden="false" import="true" targetId="afe1-0d2f-57f5-8402" type="selectionEntry"/>
+    <entryLink name="Battle-Cat" id="8d12-84d2-0b5c-210b" hidden="false" import="true" targetId="8679-4b69-160c-85f3" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
     <profile name="Sword Dancer" id="4812-6af1-b10f-17c4" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
@@ -245,7 +245,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Sword Dancer *" id="16b4-887a-5071-2874" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+    <selectionEntry name="Sword Dancer *" id="e257-608c-210d-be9a" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Elf" id="d794-0b0c-9ad4-0aac" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
         <categoryLink name="Model" id="a5a7-d9d4-7953-c763" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
@@ -274,7 +274,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Blademaster *" id="e732-e75d-4a45-5a44" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+    <selectionEntry name="Blademaster *" id="4f9f-21c4-86be-98e4" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Command" id="596e-d184-79bd-d825" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
         <categoryLink name="Elf" id="78ef-d63f-46af-0a0d" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
@@ -311,7 +311,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Warden Chief *" id="770a-18b2-5a8c-bb2f" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
+    <selectionEntry name="Warden Chief *" id="56ec-9547-be24-3c7b" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
       <categoryLinks>
         <categoryLink name="Command" id="958c-066f-df79-7497" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
         <categoryLink name="Has Crushing Strength" id="f6a8-edad-aab9-86ba" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
@@ -351,7 +351,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Sunblaze Warden *" id="922e-3623-af9c-71eb" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
+    <selectionEntry name="Sunblaze Warden *" id="ac2d-f4a3-c019-6f37" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
       <categoryLinks>
         <categoryLink name="Warrior" id="a681-489f-2b2c-13b3" hidden="false" primary="true" targetId="29ef-0bb1-9ab6-8e5c"/>
         <categoryLink name="Troop" id="b93c-e44b-782c-7804" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
@@ -384,7 +384,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="City Guard *" id="fb57-ddc8-e856-0d4c" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+    <selectionEntry name="City Guard *" id="92d8-9581-8ff6-2022" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Troop" id="76f7-40a7-d395-d2ad" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
         <categoryLink name="Elf" id="7b00-c795-9ca0-5408" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
@@ -419,7 +419,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="City Guard Deadeye *" id="d5a2-91b9-3a6f-92fb" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+    <selectionEntry name="City Guard Deadeye *" id="1bd2-835a-f400-f6fe" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Troop" id="5806-0175-dcf1-c606" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
         <categoryLink name="Elf" id="fd51-fbcd-ff0b-fdd9" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
@@ -467,7 +467,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Master Assassin *" id="6873-918b-6153-e614" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+    <selectionEntry name="Master Assassin *" id="f6b5-e9fb-d67e-f066" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Elf" id="98f9-01e2-957c-08cd" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
         <categoryLink name="Command" id="174e-b449-a4cd-bdc7" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
@@ -510,7 +510,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Sorceress *" id="d683-aab0-0fe0-0e85" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+    <selectionEntry name="Sorceress *" id="bf94-2a0b-7177-98a5" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Elf" id="cfbb-3ad7-9050-5efe" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
         <categoryLink name="Command" id="8f94-769f-2056-6620" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
@@ -525,7 +525,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
       </costs>
       <entryLinks>
         <entryLink name="Items" id="5c35-2e85-6f99-c8f6" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
-        <entryLink name=" Spell selection - Sorceress" id="2969-625b-8aff-2e56" collective="false" hidden="false" import="true" targetId="9f5e-ea8b-382e-2df1" type="selectionEntryGroup"/>
+        <entryLink name="Spell Selection - Sorceress" id="2969-625b-8aff-2e56" collective="false" hidden="false" import="true" targetId="a415-1bcc-08f0-e780" type="selectionEntryGroup"/>
         <entryLink name="Power Dice - (Blue/Green)" id="a846-e864-687d-bdd3" hidden="false" import="true" targetId="cef6-f523-38be-0b4f" type="selectionEntry">
           <constraints>
             <constraint id="ea43-046f-9319-31f1" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
@@ -547,7 +547,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Sand Witch" id="762c-b9d8-f994-7577" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
+    <selectionEntry name="Sand Witch" id="ff54-951b-eb8d-2ff9" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
       <categoryLinks>
         <categoryLink name="Spellcaster" id="ab8b-815b-02b5-c2f1" hidden="false" primary="true" targetId="e745-e5aa-ccb6-cecb"/>
         <categoryLink name="Elf" id="8002-e439-f8df-130f" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
@@ -561,7 +561,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
       </costs>
       <entryLinks>
         <entryLink name="Items" id="ad70-622e-e405-731b" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
-        <entryLink name=" Spell selection - Sand Witch" id="64ff-a3af-7fc5-242e" collective="false" hidden="false" import="true" targetId="7e97-b722-c0f0-0bab" type="selectionEntryGroup"/>
+        <entryLink name="Spell Selection - Sand Witch" id="64ff-a3af-7fc5-242e" collective="false" hidden="false" import="true" targetId="4da1-664b-1161-6e89" type="selectionEntryGroup"/>
         <entryLink name="Power Dice - (Red/Black)" id="a579-8b8f-4d08-40d8" hidden="false" import="true" targetId="5c3f-b3c5-55fe-5053" type="selectionEntry">
           <constraints>
             <constraint id="42e6-497a-ef6d-7396" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
@@ -581,7 +581,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Dunestalker *" id="a646-4bc4-3081-29b8" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+    <selectionEntry name="Dunestalker *" id="a08c-8826-cfe9-c062" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Elf" id="3af7-4874-ba60-03c6" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
         <categoryLink name="Model" id="7392-6d47-7b96-158f" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
@@ -616,7 +616,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Twilight Assassin *" id="eea4-1d83-bfda-0b06" hidden="false" import="true" type="model">
+    <selectionEntry name="Twilight Assassin *" id="2540-bce5-6563-1689" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Elf" id="8f73-5100-84c9-ade0" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
         <categoryLink name="Model" id="959a-812b-a217-45bc" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
@@ -646,9 +646,9 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Faction Abilities" id="22c8-1c41-6794-7f63" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Faction Abilities" id="5986-3a0d-6fa6-de94" hidden="false" import="true" type="upgrade">
       <categoryLinks>
-        <categoryLink name="Faction Ability" id="11c9-c54f-c153-f25c" hidden="false" primary="true" targetId="b736-f2bd-d93d-6b4d"/>
+        <categoryLink name="Faction Ability" id="eb57-7710-8951-21d8" hidden="false" primary="true" targetId="b736-f2bd-d93d-6b4d"/>
       </categoryLinks>
       <constraints>
         <constraint id="d470-163e-7f97-c834" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
@@ -658,13 +658,13 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         <infoLink name="SWIFT ADVANCE" id="6076-97ed-14a1-8956" hidden="false" targetId="b002-b4d9-33cd-19db" type="profile"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Hydra" id="278f-0051-b081-0efa" hidden="false" import="true" type="model">
+    <selectionEntry name="Hydra" id="f361-7dd7-4e87-dfd5" hidden="false" import="true" type="model">
       <categoryLinks>
-        <categoryLink name="Large" id="17cf-d97f-6c67-d146" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
         <categoryLink name="Beast" id="f23c-6270-0108-d056" hidden="false" primary="false" targetId="46ca-5ca3-a00c-938e"/>
         <categoryLink name="Has Crushing Strength" id="3f1f-d5dc-2e15-a3d0" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
         <categoryLink name="Has Regenerate" id="a988-dae4-b254-601e" hidden="false" primary="false" targetId="e1b6-5b55-c5a8-92d7"/>
         <categoryLink name="Model" id="ab64-bfe0-5319-7792" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Large" id="ff34-8905-c61a-f6ee" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
       </categoryLinks>
       <constraints>
         <constraint id="5fe4-d3c0-0e46-5291" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
@@ -717,53 +717,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name=" Spell selection - Sorceress" id="9f5e-ea8b-382e-2df1" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="c0ab-ccb6-pubN68676">
-      <constraints>
-        <constraint id="87f2-7a9e-805c-7747" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
-        <constraint id="46e5-1c02-f6be-8023" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="4"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name=" Spellbook - Desert Kin" id="01c1-0fc5-e840-3c3f" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="7261-9026-f418-1517" type="selectionEntryGroup"/>
-        <entryLink name="Spellbook - Noble" id="aad0-b144-1b69-a65e" collapsible="true" hidden="false" import="true" sortIndex="3" targetId="9d30-0373-64e2-5580" type="selectionEntryGroup"/>
-      </entryLinks>
-      <selectionEntryGroups>
-        <selectionEntryGroup name="Spellbook - Sorceress" id="5d0f-7672-05e3-f31b" hidden="false" sortIndex="1">
-          <constraints>
-            <constraint id="b49c-7c36-bbc9-a0e4" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2"/>
-            <constraint id="f9f2-ef71-2063-f58a" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="3"/>
-          </constraints>
-          <entryLinks>
-            <entryLink name="Zap" id="4243-7968-e6dd-4aca" collective="false" hidden="false" import="true" targetId="8156-c369-ee4a-09ab" type="selectionEntry"/>
-            <entryLink name="Meteor *" id="1789-c6cd-1640-06ed" collective="false" hidden="false" import="true" targetId="4ffd-e794-1fcd-0549" type="selectionEntry"/>
-            <entryLink name="Thunderclap *" id="a0bd-05c6-0db7-d4cd" hidden="false" import="true" targetId="fb3d-817e-7dde-6ee2" type="selectionEntry"/>
-          </entryLinks>
-        </selectionEntryGroup>
-      </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name=" Spell selection - Sand Witch" id="7e97-b722-c0f0-0bab" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="c0ab-ccb6-pubN68676">
-      <constraints>
-        <constraint id="965d-aba5-d688-8231" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
-        <constraint id="6ab7-a972-660c-6e56" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="4"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name=" Spellbook - Desert Kin" id="da11-9d3a-8362-b430" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="7261-9026-f418-1517" type="selectionEntryGroup"/>
-        <entryLink name="Spellbook - Noble" id="a675-7129-b1a3-ee82" collapsible="true" hidden="false" import="true" sortIndex="3" targetId="9d30-0373-64e2-5580" type="selectionEntryGroup"/>
-      </entryLinks>
-      <selectionEntryGroups>
-        <selectionEntryGroup name="Spellbook - Sand Witch" id="9993-2965-1671-da6b" hidden="false" sortIndex="1">
-          <constraints>
-            <constraint id="8f0e-b518-4a15-a829" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2"/>
-            <constraint id="e004-8acc-43d3-2046" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="3"/>
-          </constraints>
-          <entryLinks>
-            <entryLink name="Hammer" id="192c-68f7-fde7-b585" collective="false" hidden="false" import="true" targetId="1fd6-4a9e-51ce-6476" type="selectionEntry"/>
-            <entryLink name="Fireball" id="2861-7181-9a79-c30a" collective="false" hidden="false" import="true" targetId="1000-11e2-0937-9685" type="selectionEntry"/>
-            <entryLink name="Flameblast *" id="bfd3-1fd1-980a-6334" collective="false" hidden="false" import="true" targetId="57f1-eb55-0275-ef61" type="selectionEntry"/>
-          </entryLinks>
-        </selectionEntryGroup>
-      </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name=" Spellbook - Desert Kin" id="7261-9026-f418-1517" collapsible="true" collective="false" hidden="false" import="true">
+    <selectionEntryGroup name=" Spellbook - Desert Kin" id="a8af-807c-a685-5851" collapsible="true" collective="false" hidden="false" import="true">
       <constraints>
         <constraint id="6ca6-b533-0b94-bb12" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
       </constraints>
@@ -802,6 +756,52 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
           </modifiers>
         </entryLink>
       </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Spell Selection - Sand Witch" id="4da1-664b-1161-6e89" hidden="false">
+      <constraints>
+        <constraint id="355c-8996-5f36-5326" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
+        <constraint id="6a3d-3bb0-0628-23c7" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="4"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name=" Spellbook - Desert Kin" id="ac3a-b8bd-2851-8d14" hidden="false" import="true" sortIndex="2" targetId="a8af-807c-a685-5851" type="selectionEntryGroup"/>
+        <entryLink name="Spellbook - Noble" id="4839-e9ce-b678-32bd" hidden="false" import="true" sortIndex="3" targetId="9d30-0373-64e2-5580" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Spellbook - Sand Witch" id="2f1d-7847-1f5e-b15b" collapsible="true" hidden="false" sortIndex="1">
+          <constraints>
+            <constraint id="3c51-89cc-0315-75fd" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2"/>
+            <constraint id="c511-0b2d-ba88-b7b3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Fireball" id="3ceb-aa2d-2b54-9746" hidden="false" import="true" targetId="1000-11e2-0937-9685" type="selectionEntry"/>
+            <entryLink name="Flameblast *" id="340e-7d61-db81-8f2a" hidden="false" import="true" targetId="57f1-eb55-0275-ef61" type="selectionEntry"/>
+            <entryLink name="Hammer" id="4895-dcff-2728-eb0f" hidden="false" import="true" targetId="1fd6-4a9e-51ce-6476" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Spell Selection - Sorceress" id="a415-1bcc-08f0-e780" hidden="false">
+      <constraints>
+        <constraint id="3b06-03f3-7805-fa2e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
+        <constraint id="03d5-11f6-b4a4-2ede" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="4"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name=" Spellbook - Desert Kin" id="3beb-f67b-8801-7bf1" hidden="false" import="true" sortIndex="2" targetId="a8af-807c-a685-5851" type="selectionEntryGroup"/>
+        <entryLink name="Spellbook - Noble" id="58b2-e64a-d8c0-7b57" hidden="false" import="true" sortIndex="3" targetId="9d30-0373-64e2-5580" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Spellbook - Sorceress" id="c337-307f-03cd-92cf" collapsible="true" hidden="false" sortIndex="1">
+          <constraints>
+            <constraint id="45d0-7d79-4749-ddcb" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2"/>
+            <constraint id="9e87-a3ae-2e43-a4cd" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Meteor *" id="2be0-5d3d-e730-241c" hidden="false" import="true" targetId="4ffd-e794-1fcd-0549" type="selectionEntry"/>
+            <entryLink name="Thunderclap *" id="6b09-1a54-ae7c-3778" hidden="false" import="true" targetId="fb3d-817e-7dde-6ee2" type="selectionEntry"/>
+            <entryLink name="Zap" id="fcde-0a7f-3dfa-b4c7" hidden="false" import="true" targetId="8156-c369-ee4a-09ab" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>
