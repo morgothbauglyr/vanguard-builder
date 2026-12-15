@@ -3,6 +3,7 @@
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="9" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Forces of the Abyss" id="9221-d03e-f56d-6031" targetId="0894-e38c-85dd-ba12" type="catalogue"/>
+    <catalogueLink name="Spells" id="205b-2d93-28f4-7bd3" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
   </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="Abyssal Dwarf" id="291d-860b-045b-4453" hidden="false"/>
@@ -50,25 +51,6 @@
         <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">12&quot;</characteristic>
         <characteristic name="Dice" typeId="2088-497d-b499-8476">2D8</characteristic>
         <characteristic name="Rules" typeId="b478-b971-cc61-444f">Piercing (1), Reload, Area Effect</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Iron Slam" id="e807-749f-014b-2da6" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any hits are scored, the target is picked up and slammed into the ground. The Piercing of the attack is equivalent to the number of hits scored. For example, if 2 hits are scored, the hits have Piercing (2). If any wounds are suffered, the target
-is Knocked-down.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (n)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Slave to the Flame" id="76f7-1ff5-6144-a220" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">The target suffers 1 automatic hit with Piercing (3). If the model is not killed, it MUST be the first model in its Warband to activate in the following Round. If multiple models must act first before any others, the owning player may choose the order they are activated. Mark the casting model as Fatigued.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (3)</characteristic>
       </characteristics>
     </profile>
     <profile name="FRAGSTIM" id="b31b-ba24-2073-3dee" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
@@ -376,47 +358,6 @@ is Knocked-down.</characteristic>
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Slave to the Flame" id="b5e5-a70e-4abe-6095" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="80ef-90ae-0116-de3f" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="180a-bb11-8097-0589" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-        <categoryLink name="Spell - Faction" id="d324-7be7-a162-2a78" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="8b1a-0eed-58fd-54bf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Slave to the Flame" id="d9c8-9415-766e-d38e" hidden="false" targetId="76f7-1ff5-6144-a220" type="profile"/>
-        <infoLink name="Piercing (n)" id="903b-bbbb-8bcb-4b9c" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
-          <modifiers>
-            <modifier arg="(n" field="name" type="replace" value="(3"/>
-          </modifiers>
-        </infoLink>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Iron Slam" id="5750-9a52-422c-cd80" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="7441-ded6-8331-c149" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="ac44-806c-0184-8fce" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="1adc-28cb-df67-5503" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Iron Slam" id="95cc-1c26-06a5-6d9e" hidden="false" targetId="e807-749f-014b-2da6" type="profile"/>
-        <infoLink name="Piercing (1)" id="fabd-d966-bb38-ecf4" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
-          <modifiers>
-            <modifier arg="(n" field="name" type="replace" value="(1"/>
-          </modifiers>
-        </infoLink>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Blunderbuss" id="1b1c-e246-cf2d-1cf1" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="9c63-036e-4ccf-be76-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
@@ -425,12 +366,16 @@ is Knocked-down.</characteristic>
       <infoLinks>
         <infoLink name="Blunderbuss" id="e82a-af4b-cd97-6008" hidden="false" targetId="b7fa-6c1c-bff0-af57" type="profile"/>
         <infoLink name="Reload" id="7eb5-9c86-004a-2961" hidden="false" targetId="607b-a841-9e41-92c0" type="rule"/>
-        <infoLink name="Piercing (1)" id="5889-5c70-253a-5f41" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+        <infoLink name="Piercing (n)" id="5889-5c70-253a-5f41" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Breath" id="eff9-ddbd-881b-f425" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule"/>
+        <infoLink name="Breath" id="eff9-ddbd-881b-f425" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Rocket Launcher" id="4b6c-f81c-df00-22cb" collective="false" hidden="false" import="true" type="upgrade">
@@ -442,7 +387,7 @@ is Knocked-down.</characteristic>
         <infoLink name="Rocket Launcher" id="e75a-0bb0-1941-6137" hidden="false" targetId="020a-fa42-bf05-6dee" type="profile"/>
         <infoLink name="Reload" id="39ee-d396-fb96-5851" hidden="false" targetId="607b-a841-9e41-92c0" type="rule"/>
         <infoLink name="Rocket Launcher" id="50b2-93fa-873c-7c89" hidden="false" targetId="1355-f660-27c0-2ae1" type="profile"/>
-        <infoLink name="Piercing (1)" id="b225-0241-67d0-ed99" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+        <infoLink name="Piercing (n)" id="b225-0241-67d0-ed99" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -483,7 +428,7 @@ is Knocked-down.</characteristic>
       </entryLinks>
       <infoLinks>
         <infoLink name="Slave Orc" id="de63-78e6-9d5f-b2b5" hidden="false" targetId="e8be-ef92-d8cf-d8b0" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="aee4-1251-5f7f-c906" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="aee4-1251-5f7f-c906" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -612,7 +557,7 @@ is Knocked-down.</characteristic>
         <infoLink name="INFERNAL INFLUENCE" id="814d-b2ae-2c9d-9a95" hidden="false" targetId="4c5d-8951-372b-7738" type="profile"/>
         <infoLink name="Overmaster" id="5851-26e4-8dd2-c64d" hidden="false" targetId="9688-dc5a-13fd-7e68" type="profile"/>
         <infoLink name="Steady" id="3760-8885-1a38-21be" hidden="false" targetId="b26e-9018-2d56-fa19" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="18c9-05ce-41dd-052b" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="18c9-05ce-41dd-052b" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -828,8 +773,8 @@ is Knocked-down.</characteristic>
       <infoLinks>
         <infoLink name="Immortal Guardian" id="d420-fe1b-02be-13b6" hidden="false" targetId="4f44-90b2-4868-fdc9" type="profile"/>
         <infoLink name="GIFT OF IMMORATLITY" id="ff52-ad4e-ad22-7a33" hidden="false" targetId="3c6b-3da0-684b-a0ac" type="profile"/>
-        <infoLink name="Regenerate (6+)" id="cfa2-33cd-93fe-d2bd" hidden="false" targetId="2314-80d9-833b-9841" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="33f8-cf03-5582-09fc" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Regenerate (n+)" id="cfa2-33cd-93fe-d2bd" hidden="false" targetId="2314-80d9-833b-9841" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="33f8-cf03-5582-09fc" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -1023,7 +968,7 @@ is Knocked-down.</characteristic>
       </entryLinks>
       <infoLinks>
         <infoLink name="Abyssal Halfbreed" id="81ad-0f17-aab1-f4ed" hidden="false" targetId="8a5c-88ed-4640-4fdf" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="9edd-2368-7ed1-af06" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="9edd-2368-7ed1-af06" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -1067,23 +1012,6 @@ is Knocked-down.</characteristic>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name=" Spellbook - Abyssal Dwarfs" id="c041-2c13-4152-ed82" collapsible="true" collective="false" hidden="false" import="true">
-      <entryLinks>
-        <entryLink name="Iron Slam" id="c73e-2c15-7e46-e23e" collective="false" hidden="false" import="true" targetId="5750-9a52-422c-cd80" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>

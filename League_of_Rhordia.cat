@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue name="League of Rhordia" id="ab31-6738-d472-dd41" authorContact="
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Spells" id="3a25-e08a-0481-ae53" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
+  </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="Halfling" id="ed7a-47d1-f2bd-e911" hidden="false"/>
   </categoryEntries>
@@ -24,24 +27,6 @@
 addition, remove any Fatigue counter the model has on it. 
 HALFLING models that are killed by a Melee attack can make a Nerve test, even if they were Knocked-down to try and get a Down But Not Out result. If the model survives, place a Fatigue counter on it and leave it Standing (it is not Knocked-down). 
 This ability may be used more than once per Round.</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Illusory Bombard" id="1752-3756-cb32-45de" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1), Area Effect (2”/1D8)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Celestial Screen" id="c47c-8581-9135-39da" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll required. Target a friendly model within range, even if they are Engaged. The model receives a +1 Ar bonus until the end of the Round (i.e. 6+ becomes 5+) to a maximum of 2+.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
       </characteristics>
     </profile>
     <profile name="Rhor Marksman" id="f2b8-388a-3694-0080" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
@@ -175,32 +160,6 @@ HALFLING models that are killed by a Melee attack can make a Nerve test, even if
     </profile>
   </sharedProfiles>
   <sharedSelectionEntries>
-    <selectionEntry name="Celestial Screen" id="dd1c-5ff2-e105-2c2d" collective="false" hidden="false" import="true" type="upgrade">
-      <constraints>
-        <constraint id="0900-b38d-43b3-d1d0" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Celestial Screen" id="788c-3a95-1e88-f4c1" hidden="false" targetId="c47c-8581-9135-39da" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Illusory Bombard" id="c88a-b5c6-944d-c4a9" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="0bf9-0043-cf65-b39c" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="3112-eef9-2a5d-5f6b" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="bd16-e3d2-1d31-286e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Illusory Bombard" id="77d0-79c0-e4c1-4c64" hidden="false" targetId="1752-3756-cb32-45de" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Faction Abilties" id="eb75-9a37-252f-6e2c" hidden="false" import="true" type="upgrade">
       <categoryLinks>
         <categoryLink name="Faction Ability" id="2718-353d-b1df-eef1" hidden="false" primary="true" targetId="b736-f2bd-d93d-6b4d"/>

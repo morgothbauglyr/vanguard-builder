@@ -3,6 +3,7 @@
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Shared Units" id="839b-dcaa-168d-7e7f" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
+    <catalogueLink name="Spells" id="9197-86e1-df09-1113" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
   </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="Villein" id="9542-f6e8-0aef-faa0" hidden="false"/>
@@ -25,24 +26,6 @@
         <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
         <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">When you activate a COMMAND model.</characteristic>
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Until the end of the Round, all friendly (Human, Knight) models that start an activation within 6” of the COMMAND model add 2 to their Sp stat, to a maximum of Sp 10.</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Mist of Faith" id="dd56-8cb3-7e8d-5dd9" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll required. Until the end of the Round, all Melee and Ranged attacks against friendly models within 6” of this spellcaster suffer a -1 modifier to hit.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Mist of Faith (Boosted)" id="e20f-3c79-bd3f-db84" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll required. Until the end of the Round, all Melee and Ranged attacks against friendly models within 6” of this spellcaster suffer a -2 modifier to hit.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
       </characteristics>
     </profile>
     <profile name="Bowman" id="208e-a816-e834-e7e2" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
@@ -169,43 +152,6 @@ Fatigued.</characteristic>
     <rule name="Inspiring (Villeins Only)" id="e94f-6d40-54d2-9d8b" hidden="false" page="38" publicationId="8be5-5fc0-pubN68576"/>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Mist of Faith" id="54c1-0b9b-d6c5-9617" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="9c21-ffbe-c3e6-ef80" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="b3b3-ba03-569a-1db6" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Mist of Faith (Boosted)" id="b180-ba44-ab1c-675d" hidden="false" targetId="e20f-3c79-bd3f-db84" type="profile"/>
-        <infoLink name="Mist of Faith" id="7e4d-742b-fa10-9239" hidden="false" targetId="dd56-8cb3-7e8d-5dd9" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Water’s Blessing" id="b644-c2f0-94bc-8bdd" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="22ba-3cf1-b67e-c214" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="b094-f534-2a20-2291" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Pathfinder" id="eae5-89c5-5b78-712d" hidden="false" targetId="d784-105b-8a37-5071" type="rule"/>
-        <infoLink name="Vicious" id="eee5-593d-27c8-4863" hidden="false" targetId="7ab6-3cc6-82ce-2437" type="rule"/>
-      </infoLinks>
-      <profiles>
-        <profile name="Water’s Blessing" id="21a8-e29a-4bd5-fb61" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-          <characteristics>
-            <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-            <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-            <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-            <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a single friendly model. If any successful hits are caused, that model gains Pathfinder and Vicious and adds 1 bonus die for Melee attacks until the end of the Round.</characteristic>
-            <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-          </characteristics>
-        </profile>
-      </profiles>
-    </selectionEntry>
     <selectionEntry name="Bowman" id="2a62-051f-1495-e2f3" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Grunt" id="83df-d6ed-3f98-7da1" hidden="false" primary="true" targetId="acf5-674c-f31b-80a2"/>
@@ -324,7 +270,7 @@ Fatigued.</characteristic>
         <infoLink name="Mounted Knight" id="7ecb-06a9-8e64-fa60" hidden="false" targetId="0ef9-8b51-56b7-783f" type="profile"/>
         <infoLink name="Headstrong" id="0308-ccf4-b087-6fb8" hidden="false" targetId="895c-93e1-e820-84d0" type="rule"/>
         <infoLink name="Cavalry" id="a7b9-97a3-c5cd-072c" hidden="false" targetId="8a34-74be-5d22-bf2e" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="f08e-c4d0-a05d-029b" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="f08e-c4d0-a05d-029b" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -434,7 +380,7 @@ Fatigued.</characteristic>
         <infoLink name="Headstrong" id="f272-c7c0-5e95-9684" hidden="false" targetId="895c-93e1-e820-84d0" type="rule"/>
         <infoLink name="Defender" id="3e44-41a1-076c-9cb5" hidden="false" targetId="a9d4-371e-0de9-bb9d" type="rule"/>
         <infoLink name="Inspiring" id="2eca-cef8-1909-73ce" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="7a41-c13f-39f3-2d73" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="7a41-c13f-39f3-2d73" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>

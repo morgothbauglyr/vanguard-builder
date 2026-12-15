@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue name="Forces of the Abyss" id="0894-e38c-85dd-ba12" authorContact="
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Spells" id="8c3e-2946-513c-ee3e" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
+  </catalogueLinks>
   <entryLinks>
     <entryLink name="Abyssal Guard" id="6b95-8a7f-b6e4-ca54" hidden="false" import="true" targetId="1864-7997-9702-5899" type="selectionEntry"/>
     <entryLink name="Abyssal Warlock" id="a496-3b63-aaf1-b19e" hidden="false" import="true" targetId="d6cb-8684-a42a-81c4" type="selectionEntry"/>
@@ -240,24 +243,6 @@
         <characteristic name="Rules" typeId="b478-b971-cc61-444f">Piercing (1)</characteristic>
       </characteristics>
     </profile>
-    <profile name="Immolation" id="a40c-5fdd-92aa-a823" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll is required to hit the target. The target suffers 1 automatic hit. If a wound is caused, the target suffers another automatic hit as the flames continue to burn. Repeat this process until the target is either dead or the flames are put out by a successful Armour roll.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Torment" id="31d5-848a-5e09-c81c" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll is required to hit the target. The target must make 2 Nerve tests. For each test that is failed, the target suffers a wound with no Armour roll possible.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
     <profile name="Tormented Soul" id="ec4c-397a-ce71-7582" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
@@ -354,30 +339,6 @@
           </modifiers>
         </infoLink>
         <infoLink name="Firebolt" id="3d2c-98dd-de01-900a" hidden="false" targetId="058d-0390-054b-d6b2" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Torment" id="af6c-5561-9fcc-ce40" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="c0d5-f49c-73a9-ea5c" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="b928-9455-faa1-020e" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="71df-2b55-ec1e-d143" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <infoLinks>
-        <infoLink name="Torment" id="e1c3-5d6a-78cb-ce4c" hidden="false" targetId="31d5-848a-5e09-c81c" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Immolation" id="7784-ddd2-5aec-93d0" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell - Faction" id="fa0b-1620-08b7-7c5e" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-        <categoryLink name="Spell" id="f1c5-b0f0-ea91-b9d9" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="e0ad-cfc3-848c-2755" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <infoLinks>
-        <infoLink name="Immolation" id="2a2a-86a7-d8c5-bbee" hidden="false" targetId="a40c-5fdd-92aa-a823" type="profile"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Abyssal Guard" id="1864-7997-9702-5899" collective="false" hidden="false" import="true" type="model">
@@ -1011,39 +972,6 @@
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name=" Spellbook - Abyss" id="30c3-93d4-728b-b6b6" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="true">
-      <entryLinks>
-        <entryLink name="Immolation" id="0539-f3cd-0878-302e" collective="false" hidden="false" import="true" targetId="7784-ddd2-5aec-93d0" type="selectionEntry">
-          <costs>
-            <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-          </costs>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Torment" id="5cc4-5d2f-4e42-9e85" collective="false" hidden="false" import="true" targetId="af6c-5561-9fcc-ce40" type="selectionEntry">
-          <costs>
-            <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-          </costs>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name=" Spell Selection - Abyssal Warlock" id="8511-64e9-6697-f7e8" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="0894-e38c-pubd1e2938">
       <constraints>
         <constraint id="efdb-399f-b614-eb7b" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>

@@ -3,6 +3,7 @@
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Shared Units" id="0b72-e1dd-e7ad-f520" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
+    <catalogueLink name="Spells" id="54ba-c1f0-e450-ee8b" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
   </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="Salamander" id="6b7c-7596-f6d2-7b04" hidden="false"/>
@@ -64,24 +65,6 @@
         <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">1</characteristic>
         <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">any time a model of type SALAMANDER rolls to hit with either a Melee or Ranged attack.</characteristic>
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">After re-rolling any dice from other sources, Spend the Power to reroll a single die that failed to hit. As normal however, you cannot re-roll a re-roll.</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Feel the Burn" id="ecb3-c645-06ab-c6b5" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Cast on a single friendly model of type SALAMANDER within range, even if it is Engaged. Roll 2D8 to hit with a -2 modifier. If any hits are scored, instead of damage the target gains Crushing Strength (2) or modifies its Crushing Strength by +2 until the end of the Round.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Crushing Strength (2)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Shimmer" id="44a4-47fd-ce55-1e4f" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Enemy models targeting the caster, or friendly models that are within 9” of the caster, suffer a -1 modifier to hit with all attacks. This lasts until the end of the Round. Place a spell effect marker on the casting model as a reminder.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
       </characteristics>
     </profile>
     <profile name="Salamander Unblooded" id="e13b-b0d4-b8a7-fdbc" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
@@ -426,25 +409,13 @@ All group members must finish their movement within 6” of each other.</charact
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Shimmer" id="32da-238e-d143-6c98" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="72d8-a825-a420-6780" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="f37f-7cd9-a2fc-01d7" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Shimmer" id="abc1-0552-9e0c-6118" hidden="false" targetId="44a4-47fd-ce55-1e4f" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Acid Spit" id="3ae3-3a74-193d-2b3b" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="475d-ea06-9767-fb2b-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
         <constraint id="475d-ea06-9767-fb2b-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
       </constraints>
       <infoLinks>
-        <infoLink name="Piercing (1)" id="7006-bfce-2b5a-4f81" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+        <infoLink name="Piercing (n)" id="7006-bfce-2b5a-4f81" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -474,23 +445,6 @@ All group members must finish their movement within 6” of each other.</charact
         <infoLink name="Building Inferno" id="b792-f4b3-cf5d-14a9" hidden="false" targetId="e37c-1d4d-627b-46e9" type="rule"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Feel the Burn" id="fba1-0342-78cd-8a03" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell - Faction" id="2c06-f982-f5c5-ac6d" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-        <categoryLink name="Spell" id="fcc1-0dc7-eee7-6eb2" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="dde5-3ed7-5db8-524c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <infoLinks>
-        <infoLink name="Feel the Burn" id="e2df-49ee-c1c3-f1d3" hidden="false" targetId="ecb3-c645-06ab-c6b5" type="profile"/>
-        <infoLink name="Crushing Strength (n)" id="8190-962a-ba3d-9d82" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
-          <modifiers>
-            <modifier arg="(n" field="name" type="replace" value="(2"/>
-          </modifiers>
-        </infoLink>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Salamander Unblooded" id="b4e7-de81-8b2e-2577" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Grunt" id="1d00-86a3-3562-5fcc" hidden="false" primary="true" targetId="acf5-674c-f31b-80a2"/>
@@ -510,7 +464,7 @@ All group members must finish their movement within 6” of each other.</charact
       </entryLinks>
       <infoLinks>
         <infoLink name="Salamander Unblooded" id="de5c-748f-86f9-0960" hidden="false" targetId="e13b-b0d4-b8a7-fdbc" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="181e-ac54-6b8a-df22" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="181e-ac54-6b8a-df22" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -576,7 +530,7 @@ All group members must finish their movement within 6” of each other.</charact
       </entryLinks>
       <infoLinks>
         <infoLink name="Salamander Prime" id="0424-22c7-0743-2dd0" hidden="false" targetId="c1e7-fdc1-e59c-b188" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="8a38-5279-3c4e-1fa0" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="8a38-5279-3c4e-1fa0" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(2">
               <conditions>
@@ -620,7 +574,7 @@ All group members must finish their movement within 6” of each other.</charact
       <infoLinks>
         <infoLink name="ORDEAL OF FIRE" id="6143-cca4-03aa-d6b2" hidden="false" targetId="357d-7c14-7665-ae18" type="profile"/>
         <infoLink name="Salamander Veteran" id="d5ce-e64d-313b-5b10" hidden="false" targetId="91c4-6cb7-9198-d0f6" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="3a5d-383e-8474-cdf8" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="3a5d-383e-8474-cdf8" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -659,7 +613,7 @@ All group members must finish their movement within 6” of each other.</charact
         <infoLink name="Ceremonial Guard" id="0bca-98fa-c2b0-3b8d" hidden="false" targetId="e5c8-2b0e-75f6-2bf7" type="profile"/>
         <infoLink name="Brothers in Arms" id="fb06-35d4-0c73-dfcc" hidden="false" targetId="0007-21d3-a56c-c645" type="rule"/>
         <infoLink name="Rekindle the Embers" id="face-bb2f-a2ed-5d20" hidden="false" targetId="3429-95d3-0f47-64ca" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="4d04-021f-9042-7267" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="4d04-021f-9042-7267" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -758,7 +712,7 @@ All group members must finish their movement within 6” of each other.</charact
         <infoLink name="Corsair" id="90ec-ceae-9c63-a188" hidden="false" targetId="8855-cc31-4399-c573" type="profile"/>
         <infoLink name="Blazing Brands" id="a54c-1c65-06be-c076" hidden="false" targetId="a7aa-6bbd-9d27-6f54" type="rule"/>
         <infoLink name="Scout" id="6fd5-cbc2-9ade-6391" hidden="false" targetId="5209-65f6-aa6e-7643" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="b4d1-b08d-d739-e87d" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="b4d1-b08d-d739-e87d" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -791,7 +745,7 @@ All group members must finish their movement within 6” of each other.</charact
       <infoLinks>
         <infoLink name="SAVAGE ROAR" id="203b-0dfd-7455-5e05" hidden="false" targetId="cc65-7633-907a-bdc4" type="profile"/>
         <infoLink name="Tyrant" id="4d97-be47-2b21-38d3" hidden="false" targetId="deba-6c79-2a00-674a" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="4a82-8fab-46b6-23ad" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="4a82-8fab-46b6-23ad" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -891,7 +845,7 @@ All group members must finish their movement within 6” of each other.</charact
         <infoLink name="SHIELD WALL" id="5dfe-d015-1a82-d7cb" hidden="false" targetId="2c1b-7f2a-05cd-8231" type="profile"/>
         <infoLink name="Ceremonial Guard Captain" id="8733-e9dd-302f-a5f4" hidden="false" targetId="e73f-100c-ca70-16d0" type="profile"/>
         <infoLink name="Rekindle the Embers" id="eba2-e415-e629-304d" hidden="false" targetId="3429-95d3-0f47-64ca" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="1f3d-7e04-e87c-caf0" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="1f3d-7e04-e87c-caf0" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
         <infoLink name="Headstrong" id="4ffe-840e-8af2-1b45" hidden="false" targetId="895c-93e1-e820-84d0" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
@@ -981,7 +935,7 @@ All group members must finish their movement within 6” of each other.</charact
             <modifier arg="(n" field="name" type="replace" value="(7"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Crushing Strength (1)" id="c6be-0ddb-dd6a-18e4" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="c6be-0ddb-dd6a-18e4" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -1046,11 +1000,7 @@ All group members must finish their movement within 6” of each other.</charact
       </constraints>
       <entryLinks>
         <entryLink name=" Spellbook - Salamanders" id="bbb2-e97c-a07e-ff1a" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="c97d-225f-e168-e62e" type="selectionEntryGroup"/>
-        <entryLink name="Spellbook - Noble" id="09a6-6feb-71cc-7cc8" hidden="false" import="true" sortIndex="3" targetId="9d30-0373-64e2-5580" type="selectionEntryGroup">
-          <modifiers>
-            <modifier field="defaultSelectionEntryId" type="set" value="ea4c-0964-9808-087e"/>
-          </modifiers>
-        </entryLink>
+        <entryLink name="Spellbook - Noble (Salamander)" id="09a6-6feb-71cc-7cc8" hidden="false" import="true" sortIndex="3" targetId="51f4-d9a7-14bd-e811" type="selectionEntryGroup"/>
       </entryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup name="Spellbook - Mage-Priest" id="1be4-d977-7bda-565c" hidden="false" sortIndex="1">
@@ -1064,39 +1014,6 @@ All group members must finish their movement within 6” of each other.</charact
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name=" Spellbook - Salamanders" id="c97d-225f-e168-e62e" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="true">
-      <constraints>
-        <constraint id="ddd2-78d9-37a3-dddb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Shimmer" id="31f0-7dac-df8c-b7a0" collective="false" hidden="false" import="true" targetId="32da-238e-d143-6c98" type="selectionEntry">
-          <constraints>
-            <constraint id="2a6a-511d-5074-d6d3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" scope="parent" shared="true" type="atLeast" value="2"/>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" scope="parent" shared="true" type="atLeast" value="3"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Feel the Burn" id="94d9-9ed4-26c3-a809" hidden="false" import="true" targetId="fba1-0342-78cd-8a03" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>

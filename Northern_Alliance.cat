@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue name="Northern Alliance" id="257e-724d-d140-2297" authorContact="
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Spells" id="e50a-a40e-5b9e-1204" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
+  </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="Northern Alliance" id="1c60-4335-548d-3af5" hidden="false"/>
   </categoryEntries>
@@ -232,38 +235,11 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (1), Inspiring</characteristic>
       </characteristics>
     </profile>
-    <profile name="Hold Fast" id="fa24-60c0-7b61-3b45" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly model, even if it is Engaged. For the remainder of the Round, that model has a +1 modifier to any Nerve tests it is required to make and may add 1 bonus die to any Armour rolls it must take.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Hold Fast (Boosted)" id="ae04-a52c-f06c-adc6" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly model, even if it is Engaged. For the remainder of the Round, that model has a +2 modifier to any Nerve tests it is required to make and may add 2 bonus die to any Armour rolls it must take.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
     <profile name="Icy Breath" id="ed58-6f28-0b45-a276" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
       <characteristics>
         <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">9&quot;</characteristic>
         <characteristic name="Dice" typeId="2088-497d-b499-8476">3D8</characteristic>
         <characteristic name="Rules" typeId="b478-b971-cc61-444f">Power Cost (2), Breath, Piercing (1)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Winter’s Bite" id="c726-bf12-df2a-2992" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If the target suffers any wounds, it is Knocked-down and marked as Fatigued.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
       </characteristics>
     </profile>
     <profile name="HARDY VETERANS" id="aeb2-16eb-3c7f-466d" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
@@ -304,37 +280,6 @@
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Hold Fast" id="3d8c-4bad-b9e2-97ad" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="2f06-36fe-5176-a36d" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="bd29-6b58-128b-ccef" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="b33e-c0f1-205e-2cb2" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Hold Fast (Boosted)" id="5224-fdcc-6b3c-c3cf" hidden="false" targetId="ae04-a52c-f06c-adc6" type="profile"/>
-        <infoLink name="Hold Fast" id="59ea-ec22-fe4f-768e" hidden="false" targetId="fa24-60c0-7b61-3b45" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Winter’s Bite" id="1a7a-2ab5-8462-8622" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="6e00-93a3-2f48-e5b8" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="1102-702c-aa77-bee0" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="0b3f-574e-d2b8-f87f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Winter’s Bite" id="36c4-d956-b369-0499" hidden="false" targetId="c726-bf12-df2a-2992" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Frosthammer" id="62d4-ccf4-1150-dd04" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
       <categoryLinks>
         <categoryLink name="Has Crushing Strength" id="d600-ee65-a54a-197f" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
@@ -343,7 +288,7 @@
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="1"/>
       </costs>
       <infoLinks>
-        <infoLink name="Crushing Strength (1)" id="7d2b-03ed-9b58-a05a" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="7d2b-03ed-9b58-a05a" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
         <infoLink name="Frost Hammer" id="c5d6-b523-4647-cc52" hidden="false" targetId="79a0-5d5c-4b24-84a8" type="rule"/>
       </infoLinks>
     </selectionEntry>
@@ -370,7 +315,7 @@
       </costs>
       <infoLinks>
         <infoLink name="Icy Breath" id="c767-21a1-9a45-7987" hidden="false" targetId="ed58-6f28-0b45-a276" type="profile"/>
-        <infoLink name="Power Cost (2)" id="03e0-5123-5888-285f" hidden="false" targetId="520b-88f6-e24c-081b" type="rule"/>
+        <infoLink name="Power Cost (n)" id="03e0-5123-5888-285f" hidden="false" targetId="520b-88f6-e24c-081b" type="rule"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Dwarf Clansman" id="8e97-95d1-cdc2-a553" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
@@ -513,7 +458,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Huscarl" id="215b-6071-94be-5c3d" hidden="false" targetId="4acd-492e-018d-fe16" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="f197-23db-15aa-94bc" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="f197-23db-15aa-94bc" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -545,7 +490,7 @@
         <infoLink name="Ice Blade" id="4be7-8502-b7f5-16f8" hidden="false" targetId="0a68-095a-a923-41c5" type="profile"/>
         <infoLink name="6th Sense" id="2876-8767-b0ec-5beb" hidden="false" targetId="fa8a-67fe-b077-d4f8" type="rule"/>
         <infoLink name="Bloodlust" id="22fe-e8d3-d454-1a09" hidden="false" targetId="4298-bc07-8bde-44db" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="ba0c-7e83-440e-8224" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="ba0c-7e83-440e-8224" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -689,7 +634,7 @@
             <modifier arg="(n)" field="name" type="replace" value="(2)"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Regenerate (6+)" id="1cd5-b43f-b428-8f2e" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="1cd5-b43f-b428-8f2e" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
@@ -728,7 +673,7 @@
             <modifier arg="(n)" field="name" type="replace" value="(2)"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Regenerate (6+)" id="6147-dd33-f146-06af" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="6147-dd33-f146-06af" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
@@ -759,7 +704,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Thegn" id="27cc-27e5-a3fe-6367" hidden="false" targetId="3838-b5f4-c1c0-d89b" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="d14f-a841-feaf-c9fa" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="d14f-a841-feaf-c9fa" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>

@@ -76,6 +76,51 @@ Elemental Fire, before any dice are rolled.</characteristic>
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (2), Smash, Steady</characteristic>
       </characteristics>
     </profile>
+    <profile name="Battle-Cat" id="1433-50de-9c3a-0b61" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">6+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Cavalry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Citizen Militia" id="5ec0-421c-e488-a6bd" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">6+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">1</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">1D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac"/>
+      </characteristics>
+    </profile>
+    <profile name="Citizen Watchman" id="a93f-91e9-98b4-1ada" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">6+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">5+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">1</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">1D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">2D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac"/>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedSelectionEntries>
     <selectionEntry name="Fire Elemental" id="f247-f99c-3b8e-3fe4" collective="false" hidden="false" import="true" type="model">
@@ -102,7 +147,7 @@ Elemental Fire, before any dice are rolled.</characteristic>
       </entryLinks>
       <infoLinks>
         <infoLink name="Fire Elemental" id="4193-f9a4-2f3d-2a77" hidden="false" targetId="04bc-9fb6-7a0c-3e5b" type="profile"/>
-        <infoLink name="Regenerate (6+)" id="2f5b-cec5-0b96-2677" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="2f5b-cec5-0b96-2677" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
@@ -136,7 +181,7 @@ Elemental Fire, before any dice are rolled.</characteristic>
       </entryLinks>
       <infoLinks>
         <infoLink name="Water Elemental" id="5dce-9af2-87ec-772d" hidden="false" targetId="78ef-ac90-6fc1-b471" type="profile"/>
-        <infoLink name="Regenerate (6+)" id="51e9-92d1-7db6-5280" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="51e9-92d1-7db6-5280" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
@@ -165,7 +210,11 @@ Elemental Fire, before any dice are rolled.</characteristic>
       </costs>
       <infoLinks>
         <infoLink name="Elemental Fire" id="ac75-7bd6-ca85-8e05" hidden="false" targetId="f46c-ab9b-b408-8840" type="profile"/>
-        <infoLink name="Breath" id="6063-82dc-f4ca-3732" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule"/>
+        <infoLink name="Breath" id="6063-82dc-f4ca-3732" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Troll" id="ec50-2bdc-3864-2472" collective="false" hidden="false" import="true" type="model">
@@ -192,7 +241,7 @@ Elemental Fire, before any dice are rolled.</characteristic>
             <modifier arg="(n" field="name" type="replace" value="(2"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Regenerate (6+)" id="ffd6-9fdb-d476-ac90" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="ffd6-9fdb-d476-ac90" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
@@ -234,6 +283,90 @@ Elemental Fire, before any dice are rolled.</characteristic>
       </infoLinks>
       <modifiers>
         <modifier field="6652-2c4a-4a0a-4ebc" type="increment" value="1">
+          <repeats>
+            <repeat childId="model" field="limit::b888-e3bd-8798-6364" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Battle-Cat" id="8679-4b69-160c-85f3" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Support" id="b932-4e37-de68-a4a3" hidden="false" primary="true" targetId="c194-28e4-665e-319c"/>
+        <categoryLink name="Beast" id="8054-763c-178a-159c" hidden="false" primary="false" targetId="46ca-5ca3-a00c-938e"/>
+        <categoryLink name="Model" id="ec3e-75ef-a112-8b2d" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="dbdf-1884-4a9a-13fa" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="17"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Battle-Cat" id="122e-5464-0c80-1723" hidden="false" targetId="1433-50de-9c3a-0b61" type="profile"/>
+        <infoLink name="Bloodlust" id="03be-9552-06c9-0acf" hidden="false" targetId="4298-bc07-8bde-44db" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="dbdf-1884-4a9a-13fa" type="increment" value="1">
+          <repeats>
+            <repeat childId="model" field="limit::b888-e3bd-8798-6364" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Citizen Milita" id="b600-5890-cd7f-d964" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Grunt" id="bde7-9333-0eab-e896" hidden="false" primary="true" targetId="acf5-674c-f31b-80a2"/>
+        <categoryLink name="Troop" id="d4f2-8cc1-6c6b-c5e6" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
+        <categoryLink name="Elf" id="85ed-eae5-0a6e-0fe7" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Model" id="3a1d-7940-cd97-78e1" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="7d97-651d-e086-57df" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="8"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="91c3-50f5-41c2-0b1f" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Citizen Levy" id="1b6e-2af6-d535-94f7" hidden="false" targetId="5ec0-421c-e488-a6bd" type="profile"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="7d97-651d-e086-57df" type="increment" value="1">
+          <repeats>
+            <repeat childId="model" field="limit::b888-e3bd-8798-6364" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Citizen Watchman *" id="afe1-0d2f-57f5-8402" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Grunt" id="7ce6-d1a3-66d1-cdef" hidden="false" primary="true" targetId="acf5-674c-f31b-80a2"/>
+        <categoryLink name="Troop" id="7e2d-8272-b6f3-344a" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
+        <categoryLink name="Elf" id="6293-082e-2150-d6ef" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Model" id="a75c-3bcf-ec99-4c21" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="d93d-3373-d5cb-bc91" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="1e35-9717-b5ed-ad82" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name="Bow" id="ffb2-529c-d83a-7621" hidden="false" import="true" targetId="7487-3e07-b4f1-eda5" type="selectionEntry">
+          <constraints>
+            <constraint id="dd07-7afb-c1f1-182e-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="dd07-7afb-c1f1-182e-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Citizen Watchman" id="5c5a-ebb9-c0a0-7094" hidden="false" targetId="a93f-91e9-98b4-1ada" type="profile"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="d93d-3373-d5cb-bc91" type="increment" value="1">
           <repeats>
             <repeat childId="model" field="limit::b888-e3bd-8798-6364" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
           </repeats>

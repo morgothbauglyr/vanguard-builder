@@ -3,6 +3,7 @@
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Shared Units" id="6fd7-ccef-1f3f-f9ba" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
+    <catalogueLink name="Spells" id="d75f-c652-0294-044e" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
   </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="Neritican" id="130e-52f0-0f36-1c32" hidden="false"/>
@@ -323,52 +324,6 @@ with Crushing Strength (2).</description>
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Crushing Pressure" id="3e97-62a4-37d3-7986" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="4568-90af-32ee-65e5" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="6fa7-7ba1-76d1-ae4e" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="1cd1-2f3c-56ab-e4a6" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <profiles>
-        <profile name="Crushing Pressure" id="a7db-0f45-ce00-378a" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-          <characteristics>
-            <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-            <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-            <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-            <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If the target suffers any wounds, they are pinned in place and cannot make any Walk or Run actions for the rest of this Round.</characteristic>
-            <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1)</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-    </selectionEntry>
-    <selectionEntry name="Riptide" id="d1e0-1b53-1c49-d174" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="265a-d868-5779-54f9" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="09f9-b341-8da9-3374" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="e7cb-440b-d885-e39f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <profiles>
-        <profile name="Riptide" id="e2d0-2afd-b58f-32f5" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-          <characteristics>
-            <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-            <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-            <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-            <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target an enemy model even if it is Engaged. The model is moved 3” (as directly and as far as possible) away from the caster, making Armour rolls if forced to Break Away as normal. The model must then make a Nerve test. If it fails, it is Knocked-down. Models with Steady may roll to avoid this as normal.</characteristic>
-            <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-          </characteristics>
-        </profile>
-      </profiles>
-    </selectionEntry>
     <selectionEntry name="Faction Abilities" id="3375-7ba9-41b6-9972" hidden="false" import="true" type="upgrade">
       <categoryLinks>
         <categoryLink name="Faction Ability" id="2cd0-1cd7-b9e1-ad28" hidden="false" primary="true" targetId="b736-f2bd-d93d-6b4d"/>
@@ -532,7 +487,7 @@ with Crushing Strength (2).</description>
         <infoLink name="Riverguard Treeleaper" id="694e-a073-93bf-9cec" hidden="false" targetId="fe29-4536-d699-a565" type="profile"/>
         <infoLink name="Pathfinder" id="028d-de70-13d2-d575" hidden="false" targetId="d784-105b-8a37-5071" type="rule"/>
         <infoLink name="Stealthy" id="b97d-0289-3d54-d65b" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="abc3-9a3d-4281-2197" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="abc3-9a3d-4281-2197" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
         <infoLink name="Death from Above" id="7250-7a85-2ec0-2401" hidden="false" targetId="cc6a-f638-8528-fe79" type="rule"/>
         <infoLink name="BOUNDER" id="461e-1551-deee-3199" hidden="false" targetId="8701-5553-c6e5-1004" type="profile"/>
       </infoLinks>
@@ -707,7 +662,7 @@ with Crushing Strength (2).</description>
       </entryLinks>
       <infoLinks>
         <infoLink name="Naiad Centurion" id="704b-a21d-be20-a0e6" hidden="false" targetId="2e56-d145-318b-93e6" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="54b8-d63f-83ea-aad1" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="54b8-d63f-83ea-aad1" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
         <infoLink name="Inspiring" id="2f5f-9585-1942-52ea" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
         <infoLink name="Regenerate (n+)" id="6407-e377-3acc-baae" hidden="false" targetId="2314-80d9-833b-9841" type="rule"/>
         <infoLink name="BATTLE RAGE" id="1037-9941-b5f9-7c5f" hidden="false" targetId="b261-1cc2-d69c-f8ca" type="profile"/>
@@ -781,7 +736,7 @@ with Crushing Strength (2).</description>
         <infoLink name="Smash" id="422a-5a45-e6eb-b93f" hidden="false" targetId="68df-368d-fd73-8e4b" type="rule"/>
         <infoLink name="TONGUE LASH" id="b64f-52fb-69a2-83e9" hidden="false" targetId="24de-0216-0e14-f689" type="profile"/>
         <infoLink name="Regenerate (n+)" id="da80-8f09-c4c0-cf3d" hidden="false" targetId="2314-80d9-833b-9841" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="6a10-19ca-ff5a-e286" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="6a10-19ca-ff5a-e286" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
         <infoLink name="Defensive Toxins" id="9797-c1e0-c979-9d0c" hidden="false" targetId="f2b2-cbe4-1910-bb06" type="rule"/>
         <infoLink name="Steady" id="287b-436b-a2d2-2537" hidden="false" targetId="b26e-9018-2d56-fa19" type="rule"/>
         <infoLink name="Cavalry" id="58e6-9efe-21d4-d7a3" hidden="false" targetId="8a34-74be-5d22-bf2e" type="rule"/>
@@ -828,7 +783,7 @@ with Crushing Strength (2).</description>
             <modifier arg="(n" field="name" type="replace" value="(7+"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Crushing Strength (1)" id="f34d-b2a6-0408-5787" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="f34d-b2a6-0408-5787" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
         <infoLink name="Defensive Toxins" id="4d75-f713-8b01-c686" hidden="false" targetId="f2b2-cbe4-1910-bb06" type="rule"/>
         <infoLink name="Steady" id="2812-fe94-e41a-cbc1" hidden="false" targetId="b26e-9018-2d56-fa19" type="rule"/>
         <infoLink name="Cavalry" id="7ad0-ff56-5f9f-9557" hidden="false" targetId="8a34-74be-5d22-bf2e" type="rule"/>

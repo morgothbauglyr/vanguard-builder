@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue name="The Herd" id="e88b-1a93-1655-8518" authorContact="
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Spells" id="91d8-3fcd-0022-b76a" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
+  </catalogueLinks>
   <entryLinks>
     <entryLink name="Harpy" id="21f2-d262-e80e-7e7f" collective="false" hidden="false" targetId="fb39-7f77-71cf-e82d" type="selectionEntry"/>
     <entryLink name="Tribal Warrior" id="cdc9-b5a8-b240-c7be" collective="false" hidden="false" targetId="6325-9698-eb00-275c" type="selectionEntry"/>
@@ -37,25 +40,6 @@
           </conditions>
         </modifier>
       </modifiers>
-    </profile>
-    <profile name="Stampede" id="8643-c8ce-4fe8-c0fe" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly model that has not already been activated this Round. The caster rolls no dice. Instead, the target must take a Nerve test with a +1 modifier. If the test is failed, the model is marked as Fatigued. If the test is passed, the target model must immediately Run and must Engage the closest enemy model. If an enemy model cannot be Engaged, move the target model as far as possible. If the target is Engaged with a qualifying Charge action, resolve the Melee attack by the charging model as normal. Once the attack and any Retaliation are resolved, mark the target model as Fatigued, but not Activated.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Kyron’s Curse" id="373a-087e-eacb-c450" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Instead of causing damage, for each hit scored, the target’s Sp is reduced by 2 (to a
-minimum of 0) until the end of the Round.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
     </profile>
     <profile name="Shaman" id="2b38-9580-a9e3-3c15" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
@@ -197,30 +181,6 @@ Spend the Power to nominate a group and activate them together. The members of t
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Kyron’s Curse" id="01f9-1ed2-ebfd-1eea" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="dbab-b7eb-3f91-dc34" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="b215-eda3-b7ad-ded9" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Kyron’s Curse" id="9730-2c18-b678-5b6a" hidden="false" targetId="373a-087e-eacb-c450" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Stampede" id="8554-ee09-390c-3274" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="7aee-c1f7-86a1-e57b" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="5494-f13b-d219-e2ef" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Stampede" id="cb50-9a17-3e0c-5d89" hidden="false" targetId="8643-c8ce-4fe8-c0fe" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Longhorn" id="aaea-c5ac-e451-ae05" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Warrior" id="45dc-3e84-eadc-977c" hidden="false" primary="true" targetId="29ef-0bb1-9ab6-8e5c"/>
@@ -309,9 +269,9 @@ Spend the Power to nominate a group and activate them together. The members of t
       <infoLinks>
         <infoLink name="Lycan" id="9c5e-3aa4-4cab-5263" hidden="false" targetId="3d5b-6a96-0ecb-68fb" type="profile"/>
         <infoLink name="Smash" id="5cf4-d048-3083-8280" hidden="false" targetId="68df-368d-fd73-8e4b" type="rule"/>
-        <infoLink name="Regenerate (6+)" id="3c55-78a6-75d3-7677" hidden="false" targetId="2314-80d9-833b-9841" type="rule"/>
+        <infoLink name="Regenerate (n+)" id="3c55-78a6-75d3-7677" hidden="false" targetId="2314-80d9-833b-9841" type="rule"/>
         <infoLink name="Vicious" id="63a4-4ee6-d437-f15c" hidden="false" targetId="7ab6-3cc6-82ce-2437" type="rule"/>
-        <infoLink name="Crushing Strength" id="1ed7-6141-99db-e32e" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="1ed7-6141-99db-e32e" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(2"/>
           </modifiers>
@@ -459,7 +419,7 @@ Spend the Power to nominate a group and activate them together. The members of t
       <infoLinks>
         <infoLink name="Great Chieftain" id="09b7-db45-9c00-0148" hidden="false" targetId="4815-df01-6e89-0d3e" type="profile"/>
         <infoLink name="Inspiring" id="a8f3-ad36-a926-0c35" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="3524-ad09-8624-4f9f" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="3524-ad09-8624-4f9f" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -535,42 +495,6 @@ Spend the Power to nominate a group and activate them together. The members of t
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name=" Spellbook - The Herd" id="ba9c-c2f7-9028-9247" collapsible="true" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="3859-8fcf-6789-39f5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Kyron’s Curse" id="4ce4-e384-0b4a-1f7d" collective="false" hidden="false" import="true" targetId="01f9-1ed2-ebfd-1eea" type="selectionEntry">
-          <constraints>
-            <constraint id="f95c-9bed-3715-5582" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Stampede" id="8868-d9ef-e4ec-b53c" collective="false" hidden="false" import="true" targetId="8554-ee09-390c-3274" type="selectionEntry">
-          <constraints>
-            <constraint id="2ef1-45cf-59b2-6ca2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>

@@ -982,370 +982,6 @@ base. The model may not use the Fly special rule.</characteristic>
         <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b">Piercing (1), Area Effect</characteristic>
       </characteristics>
     </profile>
-    <profile name="Fireball" id="ee3a-a7b1-7519-c4a2" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Fireball (Boosted)" id="b810-d5ea-5d87-057c" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Hammer" id="1270-9c77-eb21-68b4" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any hits are scored, no wounds are caused. Instead, the target is Knocked-down.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Heal" id="3df5-6ee6-191f-3be8" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a single friendly model in range (but not the caster), even if it is Engaged, and roll 3D8. For each 6+ rolled, the target recovers 1 wound previously suffered.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Heal (Boosted)" id="f50a-24b5-ceb7-9aeb" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a single friendly model in range (but not the caster), even if it is Engaged, and roll 3D8. For each 5+ rolled, the target recovers 1 wound previously suffered.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Lightning Bolt (Boosted)" id="765f-a174-e22d-79b2" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (2), Area Effect (2&quot; / 2D8), Piercing (1), Marksman</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Lightning Bolt" id="11b4-1653-e59c-d6d9" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1), Marksman</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Mind Storm" id="9bb7-b067-32b0-0222" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">LOS is not required to the target to cast this spell.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Shield" id="e0d7-fee1-45e8-331b" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">self</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll required. Caster gains the Stealthy special rule and improves its
-Armour value by 1 until the end of the round (e.g. Ar 5+ becomes 4+). Place a Spell Effect marker on the caster as a reminder.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Shockwave (Boosted)" id="7551-b074-a9d2-9a34" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">-</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">All models (including friendly ones) of up to Height 3 within 3” of the caster are moved 3” directly away from the caster. Movement will only be blocked by Impassable Terrain or other models not affected by the Shockwave. Move the models furthest away from the caster first. Models cannot become Engaged
-when moved by Shockwave – halt them 1” away if they would be. Models already Engaged will still end up Engaged with each other if both are moved.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (1), Engaged Cast</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Shockwave" id="abda-29e8-853c-3aef" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">-</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">All models (including friendly ones) of up to Height 2 within 3” of the caster are moved 3” directly away from the caster. Movement will only be blocked by Impassable Terrain or other models not affected by the Shockwave. Move the models furthest away from the caster first. Models cannot become Engaged
-when moved by Shockwave – halt them 1” away if they would be. Models already Engaged will still end up Engaged with each other if both are moved.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Engaged Cast</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Stun" id="3a17-d338-afd6-ff91" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any hits are scored, no wounds are caused. Instead, the target is marked as Fatigued.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Windblast" id="c7f4-e79f-3b0b-d947" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No wounds are caused. Instead, for each hit scored, the target model is pushed back 3” directly away from the caster stopping only for Impassable terrain or other models. If a model is pushed into an enemy model, it stops
-and is Engaged.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Zap (Boosted)" id="3a57-284b-d51a-f83e" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Zap" id="898c-bbf9-3cb6-a0a6" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Dazzle (Boosted)" id="d0ac-c778-4b8c-8a06" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any hits are scored, the target is considered blinded. For the remainder of the Round, it cannot make any Ranged attacks and rolls 1 less die when making Melee attacks.  In addition each attack made against the model counts as being made from the rear arc.
-The target doesn’t suffer any wounds.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Dazzle" id="6332-f28d-ea27-917b" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any hits are scored, the target is considered blinded. For the remainder of the Round, it cannot make any Ranged attacks and rolls 1 less die when making Melee attacks. 
-The target doesn’t suffer any wounds.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Deteriorate (Boosted)" id="20e5-4091-359c-5155" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">May be targeted against enemy models that are Engaged. For each 5+ scored, the target’s Ar stat is worsened by 1 until the end of the Round (e.g. 4+ becomes 5+).</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (2)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Deteriorate" id="78cf-b32c-6a59-96ed" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">May be targeted against enemy models that are Engaged. For each 6+ scored, the target’s Ar stat is worsened by 1 until the end of the Round (e.g. 4+ becomes 5+).</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Transpose (Boosted)" id="27fc-e802-4b4a-8edb" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll is required. The caster and one friendly model that is not engaged within 6” of the caster swap places. They may be placed facing any direction but otherwise must be put exactly in the other model’s position (or as close as possible, base-size permitting). The caster is marked as Activated.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (2)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Transpose" id="d054-882d-eb75-5a65" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll is required. The caster and one friendly model that is not engaged within 6” of the caster swap places. They may be placed facing any direction but otherwise must be put exactly in the other model’s position (or as close as possible, base-size permitting). Both models are marked as Activated.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Blur" id="2fce-7120-7c12-2bc1" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly model. If any hits are scored, the model cannot be targeted directly by any other Ranged attacks from any source for the remainder of the Round. The target doesn’t suffer any wounds.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Teleport (Boosted)" id="4c1f-851e-d476-0562" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target an enemy, un-Engaged model of Height 2 or less and roll a single die. On a score of 4+, pick up and replace the model anywhere within 6” of the casting model facing a direction of your choosing. The target model must now take a Nerve test. If failed, the target model is marked as Fatigued.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (2)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Teleport" id="c24a-9626-db78-9b7a" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly, un-Engaged model of Height 2 or less and roll a single die. On a score of 4+, pick up and replace the model anywhere within 6” of the casting model facing a direction of your choosing. The target model must now take a Nerve test. If failed, the target model is marked as Fatigued.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Chain Lightning" id="caa5-a074-f67e-4ea3" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any wounds are suffered by the target, choose another un-Engaged enemy model within 3” of the target and roll to attack again. Repeat this process until there are no eligible models. Each model can only be attacked once from a single casting of this spell. Targets beyond the first may be outside LOS of the
-casting model but must in LOS from the previous target.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (2)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Waterlogged" id="ddc5-880e-3668-2b7b" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Place a 6” diameter piece of Height 0 Difficult Terrain in base contact with the caster. The terrain piece remains in place until the model casts the same spell again, in which case it is move to a new position.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Tanglefoot" id="36e0-7d5f-c99f-322e" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any hits are scored, the target is ensnared in thick and fast growing
-brambles. The model must spend a long action on its next activation (or as soon as it can) to free itself. It cannot perform any other action until it does so. While entangled, the model loses 1 die from any Melee or Ranged attack it makes and all attacks against it are considered to be from its rear arc. The target doesn’t suffer any wounds.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Veiling Fog" id="a9a4-4d8b-2c54-4457" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Choose a friendly model within 12” of the caster. No dice roll is required. For the remainder of the Round, when shooting at this model, attacking models count their Ra value as 2 higher when rolling for hits (including casting spells).</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Nature&apos;s Cloak" id="10a0-9be8-8442-d6b1" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">self</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Cast on self. No dice roll is required. The casting model cannot be the target of any Ranged attacks or be Engaged by any new models for the remainder of the Round.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Engaged Cast</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Brisk Work" id="b572-9427-4958-1b4e" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly model that is not Knocked-down and is un-Engaged. No dice roll is required. That model may immediately take a Walk action for free, even if it is already Activated and/or Fatigued.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Stoneskin (Boosted)" id="bee1-f0f0-c116-0e56" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Spend a maximum of 2 Power. No dice roll is required. Place n spell effect tokens on a friendly model within 9” of the caster. This model may discard any of the tokens at any time in the Round to automatically save one hit against it. The tokens are removed at the end of the Round if not used.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (n)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Stoneskin" id="76f1-244a-e383-aaca" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll is required. Place a spell effect token on a friendly model within 9” of the caster. This model may discard the token at any time in the Round to automatically save one hit against it. The token is removed at the end of the Round if not used.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Lure" id="154b-9867-41be-0ee6" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">The player nominates a point on the board within 6” of the casting model and places a 25mm marker there. The marker cannot be placed touching a model or Impassable Terrain.
-When an un-Engaged enemy model that is within 6” of the marker and has LOS to it is activated, it must make a Nerve test. If the test is failed, the first action the model must take is a Walk action directly towards the token. The model will move around other models so as not to Engage them. Move the
-model as far as it can go. If a model must also make a Fallback Check, this is made instead and the test for the Lure is not required.
-The marker is removed in the End Phase.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Shatter" id="17cd-eac2-da19-e136" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">3&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If the target model is hit, no wounds are caused. Instead, the target model’s Ar stat is worsened by 1 (to a maximum of 8+) for the remainder of the game. Multiple castings on the same model do not have a cumulative effect.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Malevolence" id="be43-b340-7a84-4527" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c"/>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Roll 1D8. If the result is equal to or greater than the caster’s Ra stat, all enemy models within 6” of the caster must make an Armour roll to avoid taking a wound.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Posession" id="4697-c8b1-fb0b-0f82" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target an un-Activated enemy model. If the target model is hit, no wounds are caused. Mark the model with a token instead as a reminder. When the model is Activated roll a die. On a 6+, you can choose what the model does for its first short action, including attacking models in its own Warband. The token is then removed and the model may finish its Turn as normal. On a 5 or less,
-just remove the token.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Summon Familiar" id="505b-3668-9dde-0313" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">self</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll required. Place a suitable token or model to represent the
-familiar next to the casting model (within 1”) as a reminder (it has no physical effect on the game). In a subsequent Round, the familiar may be removed (spent) to improve the caster’s Ra stat by 2 for the next spell it casts (for example Ra 5+ becomes Ra 3+). A caster may only have one summoned familiar at a time.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Nightfall" id="f8fc-ee88-bc55-e339" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c"/>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll is required. For the remainder of the Round, while within 3” of the caster, all models gain the Stealthy special rule.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Nightfall (Boosted)" id="c742-8517-e3c5-c146" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c"/>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll is required. For the remainder of the Round, while within 3” of the caster, all models gain the Stealthy special rule.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
     <profile name="Riposting Rapier" id="cfeb-8928-25a8-7f77" hidden="false" typeId="b118-12cb-7836-115e" typeName="Item">
       <characteristics>
         <characteristic name="Type" typeId="55a7-a7a7-147b-28bc">Melee</characteristic>
@@ -1360,63 +996,6 @@ familiar next to the casting model (within 1”) as a reminder (it has no physic
         <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">12&quot;</characteristic>
         <characteristic name="Dice" typeId="2088-497d-b499-8476"/>
         <characteristic name="Rules" typeId="b478-b971-cc61-444f">Marksman, Piercing (1), Reload</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Meteor *" id="85ed-6229-b1f6-478b" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Meteor (Boosted) *" id="a58d-3b04-79fc-2bf3" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (1), Piercing (1), Area Effect (3&quot; / 2D8)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Meteor (Boosted)*" id="fc73-dc4b-2345-0a94" hidden="false" typeId="4dc9-b7a9-fe41-a041" typeName="Area Effect">
-      <characteristics>
-        <characteristic name="Range" typeId="f9c3-6e8c-513c-004c">3&quot;</characteristic>
-        <characteristic name="Dice" typeId="2e7f-fdd0-d47c-b762">2D8</characteristic>
-        <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b"/>
-      </characteristics>
-    </profile>
-    <profile name="Flameblast *" id="9f27-e1bc-16d4-b6af" hidden="false" typeId="4dc9-b7a9-fe41-a041" typeName="Area Effect">
-      <characteristics>
-        <characteristic name="Range" typeId="f9c3-6e8c-513c-004c">3&quot;</characteristic>
-        <characteristic name="Dice" typeId="2e7f-fdd0-d47c-b762">3D8</characteristic>
-        <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b"/>
-      </characteristics>
-    </profile>
-    <profile name="Flameblast *" id="2b46-6085-7569-37eb" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">3&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Area Effect (3&quot;, 3D8)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Thunderclap *" id="5380-53c9-c868-13b8" hidden="false" typeId="4dc9-b7a9-fe41-a041" typeName="Area Effect">
-      <characteristics>
-        <characteristic name="Range" typeId="f9c3-6e8c-513c-004c">2&quot;</characteristic>
-        <characteristic name="Dice" typeId="2e7f-fdd0-d47c-b762">1D8</characteristic>
-        <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b"/>
-      </characteristics>
-    </profile>
-    <profile name="Thunderclap *" id="0e2f-614b-7c03-fc06" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any wounds are inflicted on a target, including those hit by the Area Effect, it is knocked down.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Area Effect (2&quot; / 1D8)</characteristic>
       </characteristics>
     </profile>
     <profile name="Phothep&apos;s Ring of Protection (unique)" id="af23-7d97-7e7f-9568" hidden="false" typeId="b118-12cb-7836-115e" typeName="Item">
@@ -1534,15 +1113,6 @@ This Special Ability may be used any number of times in a Round.</characteristic
         <characteristic name="Rules" typeId="b478-b971-cc61-444f">Piercing (1), Pound</characteristic>
       </characteristics>
     </profile>
-    <profile name="Flame Tongue" id="7a6e-55d4-6c7c-059f" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">3&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath, Piercing (4)</characteristic>
-      </characteristics>
-    </profile>
     <profile name="Longbow" id="bdbd-f56b-ad42-6c57" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
       <characteristics>
         <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">15&quot;</characteristic>
@@ -1634,22 +1204,18 @@ This Special Ability may be used any number of times in a Round.</characteristic
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">The model may cast the same spell twice this Turn if it has enough actions.</characteristic>
       </characteristics>
     </profile>
-    <profile name="Doomblast" id="2fdb-5316-8d15-155f" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
+    <profile name="Shortbow" id="68cd-4860-9d41-fc23" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
       <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Weaken</characteristic>
+        <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">9&quot;</characteristic>
+        <characteristic name="Dice" typeId="2088-497d-b499-8476"/>
+        <characteristic name="Rules" typeId="b478-b971-cc61-444f">Piercing (1)</characteristic>
       </characteristics>
     </profile>
-    <profile name="Doomblast (Boosted)" id="49b2-dc30-023b-8c0c" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
+    <profile name="Jezzail" id="5e78-046d-2a2f-fae0" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
       <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (2), Piercing (2), Weaken</characteristic>
+        <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">16&quot;</characteristic>
+        <characteristic name="Dice" typeId="2088-497d-b499-8476"/>
+        <characteristic name="Rules" typeId="b478-b971-cc61-444f">Marksman, Piercing (1), Reload</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -1694,8 +1260,10 @@ Alternatively the model may Shoot as a short action, but with a -1 to hit modifi
     <rule name="6th Sense" id="fa8a-67fe-b077-d4f8" hidden="false" page="37" publicationId="37f5-f8f9-pubN68000">
       <description>A standing model with this rule attacked by Melee in their rear arc may turn to face the attacker, which occurs before any Melee attack is resolved. The attacking model loses any bonus for attacking from the rear. A model Engaged with any other enemy model may not use this rule.</description>
     </rule>
-    <rule name="Breath" id="8e13-f6c7-f62e-6a82" hidden="false" page="37" publicationId="37f5-f8f9-pubN68000">
-      <description>Using the width of the firing model’s base, extend a rectangle out to the range of the attack. This is a attack area. The first model the attack would hit must be a valid target according to the targeting rules (it is then considered the “initial target” - with attackers choice if there is a debate). After this, unless LOS is blocked to them, make separate attack rolls against all models whose bases are partially or wholly inside the designated attack area. Whether a model is Engaged or not is not considered – only those models that are caught by the attack are affected. Breath attacks may gain a bonus dice, by spending Power, or for Clear LOS, to the initial target only.</description>
+    <rule name="Breath (n)" id="8e13-f6c7-f62e-6a82" hidden="false" page="37" publicationId="37f5-f8f9-pubN68000">
+      <description>Extend a rectangle of width n and a length equal to the range of the attack. Any models touched by the rectangle&apos;s area are targets. The first model the attack would hit must be a valid target according to the targeting rules (it is then considered the “initial target” - with attackers choice if there is a debate). After this, unless LOS is blocked to them, make separate attack rolls against all models whose bases are partially or wholly inside the designated attack area. Whether a model is Engaged or not is not considered – only those models that are caught by the attack are affected. Breath attacks may gain a bonus dice, by spending Power, or for Clear LOS, to the initial target only.</description>
+      <alias>Breath (1)</alias>
+      <alias>Breath (2)</alias>
     </rule>
     <rule name="Bloodlust" id="4298-bc07-8bde-44db" hidden="false" page="38" publicationId="37f5-f8f9-pubN68000">
       <description>Models with this rule add 1 bonus die to their Melee attack if the model they are attacking has already suffered one or more wounds.</description>
@@ -1842,7 +1410,7 @@ Unlike normal Ranged attacks, you may not spend Power to gain additional dice on
     <rule name="Explode" id="e9a5-bac6-5fb1-cb03" hidden="false">
       <description>When this model is removed as a casualty, all models in 3&quot; take one automatic hit.</description>
     </rule>
-    <rule name="Evasive" id="ffc0-22d9-92b0-a78f" hidden="false" publicationId="4a94-de20-b936-ea2d">
+    <rule name="Lightning Reflexes" id="ffc0-22d9-92b0-a78f" hidden="false" publicationId="4a94-de20-b936-ea2d">
       <description>When making Melee attacks at a model with this rule, attacking models suffer a -1 modifier
 when rolling for hits.</description>
     </rule>
@@ -2237,190 +1805,6 @@ player.</description>
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Fireball" id="1000-11e2-0937-9685" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="e8f3-f33f-6b32-fc4b" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="81c6-783a-c5e1-2fa1" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="827e-7c31-709c-74f6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Breath" id="3218-b537-41ec-f536" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule"/>
-        <infoLink name="Fireball (Boosted)" id="edf6-2ad6-546c-ba50" hidden="false" targetId="b810-d5ea-5d87-057c" type="profile">
-          <modifiers>
-            <modifier field="8297-1752-8ed2-7571" type="set" value="3D8">
-              <conditions>
-                <condition childId="a0ad-62cd-304f-2a6a" childName="Efreet" field="selections" includeChildSelections="true" scope="parent" shared="true" type="instanceOf" value="1"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </infoLink>
-        <infoLink name="Fireball" id="2d63-84b7-26c7-7e7b" hidden="false" targetId="ee3a-a7b1-7519-c4a2" type="profile">
-          <modifiers>
-            <modifier field="8297-1752-8ed2-7571" type="set" value="3D8">
-              <conditions>
-                <condition childId="a0ad-62cd-304f-2a6a" childName="Efreet" field="selections" includeChildSelections="true" scope="parent" shared="true" type="instanceOf" value="1"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </infoLink>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Hammer" id="1fd6-4a9e-51ce-6476" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="0471-7de1-4d12-1edf" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="4244-7154-7bae-1f78" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="03ca-9b21-966e-4977" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Hammer" id="8629-0651-0e7e-a88d" hidden="false" targetId="1270-9c77-eb21-68b4" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Heal" id="85f7-47a9-b45a-d785" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="8e3c-c81c-1184-f16f" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="6290-883a-a9ad-9c1b" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="9775-87b1-0a04-ac60" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Heal (Boosted)" id="773e-9677-9cd3-3910" hidden="false" targetId="f50a-24b5-ceb7-9aeb" type="profile"/>
-        <infoLink name="Heal" id="172f-3e04-1854-89bd" hidden="false" targetId="3df5-6ee6-191f-3be8" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Lightning Bolt" id="5a49-5dec-45cd-0ef2" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="299d-d179-db0d-6bff" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="e9ff-11ad-a2a5-6899" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="2f24-9b49-e372-fae2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Piercing (n)" id="d247-2f3d-3f45-2c67" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
-          <modifiers>
-            <modifier arg="(n" field="name" type="replace" value="(1"/>
-          </modifiers>
-        </infoLink>
-        <infoLink name="Marksman" id="9bae-fc92-7fd6-4d7a" hidden="false" targetId="eaf9-1104-cc8b-b6e6" type="rule"/>
-        <infoLink name="Lightning Bolt (Boosted)" id="5e82-0cce-e382-b469" hidden="false" targetId="765f-a174-e22d-79b2" type="profile"/>
-        <infoLink name="Lightning Bolt" id="d7b2-0eac-fdae-8ba8" hidden="false" targetId="11b4-1653-e59c-d6d9" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Mind Storm" id="97d8-9273-1780-9e7b" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="d67f-19b6-0139-a9d0" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="6efc-f1bd-6929-7f41" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="dedb-d054-0d77-102d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Piercing (n)" id="8f9a-b006-bf7e-4a8d" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
-          <modifiers>
-            <modifier arg="(n" field="name" type="replace" value="(1"/>
-          </modifiers>
-        </infoLink>
-        <infoLink name="Mind Storm" id="3182-8b87-cd2d-a27e" hidden="false" targetId="9bb7-b067-32b0-0222" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Shield" id="eaa9-4984-a19c-6832" collective="false" displayGroup="Spell" hidden="false" import="true" page="120" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="56c5-f82b-c071-a17a" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="41a8-f1a3-bef5-fa8b" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="c3a7-e795-7edd-efee" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Shield" id="4244-bb0f-bafd-baa9" hidden="false" targetId="e0d7-fee1-45e8-331b" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Shockwave" id="c138-2461-fd50-e309" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="54b1-7d03-b6b1-bc94" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="99b5-6c42-355d-ab5c" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="e7e6-3f2a-5190-7716" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Engaged Cast" id="d89d-7893-794b-5281" hidden="false" targetId="a8dc-9e80-db50-c93c" type="rule"/>
-        <infoLink name="Shockwave (Boosted)" id="9bce-cf9a-500f-a664" hidden="false" targetId="7551-b074-a9d2-9a34" type="profile"/>
-        <infoLink name="Shockwave" id="f506-6a10-c34e-5528" hidden="false" targetId="abda-29e8-853c-3aef" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Stun" id="b952-579e-3ca1-9ae0" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="4830-ccb9-4efd-8e8a" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="c365-6cb4-641b-8496" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="988a-5153-7994-92e7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Stun" id="e319-6217-707a-c0b8" hidden="false" targetId="3a17-d338-afd6-ff91" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Windblast" id="5fd3-a380-e44f-d9d2" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="05a9-a254-bbdb-d102" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="9858-3958-7a6c-e17a" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="43d4-e8d4-1d71-43a2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Windblast" id="50f4-7e63-aa8a-2bbe" hidden="false" targetId="c7f4-e79f-3b0b-d947" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Zap" id="8156-c369-ee4a-09ab" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="4320-4c6b-2342-269e" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="4e43-0441-ef4b-fc20" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="90a8-e787-db5e-cb27" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Zap (Boosted)" id="3c08-113b-7034-977e" hidden="false" targetId="3a57-284b-d51a-f83e" type="profile"/>
-        <infoLink name="Zap" id="5f6b-cce4-89ba-cf5a" hidden="false" targetId="898c-bbf9-3cb6-a0a6" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Rule Check - Allows 1 more Large then Normal" id="36af-b45d-473d-d895" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="4fef-b70e-c24e-786f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
@@ -2587,7 +1971,11 @@ player.</description>
             <modifier arg="(n" field="name" type="replace" value="(2"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Breath" id="175b-d73b-692f-854a" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule"/>
+        <infoLink name="Breath" id="175b-d73b-692f-854a" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Helm of Command (Unique)" id="d5c2-e514-72d7-e580" collective="false" displayGroup="Items" hidden="false" import="true" page="121" publicationId="37f5-f8f9-pubN68000" type="upgrade">
@@ -3215,26 +2603,6 @@ player.</description>
         <infoLink name="Throwing Knife *" id="f4f8-c830-b5d8-70d8" hidden="false" targetId="ea2c-5a28-24ea-94a4" type="profile"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Chain Lightning" id="3c3a-f11b-6b5c-6355" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="9bbd-2093-eb7c-ac2a" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Noble" id="062a-3aad-ae5e-efba" hidden="false" primary="false" targetId="dfa3-5556-19d0-c3bd"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="1ab4-7701-2247-afcc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Piercing (n)" id="7433-a5c1-ff46-6170" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
-          <modifiers>
-            <modifier arg="(n" field="name" type="replace" value="(2"/>
-          </modifiers>
-        </infoLink>
-        <infoLink name="Chain Lightning" id="fc9e-0734-c2ac-edef" hidden="false" targetId="caa5-a074-f67e-4ea3" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Poison Bottle * (Uncommon)" id="9674-e301-99bc-aae4" collective="false" displayGroup="Items" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
       <categoryLinks>
         <categoryLink name="Item - Sundries" id="49c8-fddb-9def-857d" hidden="false" primary="true" targetId="e0bc-4034-f549-b7ec"/>
@@ -3250,267 +2618,6 @@ player.</description>
       <infoLinks>
         <infoLink name="Weaken" id="a686-ffc7-d4d8-7a2f" hidden="false" targetId="1c25-a379-3b06-355c" type="rule"/>
         <infoLink name="Poison Bottle *" id="01e7-80de-105e-632e" hidden="false" targetId="ff8c-50ef-365d-ce12" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Lure" id="4748-0d29-9459-da37" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="375c-6a23-eee8-d3fc" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Corrupt" id="83d0-18ed-723f-c6de" hidden="false" primary="false" targetId="8c26-6259-b763-b3ab"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="7049-ff1d-1b8d-864d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Lure" id="e292-80e3-cac7-7a3d" hidden="false" targetId="154b-9867-41be-0ee6" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Malevolence" id="e503-8704-9e6e-9d3a" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="267b-039e-e2d3-5e73" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Corrupt" id="db75-e8a7-5851-0363" hidden="false" primary="false" targetId="8c26-6259-b763-b3ab"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="fd86-85ed-6579-571a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Malevolence" id="63b8-7cbf-040a-0c8f" hidden="false" targetId="be43-b340-7a84-4527" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Nightfall" id="16c5-53f3-9cd3-e15e" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="e150-a483-170a-70b3" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Corrupt" id="a284-278a-c6de-669b" hidden="false" primary="false" targetId="8c26-6259-b763-b3ab"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="3700-4565-fa37-a8cc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Nightfall (Boosted)" id="46ad-4c6e-fe8a-f2ca" hidden="false" targetId="c742-8517-e3c5-c146" type="profile"/>
-        <infoLink name="Nightfall" id="ed2f-3c6f-429c-f669" hidden="false" targetId="f8fc-ee88-bc55-e339" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Possession" id="11cd-aea6-52e2-a46e" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="7d05-d5d3-514d-e5bb" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Corrupt" id="8490-ebe9-a233-27ea" hidden="false" primary="false" targetId="8c26-6259-b763-b3ab"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="190d-0aea-90b8-72bb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Posession" id="8e54-d932-ee2a-470d" hidden="false" targetId="4697-c8b1-fb0b-0f82" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Shatter" id="7680-8994-646e-0630" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="1043-de66-6be9-c28c" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Corrupt" id="926d-e759-4dc2-3a3b" hidden="false" primary="false" targetId="8c26-6259-b763-b3ab"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="4453-5f01-3176-0594" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Shatter" id="3248-27be-2c3e-a847" hidden="false" targetId="17cd-eac2-da19-e136" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Summon Familiar" id="fdd4-fcd4-c9c7-9b98" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="97a0-5829-0ac6-00b0" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Corrupt" id="48d8-7748-54ec-0220" hidden="false" primary="false" targetId="8c26-6259-b763-b3ab"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="2f6c-e20f-f6a8-d199" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Summon Familiar" id="007e-743c-9d35-a348" hidden="false" targetId="505b-3668-9dde-0313" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Blur" id="3601-86d0-95b0-fc28" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="162f-0a6a-5fc1-8402" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Noble" id="4c04-6552-d454-c7fd" hidden="false" primary="false" targetId="dfa3-5556-19d0-c3bd"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="ee93-2e69-cbf1-cb24" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Blur" id="9f72-3849-09e6-a087" hidden="false" targetId="2fce-7120-7c12-2bc1" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Dazzle" id="c2b8-c293-d9ce-92da" collective="false" defaultAmount="1" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="ae1c-076b-6002-34c7" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Noble" id="4ec6-fc05-c8f2-375e" hidden="false" primary="false" targetId="dfa3-5556-19d0-c3bd"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="4c4f-5323-6f51-8884" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Dazzle (Boosted)" id="ef67-ffdd-5700-70bd" hidden="false" targetId="d0ac-c778-4b8c-8a06" type="profile"/>
-        <infoLink name="Dazzle" id="f0f2-fb43-132c-9fa1" hidden="false" targetId="6332-f28d-ea27-917b" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Deteriorate" id="a272-3ba8-9519-834c" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="ba58-7009-b196-1a45" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Noble" id="3d22-d56c-cd1f-6429" hidden="false" primary="false" targetId="dfa3-5556-19d0-c3bd"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="8ade-df7e-2574-5811" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Deteriorate (Boosted)" id="0933-1286-4218-70ef" hidden="false" targetId="20e5-4091-359c-5155" type="profile"/>
-        <infoLink name="Deteriorate" id="d135-de13-8fe5-af26" hidden="false" targetId="78cf-b32c-6a59-96ed" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Teleport" id="01a6-2c13-d66c-4161" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="dd10-be06-2865-3f01" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Noble" id="74a9-9da0-da95-e1f6" hidden="false" primary="false" targetId="dfa3-5556-19d0-c3bd"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="1be6-e2dc-b5e1-7ae1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Teleport (Boosted)" id="67d1-b1bc-96b2-bc7e" hidden="false" targetId="4c1f-851e-d476-0562" type="profile"/>
-        <infoLink name="Teleport" id="4b08-f4c0-2ac1-9e47" hidden="false" targetId="c24a-9626-db78-9b7a" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Transpose" id="6df9-6ad8-eef8-09f2" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="6042-7966-2a88-5aa0" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Noble" id="79c9-035d-1a37-3351" hidden="false" primary="false" targetId="dfa3-5556-19d0-c3bd"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="9ad2-2f5d-943e-ab3d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Transpose (Boosted)" id="ba96-7411-19d2-9bab" hidden="false" targetId="27fc-e802-4b4a-8edb" type="profile"/>
-        <infoLink name="Transpose" id="9e71-9819-695d-b8a7" hidden="false" targetId="d054-882d-eb75-5a65" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Waterlogged" id="767b-7ecc-ea7d-bca4" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="93e0-7931-8b34-956c" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Primordial" id="d015-7fad-7c54-6810" hidden="false" primary="false" targetId="8734-44a1-1adb-20a6"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="9566-6098-6a22-4a22" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Waterlogged" id="5c9e-498e-4c0f-1d2a" hidden="false" targetId="ddc5-880e-3668-2b7b" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Brisk Work" id="1328-4f7f-5a94-2b21" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="3784-536d-b3dc-de05" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Primordial" id="9b40-e515-790a-375c" hidden="false" primary="false" targetId="8734-44a1-1adb-20a6"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="323c-b0c2-1270-27a0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Brisk Work" id="5ede-4ecb-925a-dbe8" hidden="false" targetId="b572-9427-4958-1b4e" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Nature&apos;s Cloak" id="a1d6-03a8-c8fd-f532" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="8dae-7992-9c3a-caf7" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Primordial" id="571a-a4f7-f29a-e877" hidden="false" primary="false" targetId="8734-44a1-1adb-20a6"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="7197-58e8-fcae-1299" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Nature&apos;s Cloak" id="302a-a1e5-f461-c7a1" hidden="false" targetId="10a0-9be8-8442-d6b1" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Stoneskin" id="e750-a00c-c3de-4573" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="ff8d-609f-1fd2-cae8" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Primordial" id="2159-096d-b461-d870" hidden="false" primary="false" targetId="8734-44a1-1adb-20a6"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="f4cd-62ee-aad8-0649" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Stoneskin (Boosted)" id="16c5-9c70-89e7-60a8" hidden="false" targetId="bee1-f0f0-c116-0e56" type="profile"/>
-        <infoLink name="Stoneskin" id="96fe-ae9d-10ce-18ca" hidden="false" targetId="76f1-244a-e383-aaca" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Tanglefoot" id="fbbb-1f05-b56a-ad1c" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="b4ef-4a30-65ff-39d8" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Primordial" id="121e-d021-46b7-78a9" hidden="false" primary="false" targetId="8734-44a1-1adb-20a6"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="e68b-ee4f-4023-88c3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Tanglefoot" id="2615-ab0c-037e-9055" hidden="false" targetId="36e0-7d5f-c99f-322e" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Veiling Fog" id="edfe-9494-5ffb-dc6c" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="eb18-0b48-5278-843c" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Primordial" id="2497-5a3a-155f-51ea" hidden="false" primary="false" targetId="8734-44a1-1adb-20a6"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="8e4a-2cec-4860-6f99" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Veiling Fog" id="46c9-5c19-cf6d-3dd5" hidden="false" targetId="a9a4-4d8b-2c54-4457" type="profile"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Riposting Rapier (Rare)" id="1355-63c2-5272-f1fc" collective="false" displayGroup="Items" hidden="false" import="true" page="121" publicationId="37f5-f8f9-pubN68000" type="upgrade">
@@ -3557,67 +2664,6 @@ player.</description>
           </modifiers>
         </infoLink>
         <infoLink name="Reload" id="05e0-3d08-6188-2291" hidden="false" targetId="607b-a841-9e41-92c0" type="rule"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Meteor *" id="4ffd-e794-1fcd-0549" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell - Basic" id="eb11-cfe5-6a11-59c8" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-        <categoryLink name="Spell" id="4141-d5cb-a2e8-eb48" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="2500-6b84-fc2f-2923" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <infoLinks>
-        <infoLink name="Meteor (Boosted)*" id="9564-daf3-3161-c1f1" hidden="false" targetId="fc73-dc4b-2345-0a94" type="profile"/>
-        <infoLink name="Meteor (Boosted) *" id="c628-a5f6-9cd1-7e87" hidden="false" targetId="a58d-3b04-79fc-2bf3" type="profile"/>
-        <infoLink name="Piercing (n)" id="63e9-1bf5-427d-16d3" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
-          <modifiers>
-            <modifier arg="(n" field="name" type="replace" value="(1"/>
-          </modifiers>
-        </infoLink>
-        <infoLink name="Meteor *" id="06f8-4ea4-6bf3-0e53" hidden="false" targetId="85ed-6229-b1f6-478b" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Flameblast *" id="57f1-eb55-0275-ef61" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell - Basic" id="ee2e-581f-d3ad-e994" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-        <categoryLink name="Spell" id="520a-d53c-5800-c07d" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="9f87-3144-ccc6-0600" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <infoLinks>
-        <infoLink name="Flameblast *" id="9d5b-2b5d-8439-d840" hidden="false" targetId="2b46-6085-7569-37eb" type="profile">
-          <modifiers>
-            <modifier field="8297-1752-8ed2-7571" type="set" value="4D8">
-              <conditions>
-                <condition childId="a0ad-62cd-304f-2a6a" childName="Efreet" field="selections" includeChildSelections="true" scope="parent" shared="true" type="instanceOf" value="1"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </infoLink>
-        <infoLink name="Flameblast *" id="9b9f-7984-0705-a3a8" hidden="false" targetId="9f27-e1bc-16d4-b6af" type="profile">
-          <modifiers>
-            <modifier field="2e7f-fdd0-d47c-b762" type="set" value="4D8">
-              <conditions>
-                <condition childId="a0ad-62cd-304f-2a6a" childName="Efreet" field="selections" includeChildSelections="true" scope="parent" shared="true" type="instanceOf" value="1"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </infoLink>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Thunderclap *" id="fb3d-817e-7dde-6ee2" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell - Basic" id="7669-9b15-2e0e-85af" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-        <categoryLink name="Spell" id="7f6d-c7a5-4a62-521a" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="2c6e-c756-ab3b-1962" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <infoLinks>
-        <infoLink name="Thunderclap *" id="6db2-32be-101e-3dce" hidden="false" targetId="0e2f-614b-7c03-fc06" type="profile"/>
-        <infoLink name="Thunderclap *" id="9a0a-94fe-5428-57ae" hidden="false" targetId="5380-53c9-c868-13b8" type="profile"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Phothep&apos;s Ring of Invincibility (Unique)" id="ddf5-9710-ee08-8d4b" hidden="false" import="true" type="upgrade">
@@ -3726,14 +2772,6 @@ player.</description>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
         </infoLink>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Flame Tongue *" id="82f1-5445-2efb-4372" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Flame Tongue" id="1871-24fc-4960-fe15" hidden="false" targetId="7a6e-55d4-6c7c-059f" type="profile"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Two-handed Weapon (Uncommon) *" id="a3b9-68d6-48a1-bea4" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
@@ -3924,20 +2962,6 @@ player.</description>
         <infoLink name="Entangle" id="34d8-0ed6-a8d2-8f02" hidden="false" targetId="85c4-9aa4-c6ee-5a59" type="rule"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Doomblast" id="0bd2-c875-c8f0-7854" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="06fa-8e9d-08db-bae0" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="b5e4-1fee-140b-84d0" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="33a1-24a9-4029-c00c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <infoLinks>
-        <infoLink name="Doomblast (Boosted)" id="622d-5daf-6c08-5aa6" hidden="false" targetId="49b2-dc30-023b-8c0c" type="profile"/>
-        <infoLink name="Weaken" id="ac73-579f-54ab-3880" hidden="false" targetId="1c25-a379-3b06-355c" type="rule"/>
-        <infoLink name="Doomblast" id="0204-1dcc-61b7-c4e8" hidden="false" targetId="2fdb-5316-8d15-155f" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Power Dice - (Red/Black)" id="5c3f-b3c5-55fe-5053" hidden="false" import="true" type="upgrade">
       <categoryLinks>
         <categoryLink name="Power Dice" id="3ddc-772b-0b81-df5a" hidden="false" primary="true" targetId="4960-df95-eaee-87ec"/>
@@ -3952,6 +2976,34 @@ player.</description>
       <categoryLinks>
         <categoryLink name="Power Dice" id="e295-db87-0150-4337" hidden="false" primary="true" targetId="4960-df95-eaee-87ec"/>
       </categoryLinks>
+    </selectionEntry>
+    <selectionEntry name="Shortbow" id="e022-e5f5-a0ec-2f82" collective="false" hidden="false" import="true" type="upgrade">
+      <infoLinks>
+        <infoLink name="Shortbow" id="bd18-7fa6-4082-50a0" hidden="false" targetId="68cd-4860-9d41-fc23" type="profile"/>
+        <infoLink name="Piercing (n)" id="c1d6-0c8e-5bf2-597b" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Jezzail" id="3b86-04d6-c2d7-cf94" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="6e7c-dec4-3d02-ebeb" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Jezzail" id="b0fd-4003-fe97-e5cc" hidden="false" targetId="5e78-046d-2a2f-fae0" type="profile"/>
+        <infoLink name="Marksman" id="0e06-9747-f137-c504" hidden="false" targetId="eaf9-1104-cc8b-b6e6" type="rule"/>
+        <infoLink name="Piercing (n)" id="d602-71b7-d44c-9885" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Reload" id="9113-8c3e-5404-971e" hidden="false" targetId="607b-a841-9e41-92c0" type="rule"/>
+      </infoLinks>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
@@ -4546,67 +3598,6 @@ player.</description>
           </modifiers>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name="Spellbook - Basic " id="cff4-79e8-2c40-b46c" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="false">
-      <entryLinks>
-        <entryLink name="Flameblast *" id="2a0b-8540-e2ef-bb9e" hidden="false" targetId="57f1-eb55-0275-ef61" type="selectionEntry"/>
-        <entryLink name="Meteor *" id="13bc-e3f7-dadf-8443" hidden="false" targetId="4ffd-e794-1fcd-0549" type="selectionEntry"/>
-        <entryLink name="Fireball" id="29ee-0b25-fe08-8b3f" collective="false" hidden="false" import="true" targetId="1000-11e2-0937-9685" type="selectionEntry"/>
-        <entryLink name="Hammer" id="c537-e997-7fca-99f7" collective="false" hidden="false" import="true" targetId="1fd6-4a9e-51ce-6476" type="selectionEntry"/>
-        <entryLink name="Heal" id="be07-8b41-f020-1ad7" collective="false" hidden="false" import="true" targetId="85f7-47a9-b45a-d785" type="selectionEntry"/>
-        <entryLink name="Lightning Bolt" id="fa52-d8c2-9b5d-86ce" collective="false" hidden="false" import="true" targetId="5a49-5dec-45cd-0ef2" type="selectionEntry"/>
-        <entryLink name="Mind Storm" id="27bf-d389-4ed0-2999" collective="false" hidden="false" import="true" targetId="97d8-9273-1780-9e7b" type="selectionEntry"/>
-        <entryLink name="Shield" id="bc58-34b5-e5f9-2c8f" collective="false" hidden="false" import="true" targetId="eaa9-4984-a19c-6832" type="selectionEntry"/>
-        <entryLink name="Shockwave" id="4174-f7fe-1be8-6ee8" collective="false" hidden="false" import="true" targetId="c138-2461-fd50-e309" type="selectionEntry"/>
-        <entryLink name="Stun" id="54de-efad-9312-e794" collective="false" hidden="false" import="true" targetId="b952-579e-3ca1-9ae0" type="selectionEntry"/>
-        <entryLink name="Windblast" id="bb70-7b73-0f6a-f8c4" collective="false" hidden="false" import="true" targetId="5fd3-a380-e44f-d9d2" type="selectionEntry"/>
-        <entryLink name="Zap" id="d6e2-dee0-bfa6-5738" collective="false" hidden="false" import="true" targetId="8156-c369-ee4a-09ab" type="selectionEntry"/>
-        <entryLink name="Thunderclap *" id="a1d1-9bb6-5f5d-9d4f" hidden="false" import="true" targetId="fb3d-817e-7dde-6ee2" type="selectionEntry"/>
-        <entryLink name="Flame Tongue *" id="8e30-a5fe-95c9-3efb" hidden="false" import="true" targetId="82f1-5445-2efb-4372" type="selectionEntry"/>
-      </entryLinks>
-    </selectionEntryGroup>
-    <selectionEntryGroup name="Spellbook - Noble" id="9d30-0373-64e2-5580" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="true">
-      <constraints>
-        <constraint id="43b2-53eb-f733-557c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Chain Lightning" id="4367-17f4-b784-fedd" hidden="false" import="true" targetId="3c3a-f11b-6b5c-6355" type="selectionEntry"/>
-        <entryLink name="Dazzle" id="ea4c-0964-9808-087e" hidden="false" import="true" targetId="c2b8-c293-d9ce-92da" type="selectionEntry">
-          <costs>
-            <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-          </costs>
-        </entryLink>
-        <entryLink name="Deteriorate" id="3e2c-6928-8c64-d69e" hidden="false" import="true" targetId="a272-3ba8-9519-834c" type="selectionEntry"/>
-        <entryLink name="Transpose" id="c837-7d88-6f05-fe4a" hidden="false" import="true" targetId="6df9-6ad8-eef8-09f2" type="selectionEntry"/>
-        <entryLink name="Blur" id="26ef-b3f7-0495-d333" hidden="false" import="true" targetId="3601-86d0-95b0-fc28" type="selectionEntry"/>
-        <entryLink name="Teleport" id="dbf4-3ae0-a0d4-83ae" hidden="false" import="true" targetId="01a6-2c13-d66c-4161" type="selectionEntry"/>
-      </entryLinks>
-    </selectionEntryGroup>
-    <selectionEntryGroup name="Spellbook - Primoridal" id="6890-416f-3aac-976f" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="true">
-      <constraints>
-        <constraint id="86bf-ff88-04b7-d151" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Waterlogged" id="e107-b027-2967-247f" hidden="false" import="true" targetId="767b-7ecc-ea7d-bca4" type="selectionEntry"/>
-        <entryLink name="Tanglefoot" id="a1cc-1b43-b939-f713" hidden="false" import="true" targetId="fbbb-1f05-b56a-ad1c" type="selectionEntry"/>
-        <entryLink name="Veiling Fog" id="9650-b803-2910-a280" hidden="false" import="true" targetId="edfe-9494-5ffb-dc6c" type="selectionEntry"/>
-        <entryLink name="Nature&apos;s Cloak" id="e1cd-2ada-cf65-7ec9" hidden="false" import="true" targetId="a1d6-03a8-c8fd-f532" type="selectionEntry"/>
-        <entryLink name="Brisk Work" id="e745-6ce6-b4ab-1f06" hidden="false" import="true" targetId="1328-4f7f-5a94-2b21" type="selectionEntry"/>
-        <entryLink name="Stoneskin" id="f9c4-3539-3331-7d0e" hidden="false" import="true" targetId="e750-a00c-c3de-4573" type="selectionEntry"/>
-      </entryLinks>
-    </selectionEntryGroup>
-    <selectionEntryGroup name="Spellbook - Corrupt" id="2924-30ce-7cca-d3bc" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="true">
-      <constraints>
-        <constraint id="27cc-19c3-4b41-a218" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Lure" id="05e5-85f2-4e7c-93d5" hidden="false" import="true" targetId="4748-0d29-9459-da37" type="selectionEntry"/>
-        <entryLink name="Shatter" id="e22f-2b58-ea13-38f3" hidden="false" import="true" targetId="7680-8994-646e-0630" type="selectionEntry"/>
-        <entryLink name="Malevolence" id="8610-1717-33ec-b65c" hidden="false" import="true" targetId="e503-8704-9e6e-9d3a" type="selectionEntry"/>
-        <entryLink name="Possession" id="607e-1f4e-9d2f-a50d" hidden="false" import="true" targetId="11cd-aea6-52e2-a46e" type="selectionEntry"/>
-        <entryLink name="Summon Familiar" id="fd12-6288-543a-697d" hidden="false" import="true" targetId="fdd4-fcd4-c9c7-9b98" type="selectionEntry"/>
-        <entryLink name="Nightfall" id="f00e-9e52-5708-4573" hidden="false" import="true" targetId="16c5-53f3-9cd3-e15e" type="selectionEntry"/>
-      </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </gameSystem>

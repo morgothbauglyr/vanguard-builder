@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue name="Kingdoms of men" id="4ae3-a7bd-8c61-17e5" authorContact="
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Spells" id="288f-5aa1-8371-a348" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
+  </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="model" id="a56a-0986-3050-1e40" hidden="false"/>
   </categoryEntries>
@@ -26,24 +29,6 @@
     <entryLink name="Captain of the Watch *" id="af52-d07e-275e-66f4" hidden="false" import="true" targetId="f3d5-02ef-54ba-84bd" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
-    <profile name="Adrenaline Shot" id="1952-4024-bc65-1e62" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly model in range. For each hit scored, instead of causing damage, the target’s Ne and Ar stats are improved by 1 until the end of the Round.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Instill Courage" id="327b-c04f-04cb-b053" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No roll necessary. The target friendly model gains the Stubborn and Steady special rules until the end of the Round.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
     <profile name="Archwizard" id="62c9-bc69-7238-b334" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">5</characteristic>
@@ -349,24 +334,6 @@
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Instill Courage" id="81c5-41b9-4e60-6468" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell - Faction" id="3584-e84d-23e9-8556" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-        <categoryLink name="Spell" id="ca72-d599-c72c-d213" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-      </categoryLinks>
-      <infoLinks>
-        <infoLink name="Instill Courage" id="bf2a-1164-6227-e526" hidden="false" targetId="327b-c04f-04cb-b053" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Adrenaline Shot" id="e17f-88db-1820-4c70" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="48dd-266e-dc8a-35b6" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="8ce3-44c3-ace0-beb8" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <infoLinks>
-        <infoLink name="Adrenaline Shot" id="7924-72b9-f635-aaff" hidden="false" targetId="1952-4024-bc65-1e62" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Bowman *" id="80c8-ca45-89a7-4c6c" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Grunt" id="cff7-3b8c-8fb6-1bfd" hidden="false" primary="true" targetId="acf5-674c-f31b-80a2"/>
@@ -1092,39 +1059,6 @@
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name=" Spellbook - Kingdom of Men" id="7724-d8e9-4d28-e58a" collapsible="true" collective="false" hidden="false" import="true">
-      <entryLinks>
-        <entryLink name="Adrenaline Shot" id="2a6a-c061-a83d-4298" collective="false" hidden="false" import="true" targetId="e17f-88db-1820-4c70" type="selectionEntry">
-          <constraints>
-            <constraint id="9848-37c1-36c1-bb66" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Instill Courage" id="907e-96ef-b506-f621" collective="false" hidden="false" import="true" targetId="81c5-41b9-4e60-6468" type="selectionEntry">
-          <constraints>
-            <constraint id="8714-0053-9263-51b9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
     </selectionEntryGroup>
     <selectionEntryGroup name=" Spell selection - Archwizard" id="72cc-e692-06a8-acbc" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="4ae3-a7bd-pubN68954">
       <constraints>

@@ -1,0 +1,807 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue name="Desert Kin" id="d82b-6e39-48b1-a06d" battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="10" library="false" publicationId="4a94-de20-b936-ea2d" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Spells" id="9456-1120-a696-4fe5" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
+    <catalogueLink name="New Catalogue (link)" id="852d-a67f-cc24-89a4" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
+  </catalogueLinks>
+  <entryLinks>
+    <entryLink name="City Guard Arbalist *" id="575c-9010-83c0-5273" hidden="false" import="true" targetId="d5a2-91b9-3a6f-92fb" type="selectionEntry"/>
+    <entryLink name="Blademaster *" id="6e75-5825-c9d4-41d5" hidden="false" import="true" targetId="e732-e75d-4a45-5a44" type="selectionEntry"/>
+    <entryLink name="City Guard *" id="4c4b-d2b2-f5f0-20aa" hidden="false" import="true" targetId="fb57-ddc8-e856-0d4c" type="selectionEntry"/>
+    <entryLink name="Dunestalker *" id="593a-6ade-8d8f-93cc" hidden="false" import="true" targetId="a646-4bc4-3081-29b8" type="selectionEntry"/>
+    <entryLink name="Master Assassin *" id="3ea6-ceb6-b0ce-c843" hidden="false" import="true" targetId="6873-918b-6153-e614" type="selectionEntry"/>
+    <entryLink name="Sand Witch" id="d2c6-f9d2-63d5-48f4" hidden="false" import="true" targetId="762c-b9d8-f994-7577" type="selectionEntry"/>
+    <entryLink name="Sorceress *" id="5fbc-4f54-1f3c-e651" hidden="false" import="true" targetId="d683-aab0-0fe0-0e85" type="selectionEntry"/>
+    <entryLink name="Sunblaze Warden *" id="55e9-73d9-f51d-d025" hidden="false" import="true" targetId="922e-3623-af9c-71eb" type="selectionEntry"/>
+    <entryLink name="Sword Dancer *" id="4bba-fb16-992a-0f2c" hidden="false" import="true" targetId="16b4-887a-5071-2874" type="selectionEntry"/>
+    <entryLink name="Twilight Assassin *" id="54b8-1a8f-3930-dd51" hidden="false" import="true" targetId="eea4-1d83-bfda-0b06" type="selectionEntry"/>
+    <entryLink name="Warden Chief *" id="4c56-6d87-a70c-5823" hidden="false" import="true" targetId="770a-18b2-5a8c-bb2f" type="selectionEntry"/>
+    <entryLink name="Faction Abilities" id="8578-8af1-5cf3-d01f" hidden="false" import="true" targetId="22c8-1c41-6794-7f63" type="selectionEntry"/>
+    <entryLink name="Hydra" id="3cb3-0527-c227-058d" hidden="false" import="true" targetId="278f-0051-b081-0efa" type="selectionEntry"/>
+    <entryLink name="Citizen Levy" id="b4ae-6f31-4636-776d" hidden="false" import="true" targetId="b600-5890-cd7f-d964" type="selectionEntry"/>
+    <entryLink name="Battle-Cat" id="bbea-e796-51e3-6f1c" hidden="false" import="true" targetId="8679-4b69-160c-85f3" type="selectionEntry"/>
+    <entryLink name="Citizen Watchman" id="e66e-21b6-88a0-9c33" hidden="false" import="true" targetId="afe1-0d2f-57f5-8402" type="selectionEntry"/>
+  </entryLinks>
+  <sharedProfiles>
+    <profile name="Sword Dancer" id="4812-6af1-b10f-17c4" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">6+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Lightning Reflexes, Stealthy</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Blade Master" id="f35c-645c-9a0b-2291" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">3+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">6+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">4</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">5D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust, Dodge, Parry, Whirlwind of Steel</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Warden Chief" id="cc16-8f2b-b6ac-bafe" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">3+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">4+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">4+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">4</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">2D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (1), Very Inspiring</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Sunblaze Warden" id="b008-0742-5326-8d0e" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">6+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">1D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (1)</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="City Guard" id="6eb4-9824-d3d5-39eb" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">6+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">1D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac"/>
+      </characteristics>
+    </profile>
+    <profile name="Master Assassin" id="67fa-d76c-c09a-acf5" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">4+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">3</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">4D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">2D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Backstabber, Crushing Strength (1), Evasive, Sneaky, Stealthy, Vicious</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Sorceress" id="2568-feee-b8b6-ab58" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">4+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">4</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">1D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Inspiring</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Sand Witch" id="70b8-34a5-3243-1e91" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">4+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">6+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">3</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">1D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac"/>
+      </characteristics>
+    </profile>
+    <profile name="Dunestalker" id="5b22-0fc4-9d9b-d7d5" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">4+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">6+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">3D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Scout, Venom Arrows</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Twilight Assassin" id="b4d8-3ce1-7673-c4f8" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">5+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">6+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">1D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Sneaky, Stealthy, Vicious</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="SWIFT ADVANCE" id="b002-b4d9-33cd-19db" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
+      <characteristics>
+        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
+        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">At any time.</characteristic>
+        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Until the end of the current Round, all models in the warband of category ELF, have the Pathfinder special rule.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="DEADLY BLADES" id="3496-d5f5-598c-f9ef" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
+      <characteristics>
+        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">1</characteristic>
+        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">This model makes a Melee Attack</characteristic>
+        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">This model gains Crushing Strength (+1).</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="HUNDRED BLADES" id="4755-ab6a-2a0a-5dc0" hidden="false" publicationId="4a94-de20-b936-ea2d" typeId="39ba-3647-6510-7709" typeName="Ability">
+      <characteristics>
+        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">n</characteristic>
+        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">Before making a melee attack.</characteristic>
+        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Make melee attacks against n different targets in base contact. Resolve the attacks one after the other including retaliations.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="MURDER AT MIDNIGHT" id="2177-4d71-ac50-f714" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
+      <characteristics>
+        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
+        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">This model takes a Melee Action or Retaliates</characteristic>
+        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">If this model is not in the target&apos;s rear arc, place it there. There must be sufficient room for this model to be placed.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Summon the Reaper" id="0d79-8694-f206-7dc7" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
+      <characteristics>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
+        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
+        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Choose any enemy model within Range, even those out of LOS or that are Engaged. Place a Nightstalker Reaper model anywhere within 3” of the target model and not within 1” of any other models. It may be Activated in a subsequent Turn. While in play, the Reaper is part of the caster’s warband but doesn’t count towards the Warband’s break limit for making Fallback checks. While it is in play, in the End phase of each Round, roll a die. On a result
+of 1 or 2, the Reaper is removed from play. The casting model may only have one such Reaper model in play at any one time.</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
+      </characteristics>
+    </profile>
+    <profile name="Weeping Sores" id="df05-5765-a03d-20ca" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
+      <characteristics>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
+        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
+        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Roll to hit and wound the target. In addition to any damage that may be caused, the target suffers a -1 modifier to all Melee and Ranged attacks it makes for the remainder of the Round.</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
+      </characteristics>
+    </profile>
+    <profile name="City Guard Arbalist" id="86c6-0e14-85c0-1562" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">6+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">4+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">1D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">2D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac"/>
+      </characteristics>
+    </profile>
+  </sharedProfiles>
+  <sharedRules>
+    <rule name="Backstabber" id="fd0e-f471-6396-2193" hidden="false">
+      <description>While engaged with a target, as long as this model is in the target&apos;s rear arc, the target cannot retaliate.</description>
+    </rule>
+    <rule name="Venom Arrows" id="4887-bdc0-0e3b-679e" hidden="false">
+      <description>Ranged attacks with this unit&apos;s bow cause Weaken</description>
+    </rule>
+  </sharedRules>
+  <sharedSelectionEntries>
+    <selectionEntry name="Sword Dancer *" id="16b4-887a-5071-2874" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Elf" id="d794-0b0c-9ad4-0aac" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Model" id="a5a7-d9d4-7953-c763" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Warrior" id="e1b3-4aff-99f6-9ee4" hidden="false" primary="true" targetId="29ef-0bb1-9ab6-8e5c"/>
+        <categoryLink name="Troop" id="132f-6fe6-0900-a6c7" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="b25d-b190-dd0d-9419" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="15"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="aaff-d8c9-5e26-1edc" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Sword Dancer" id="eda9-2c58-4226-ec60" hidden="false" targetId="4812-6af1-b10f-17c4" type="profile"/>
+        <infoLink name="Quick Evade" id="1c93-9f9a-678c-2377" hidden="false" targetId="ffc0-22d9-92b0-a78f" type="rule"/>
+        <infoLink name="Stealthy" id="607c-77cf-f4e5-db0c" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="b25d-b190-dd0d-9419" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Blademaster *" id="e732-e75d-4a45-5a44" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Command" id="596e-d184-79bd-d825" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
+        <categoryLink name="Elf" id="78ef-d63f-46af-0a0d" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Model" id="defd-012b-fe0f-7fe6" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="7055-b509-47c3-84ba" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="40"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="ff07-b319-f446-c7e8" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name="Power Dice - (White/Orange)" id="eeb3-1221-e749-40f1" hidden="false" import="true" targetId="7d3b-91eb-6c4d-4118" type="selectionEntry">
+          <constraints>
+            <constraint id="2f5a-e3cb-d65a-be27" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="982e-5bd9-189f-494c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="HUNDRED BLADES" id="2628-3731-72dc-cbc5" hidden="false" targetId="4755-ab6a-2a0a-5dc0" type="profile"/>
+        <infoLink name="Blade Master" id="1811-6a34-4229-f5be" hidden="false" publicationId="4a94-de20-b936-ea2d" targetId="f35c-645c-9a0b-2291" type="profile"/>
+        <infoLink name="Stealthy" id="2322-2773-d199-4b80" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
+        <infoLink name="Lightning Reflexes" id="f0cb-be56-08c0-ff66" hidden="false" targetId="ffc0-22d9-92b0-a78f" type="rule"/>
+        <infoLink name="Inspiring" id="2618-343d-8cc1-5809" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
+        <infoLink name="Parry" id="3b34-c7aa-c7c8-73af" hidden="false" targetId="ae52-7371-2843-ca27" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="7055-b509-47c3-84ba" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Warden Chief *" id="770a-18b2-5a8c-bb2f" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
+      <categoryLinks>
+        <categoryLink name="Command" id="958c-066f-df79-7497" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
+        <categoryLink name="Has Crushing Strength" id="f6a8-edad-aab9-86ba" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
+        <categoryLink name="Elf" id="f668-ac22-2d8d-803d" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Model" id="abbc-1516-be20-a76f" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="03ae-1a19-4910-1578" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="42"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="81f8-5dbe-fd8b-9606" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name="Power Dice - (White/Orange)" id="92b4-6e36-13af-b95a" hidden="false" import="true" targetId="7d3b-91eb-6c4d-4118" type="selectionEntry">
+          <constraints>
+            <constraint id="a0da-801a-7451-b221" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2"/>
+            <constraint id="c05e-14a2-f4a7-6aa4" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Warden Chief" id="c772-14e2-f77f-f97f" hidden="false" targetId="cc16-8f2b-b6ac-bafe" type="profile"/>
+        <infoLink name="Very Inspiring" id="8f79-5a09-4ef3-fa20" hidden="false" targetId="67df-803d-48b0-1418" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="281b-6b09-743d-ea40" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="BATTLE RAGE" id="ed58-134e-0fc0-2576" hidden="false" targetId="b261-1cc2-d69c-f8ca" type="profile"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="03ae-1a19-4910-1578" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Sunblaze Warden *" id="922e-3623-af9c-71eb" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
+      <categoryLinks>
+        <categoryLink name="Warrior" id="a681-489f-2b2c-13b3" hidden="false" primary="true" targetId="29ef-0bb1-9ab6-8e5c"/>
+        <categoryLink name="Troop" id="b93c-e44b-782c-7804" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
+        <categoryLink name="Has Crushing Strength" id="80ae-5554-4420-64c4" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
+        <categoryLink name="Elf" id="3e62-f84f-9860-c5ec" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Model" id="f4dc-c72d-f6a9-58dc" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="552f-ba56-5c6c-57a2" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="13"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="3621-b68d-fd30-cddb" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Sunblaze Warden" id="0c70-5a51-9d5f-1213" hidden="false" targetId="b008-0742-5326-8d0e" type="profile"/>
+        <infoLink name="Crushing Strength (n)" id="8cac-d7d9-9483-921b" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <modifiers>
+        <modifier field="552f-ba56-5c6c-57a2" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="City Guard *" id="fb57-ddc8-e856-0d4c" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Troop" id="76f7-40a7-d395-d2ad" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
+        <categoryLink name="Elf" id="7b00-c795-9ca0-5408" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Model" id="984c-8732-6917-f65c" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Warrior" id="690b-8146-c853-7235" hidden="false" primary="true" targetId="29ef-0bb1-9ab6-8e5c"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="e7a2-457e-06d6-32ba" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="12"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="8ab3-182c-8f88-c589" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name="Spear" id="8e71-ce2a-5337-6116" collective="false" hidden="false" import="true" targetId="da36-7b90-c7e5-26c1" type="selectionEntry">
+          <constraints>
+            <constraint id="e3a2-1e88-7be9-434d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="1"/>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="City Guard" id="ff93-960c-d84c-21fd" hidden="false" targetId="6eb4-9824-d3d5-39eb" type="profile"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="e7a2-457e-06d6-32ba" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="City Guard Deadeye *" id="d5a2-91b9-3a6f-92fb" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Troop" id="5806-0175-dcf1-c606" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
+        <categoryLink name="Elf" id="fd51-fbcd-ff0b-fdd9" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Model" id="59ec-887d-292f-9bb3" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Warrior" id="c86f-6d54-67c6-fc2f" hidden="false" primary="true" targetId="29ef-0bb1-9ab6-8e5c"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="8359-ad71-878d-907a" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="16"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="1c99-da17-5018-8977" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="City Guard Arbalist" id="3eda-5d9f-666f-b8dc" hidden="false" targetId="86c6-0e14-85c0-1562" type="profile"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="8359-ad71-878d-907a" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Weapon Selection" id="97c6-972a-ec62-a740" defaultSelectionEntryId="eac6-7a99-dc4d-f829" hidden="false">
+          <constraints>
+            <constraint id="d8e1-639e-2a00-f71c-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="d8e1-639e-2a00-f71c-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Jezzail" id="11b9-0351-5d35-6b1f" hidden="false" import="true" targetId="3b86-04d6-c2d7-cf94" type="selectionEntry">
+              <costs>
+                <cost name=" Points" typeId="b888-e3bd-8798-6364" value="4"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Crossbow" id="17f5-d5bc-55ad-380c" hidden="false" import="true" targetId="0b31-fa72-c325-5906" type="selectionEntry">
+              <costs>
+                <cost name=" Points" typeId="b888-e3bd-8798-6364" value="1"/>
+              </costs>
+            </entryLink>
+            <entryLink name="Light Crossbow" id="eac6-7a99-dc4d-f829" hidden="false" import="true" targetId="7498-0394-96c9-fc9c" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Master Assassin *" id="6873-918b-6153-e614" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Elf" id="98f9-01e2-957c-08cd" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Command" id="174e-b449-a4cd-bdc7" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
+        <categoryLink name="Has Crushing Strength" id="36b0-238b-1bca-8988" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
+        <categoryLink name="Model" id="e281-ce78-512f-12f9" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="70b1-7be3-7b30-596b" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="38"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="e8ec-0cc7-3c5e-1f16" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name="Power Dice - (White/Orange)" id="83a3-1b02-3532-226c" hidden="false" import="true" targetId="7d3b-91eb-6c4d-4118" type="selectionEntry">
+          <constraints>
+            <constraint id="5e79-c849-b281-2ded" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3807-90ee-bc09-1154" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Master Assassin" id="66ae-f674-60be-7d4a" hidden="false" targetId="67fa-d76c-c09a-acf5" type="profile"/>
+        <infoLink name="Backstabber" id="bb80-0510-9955-f50e" hidden="false" targetId="fd0e-f471-6396-2193" type="rule"/>
+        <infoLink name="MURDER AT MIDNIGHT" id="8ae5-8eb8-75c1-42e2" hidden="false" targetId="2177-4d71-ac50-f714" type="profile"/>
+        <infoLink name="Crushing Strength (n)" id="7b73-d32c-985b-4d6c" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Vicious" id="1b8b-b9fc-489a-108c" hidden="false" targetId="7ab6-3cc6-82ce-2437" type="rule"/>
+        <infoLink name="Stealthy" id="101a-a646-4e10-e6c0" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
+        <infoLink name="Sneaky" id="bb0e-ac64-2709-0ff2" hidden="false" targetId="e8ea-0d93-409b-b7ab" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="70b1-7be3-7b30-596b" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Sorceress *" id="d683-aab0-0fe0-0e85" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Elf" id="cfbb-3ad7-9050-5efe" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Command" id="8f94-769f-2056-6620" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
+        <categoryLink name="Spellcaster" id="f52d-5295-c9fe-83d6" hidden="false" primary="false" targetId="e745-e5aa-ccb6-cecb"/>
+        <categoryLink name="Model" id="ace9-4b8e-dbeb-8272" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="bb36-a522-cee6-6852" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="48"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="5c35-2e85-6f99-c8f6" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name=" Spell selection - Sorceress" id="2969-625b-8aff-2e56" collective="false" hidden="false" import="true" targetId="9f5e-ea8b-382e-2df1" type="selectionEntryGroup"/>
+        <entryLink name="Power Dice - (Blue/Green)" id="a846-e864-687d-bdd3" hidden="false" import="true" targetId="cef6-f523-38be-0b4f" type="selectionEntry">
+          <constraints>
+            <constraint id="ea43-046f-9319-31f1" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5550-67bf-c8a3-2adc" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Sorceress" id="f8b2-0448-5e5a-ea82" hidden="false" targetId="2568-feee-b8b6-ab58" type="profile"/>
+        <infoLink name="Inspiring" id="177f-0648-bcf1-3dbe" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
+        <infoLink name="DRAW POWER" id="cb7f-f291-a267-af4c" hidden="false" targetId="13b4-8630-5434-6ee2" type="profile"/>
+        <infoLink name="RANGE BOOST (3&quot;)" id="aa64-7867-c71c-6597" hidden="false" targetId="0a32-50d1-0ea3-830e" type="profile"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="bb36-a522-cee6-6852" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Sand Witch" id="762c-b9d8-f994-7577" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
+      <categoryLinks>
+        <categoryLink name="Spellcaster" id="ab8b-815b-02b5-c2f1" hidden="false" primary="true" targetId="e745-e5aa-ccb6-cecb"/>
+        <categoryLink name="Elf" id="8002-e439-f8df-130f" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Model" id="3075-eb8c-30f9-ef40" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="a685-a71c-c0cd-d81b" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="34"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="ad70-622e-e405-731b" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name=" Spell selection - Sand Witch" id="64ff-a3af-7fc5-242e" collective="false" hidden="false" import="true" targetId="7e97-b722-c0f0-0bab" type="selectionEntryGroup"/>
+        <entryLink name="Power Dice - (Red/Black)" id="a579-8b8f-4d08-40d8" hidden="false" import="true" targetId="5c3f-b3c5-55fe-5053" type="selectionEntry">
+          <constraints>
+            <constraint id="42e6-497a-ef6d-7396" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e157-e9d6-3fd7-dbaf" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Sand Witch" id="9ca5-7808-da13-fd65" hidden="false" targetId="70b8-34a5-3243-1e91" type="profile"/>
+        <infoLink name="RANGE BOOST (3&quot;)" id="87f4-b2f6-d436-95f2" hidden="false" targetId="0a32-50d1-0ea3-830e" type="profile"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="a685-a71c-c0cd-d81b" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Dunestalker *" id="a646-4bc4-3081-29b8" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Elf" id="3af7-4874-ba60-03c6" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Model" id="7392-6d47-7b96-158f" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Support" id="8171-dc6c-f2fa-d498" hidden="false" primary="true" targetId="c194-28e4-665e-319c"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="ae09-328c-4bc9-8b5a" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="23"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="94cf-8420-85d8-4ae7" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name="Shortbow" id="cb7e-083e-ad83-0795" collective="false" hidden="false" import="true" targetId="e022-e5f5-a0ec-2f82" type="selectionEntry">
+          <constraints>
+            <constraint id="6ae1-e76e-89fa-9005" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Venom Arrows" id="4939-10ab-096d-aed5" hidden="false" targetId="4887-bdc0-0e3b-679e" type="rule"/>
+        <infoLink name="Dunestalker" id="0278-31a9-a7dd-ac11" hidden="false" targetId="5b22-0fc4-9d9b-d7d5" type="profile"/>
+        <infoLink name="Weaken" id="2438-7673-4794-cb73" hidden="false" targetId="1c25-a379-3b06-355c" type="rule"/>
+        <infoLink name="Scout" id="16cb-b7c3-a222-ab40" hidden="false" targetId="5209-65f6-aa6e-7643" type="rule"/>
+        <infoLink name="Pathfinder" id="e1bb-125a-aa15-afc0" hidden="false" targetId="d784-105b-8a37-5071" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="ae09-328c-4bc9-8b5a" type="increment" value="1">
+          <repeats>
+            <repeat childId="model" field="limit::b888-e3bd-8798-6364" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Twilight Assassin *" id="eea4-1d83-bfda-0b06" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Elf" id="8f73-5100-84c9-ade0" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
+        <categoryLink name="Support" id="6fa0-66e7-5fb6-d9af" hidden="false" primary="true" targetId="c194-28e4-665e-319c"/>
+        <categoryLink name="Model" id="959a-812b-a217-45bc" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="d4a8-7750-1d95-a7dd" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="28"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="549f-d59b-32d7-26f0" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="DEADLY BLADES" id="5977-702f-3c47-ee21" hidden="false" targetId="3496-d5f5-598c-f9ef" type="profile"/>
+        <infoLink name="Twilight Assassin" id="f8e3-8973-9b89-e56d" hidden="false" targetId="b4d8-3ce1-7673-c4f8" type="profile"/>
+        <infoLink name="Vicious" id="02fd-5019-470d-4571" hidden="false" targetId="7ab6-3cc6-82ce-2437" type="rule"/>
+        <infoLink name="Stealthy" id="df9f-3d07-6dcb-a137" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
+        <infoLink name="Sneaky" id="759d-8585-c50b-0fb4" hidden="false" targetId="e8ea-0d93-409b-b7ab" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="d4a8-7750-1d95-a7dd" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Faction Abilities" id="22c8-1c41-6794-7f63" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Faction Ability" id="11c9-c54f-c153-f25c" hidden="false" primary="true" targetId="b736-f2bd-d93d-6b4d"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="d470-163e-7f97-c834" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="da46-8f3c-2ae4-3658" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <infoLinks>
+        <infoLink name="SWIFT ADVANCE" id="6076-97ed-14a1-8956" hidden="false" targetId="b002-b4d9-33cd-19db" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Hydra" id="278f-0051-b081-0efa" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Large" id="17cf-d97f-6c67-d146" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
+        <categoryLink name="Beast" id="f23c-6270-0108-d056" hidden="false" primary="false" targetId="46ca-5ca3-a00c-938e"/>
+        <categoryLink name="Has Crushing Strength" id="3f1f-d5dc-2e15-a3d0" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
+        <categoryLink name="Has Regenerate" id="a988-dae4-b254-601e" hidden="false" primary="false" targetId="e1b6-5b55-c5a8-92d7"/>
+        <categoryLink name="Model" id="ab64-bfe0-5319-7792" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="5fe4-d3c0-0e46-5291" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="40"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Crushing Strength (n)" id="09ff-7717-fc04-549a" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(2"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Regenerate (n+)" id="d7b7-c5d1-1ba7-e24f" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(6"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Implacable" id="ff5f-0c5a-2c15-8a44" hidden="false" targetId="afa2-2e2c-3747-941a" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="5fe4-d3c0-0e46-5291" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Hydra" id="3bd7-0350-51c6-6672" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+          <characteristics>
+            <characteristic name="Sp" typeId="cf71-9092-4511-812d">5</characteristic>
+            <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
+            <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
+            <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+            <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
+            <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">6</characteristic>
+            <characteristic name="H" typeId="492c-c3ca-0905-99c9">4</characteristic>
+            <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
+            <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
+            <characteristic name="Base" typeId="b790-5251-7057-2f74">Titanic</characteristic>
+            <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (2), Enraged, Implacable, Regenerate (6+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Enraged" id="f07a-9ea5-3523-9502" hidden="false">
+          <description>This unit gains additional Melee Attacks equal to the points of damage it has currently suffered.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name=" Spell selection - Sorceress" id="9f5e-ea8b-382e-2df1" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="c0ab-ccb6-pubN68676">
+      <constraints>
+        <constraint id="87f2-7a9e-805c-7747" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
+        <constraint id="46e5-1c02-f6be-8023" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="4"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name=" Spellbook - Desert Kin" id="01c1-0fc5-e840-3c3f" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="7261-9026-f418-1517" type="selectionEntryGroup"/>
+        <entryLink name="Spellbook - Noble" id="aad0-b144-1b69-a65e" collapsible="true" hidden="false" import="true" sortIndex="3" targetId="9d30-0373-64e2-5580" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Spellbook - Sorceress" id="5d0f-7672-05e3-f31b" hidden="false" sortIndex="1">
+          <constraints>
+            <constraint id="b49c-7c36-bbc9-a0e4" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2"/>
+            <constraint id="f9f2-ef71-2063-f58a" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Zap" id="4243-7968-e6dd-4aca" collective="false" hidden="false" import="true" targetId="8156-c369-ee4a-09ab" type="selectionEntry"/>
+            <entryLink name="Meteor *" id="1789-c6cd-1640-06ed" collective="false" hidden="false" import="true" targetId="4ffd-e794-1fcd-0549" type="selectionEntry"/>
+            <entryLink name="Thunderclap *" id="a0bd-05c6-0db7-d4cd" hidden="false" import="true" targetId="fb3d-817e-7dde-6ee2" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spell selection - Sand Witch" id="7e97-b722-c0f0-0bab" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="c0ab-ccb6-pubN68676">
+      <constraints>
+        <constraint id="965d-aba5-d688-8231" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
+        <constraint id="6ab7-a972-660c-6e56" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="4"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name=" Spellbook - Desert Kin" id="da11-9d3a-8362-b430" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="7261-9026-f418-1517" type="selectionEntryGroup"/>
+        <entryLink name="Spellbook - Noble" id="a675-7129-b1a3-ee82" collapsible="true" hidden="false" import="true" sortIndex="3" targetId="9d30-0373-64e2-5580" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Spellbook - Sand Witch" id="9993-2965-1671-da6b" hidden="false" sortIndex="1">
+          <constraints>
+            <constraint id="8f0e-b518-4a15-a829" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2"/>
+            <constraint id="e004-8acc-43d3-2046" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Hammer" id="192c-68f7-fde7-b585" collective="false" hidden="false" import="true" targetId="1fd6-4a9e-51ce-6476" type="selectionEntry"/>
+            <entryLink name="Fireball" id="2861-7181-9a79-c30a" collective="false" hidden="false" import="true" targetId="1000-11e2-0937-9685" type="selectionEntry"/>
+            <entryLink name="Flameblast *" id="bfd3-1fd1-980a-6334" collective="false" hidden="false" import="true" targetId="57f1-eb55-0275-ef61" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Desert Kin" id="7261-9026-f418-1517" collapsible="true" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="6ca6-b533-0b94-bb12" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Sand Storm" id="1d3e-6550-8482-a469" collective="false" hidden="false" import="true" targetId="e821-508e-28f1-7215" type="selectionEntry">
+          <categoryLinks>
+            <categoryLink name="Spell" id="caec-a4cf-fc5e-ac14" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
+            <categoryLink name="Spell - Faction" id="ae96-d4c0-1c3a-fb94" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
+          </categoryLinks>
+          <constraints>
+            <constraint id="9b0a-4aa8-9951-e009" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Heal" id="b8b5-3f63-72a9-f4ca" collective="false" hidden="false" import="true" targetId="85f7-47a9-b45a-d785" type="selectionEntry">
+          <constraints>
+            <constraint id="9729-3d86-6dc6-1aca" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+</catalogue>

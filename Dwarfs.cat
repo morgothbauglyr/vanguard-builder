@@ -3,6 +3,7 @@
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="10" library="false" revision="10" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Shared Units" id="be7c-a5eb-383a-5f96" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
+    <catalogueLink name="Spells" id="e064-60b8-4492-2785" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
   </catalogueLinks>
   <entryLinks>
     <entryLink name="Faction Abilities" id="560b-288a-fa9d-048a" hidden="false" targetId="d320-518f-a42e-faf8" type="selectionEntry"/>
@@ -380,18 +381,22 @@ All models (including friendly ones) of up to Height 2 within 3” of the model 
     <selectionEntry name="Dwarf Flame Thrower" id="af38-a8b6-9f81-6026" collective="false" hidden="false" import="true" type="upgrade">
       <infoLinks>
         <infoLink name="Dwarf Flame Thrower" id="2cb3-5c2f-fbcd-3b11" hidden="false" targetId="9115-8aae-5804-2498" type="profile"/>
-        <infoLink name="Piercing (1)" id="4517-5f36-7f1a-3ee2" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+        <infoLink name="Piercing (n)" id="4517-5f36-7f1a-3ee2" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Breath" id="20a1-7afc-849a-3cab" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule"/>
+        <infoLink name="Breath" id="20a1-7afc-849a-3cab" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Throwing Mastiff" id="99f3-675a-d20a-fa2c" collective="false" hidden="false" import="true" type="upgrade">
       <infoLinks>
         <infoLink name="Throwing Mastiff" id="2264-8d80-5ec0-d57b" hidden="false" targetId="1adb-9d0c-6d5f-fb57" type="profile"/>
-        <infoLink name="Piercing (1)" id="6c6b-a2ea-7612-517e" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+        <infoLink name="Piercing (n)" id="6c6b-a2ea-7612-517e" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -475,7 +480,7 @@ All models (including friendly ones) of up to Height 2 within 3” of the model 
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Crushing Strength (1)" id="ab43-25c0-5328-33ae" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="ab43-25c0-5328-33ae" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -630,7 +635,7 @@ All models (including friendly ones) of up to Height 2 within 3” of the model 
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Crushing Strength (1)" id="02e1-6bff-b4f1-d989" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="02e1-6bff-b4f1-d989" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -738,7 +743,7 @@ All models (including friendly ones) of up to Height 2 within 3” of the model 
       </entryLinks>
       <infoLinks>
         <infoLink name="Headstrong" id="6c5d-5446-7848-b44c" hidden="false" targetId="895c-93e1-e820-84d0" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="0050-8d6a-6a0e-a5d4" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="0050-8d6a-6a0e-a5d4" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -865,7 +870,7 @@ All models (including friendly ones) of up to Height 2 within 3” of the model 
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Crushing Strength (1)" id="5eab-8979-3b9e-8df5" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="5eab-8979-3b9e-8df5" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -916,7 +921,7 @@ All models (including friendly ones) of up to Height 2 within 3” of the model 
       </entryLinks>
       <infoLinks>
         <infoLink name="Headstrong" id="8439-37e6-bc9d-1fff" hidden="false" targetId="895c-93e1-e820-84d0" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="20a0-15a1-5497-6ecd" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="20a0-15a1-5497-6ecd" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>

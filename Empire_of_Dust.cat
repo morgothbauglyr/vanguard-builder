@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue name="Empire of Dust" id="a0cd-c88b-990b-40e9" authorContact="
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Spells" id="9939-8869-6f17-7987" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
+  </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="Empire of Dust" id="5538-0cde-544d-3493" hidden="false"/>
   </categoryEntries>
@@ -192,34 +195,6 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Entomb</characteristic>
       </characteristics>
     </profile>
-    <profile name="Sand Storm" id="c27f-ad10-aa1e-ec80" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If the target suffers any wounds, it is marked as Fatigued.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Weakness (Boosted)" id="68bb-bb94-500c-50af" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any hits are scored, instead of suffering a wound, the model may roll a maximum of 2D8 (including any bonus dice) for any Ranged or Melee attack it makes until the end of the Round. 
-In addition the target’s Sp stat is halved (rounding down) and it may not use the Crushing Strength special rule until the end of the Round.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (1)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Weakness" id="f6d5-b27a-6cfc-6e85" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any hits are scored, instead of suffering a wound, the model may roll a maximum of 2D8 (including any bonus dice) for any Ranged or Melee attack it makes until the end of the Round.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
     <profile name="Tomb Scorpion" id="4acd-fbbb-1fee-082f" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
@@ -285,37 +260,6 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Sand Storm" id="e821-508e-28f1-7215" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="79f8-efc7-709f-92f9" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="e9e9-bea0-4696-740a" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="915b-4ae6-25be-e8df" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Sand Storm" id="b465-8370-2262-fb29" hidden="false" targetId="c27f-ad10-aa1e-ec80" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Weakness" id="e209-61f6-fcda-7924" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="9119-2d57-a17f-9429" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="fe7e-3607-89f1-d1a9" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="d048-f489-2cd0-e3f3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Weakness" id="f3cc-6f9b-0fdd-079a" hidden="false" targetId="f6d5-b27a-6cfc-6e85" type="profile"/>
-        <infoLink name="Weakness (Boosted)" id="b2b9-a25e-91df-2891" hidden="false" targetId="68bb-bb94-500c-50af" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Faction Abilities" id="a816-a8c8-5e83-767d" hidden="false" import="true" type="upgrade">
       <categoryLinks>
         <categoryLink name="Faction Ability" id="ca9a-fe7a-d5eb-1eab" hidden="false" primary="true" targetId="b736-f2bd-d93d-6b4d"/>

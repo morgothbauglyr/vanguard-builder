@@ -3,6 +3,7 @@
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Shared Units" id="bd07-80b7-06c4-82e6" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
+    <catalogueLink name="Spells" id="c79a-f578-6e8e-a5f9" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
   </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="Orc" id="9f27-f0c3-8d43-5d51" hidden="false"/>
@@ -193,52 +194,6 @@
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Green Rage" id="2d98-a0a4-6e86-14a5" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="bd8b-2799-a9ca-69a7" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="0e4f-6691-4829-2a19" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="abd2-ae8a-4fb0-ea25" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <profiles>
-        <profile name="Green Rage" id="8bfe-724b-c892-cd02" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-          <characteristics>
-            <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-            <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-            <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-            <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a single friendly, non-Fatigued, un-Activated and un-Engaged model. If a hit is scored, the model suffers no wounds but must make an immediate Run move to Engage an enemy model. A free Melee attack will be granted for a qualifying Charge Action as normal. Resolve the attack as normal and then mark the model that Ran as Fatigued (not Activated) before continuing with the caster’s Turn. If an enemy model cannot be Engaged, the target model will Walk towards the closest enemy model instead.</characteristic>
-            <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-          </characteristics>
-        </profile>
-      </profiles>
-    </selectionEntry>
-    <selectionEntry name="God-fuel" id="0e5e-0f44-63f0-2d11" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="e782-5093-e03e-ead6" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="1099-c1f3-932f-f674" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="1d5f-085f-bb25-2e56" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <profiles>
-        <profile name="God-fuel" id="9eda-dce2-0ee2-f9bb" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-          <characteristics>
-            <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-            <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-            <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">4D8</characteristic>
-            <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Roll 4D8. For each 5+ rolled, remove a Fatigue counter from a friendly model within 6” of the caster. The caster is then marked as Fatigued.</characteristic>
-            <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-          </characteristics>
-        </profile>
-      </profiles>
-    </selectionEntry>
     <selectionEntry name="Faction Abilities" id="0033-7107-c974-ead6" hidden="false" import="true" type="upgrade">
       <categoryLinks>
         <categoryLink name="Faction Ability" id="c03c-2fcd-0760-ea99" hidden="false" primary="true" targetId="b736-f2bd-d93d-6b4d"/>
@@ -299,7 +254,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Ax" id="beb6-2993-0a9d-ea3c" hidden="false" targetId="5c2f-5b30-25c6-fa22" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="eb00-6f0a-3048-7f7c" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="eb00-6f0a-3048-7f7c" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -337,7 +292,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Krusher" id="da39-d548-9442-0ce5" hidden="false" targetId="afed-8fd8-92b7-6107" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="9b3b-b5be-04ae-3878" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="9b3b-b5be-04ae-3878" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -409,7 +364,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Morax" id="7342-90a6-3d36-6076" hidden="false" targetId="1f81-13e9-bcda-ba33" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="bd8c-5d58-6048-c3dc" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="bd8c-5d58-6048-c3dc" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -477,7 +432,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Gore Rider" id="39ec-fe3c-0603-aae1" hidden="false" targetId="d228-4c22-0f38-74f7" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="a326-26a5-01bd-d332" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="a326-26a5-01bd-d332" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -518,7 +473,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Krudger" id="c920-bb9a-167b-2f1f" hidden="false" targetId="fbd7-4558-3e52-7405" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="e2b3-6627-45fb-bb17" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="e2b3-6627-45fb-bb17" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>

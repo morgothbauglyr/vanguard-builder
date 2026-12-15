@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue name="Undead" id="6a99-197b-8983-b9e9" authorContact="
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Spells" id="1a97-d629-0568-066e" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
+  </catalogueLinks>
   <entryLinks>
     <entryLink name="Zombie Troll" id="80e4-2269-3dfb-964c" collective="false" hidden="false" targetId="2db2-38c9-d4bf-5721" type="selectionEntry"/>
     <entryLink name="Zombie" id="b231-f389-6bbb-2661" collective="false" hidden="false" targetId="4b35-7921-4262-75ef" type="selectionEntry"/>
@@ -24,41 +27,14 @@
     <entryLink name="Haunting Spirits *" id="43f3-d100-6744-05a4" hidden="false" import="true" targetId="ffcd-65e9-8d99-a929" type="selectionEntry"/>
     <entryLink name="Wailing Banshee *" id="0152-817e-d403-0ba6" hidden="false" import="true" targetId="7bee-f4be-3a13-92dc" type="selectionEntry"/>
     <entryLink name="Ghast *" id="13e2-5ac1-7b89-2c52" hidden="false" import="true" targetId="d298-3552-1509-f39c" type="selectionEntry"/>
-    <entryLink name="Wraithlord" id="2c50-1003-abb5-6b30" hidden="false" import="true" targetId="a999-a1ea-6960-ac9c" type="selectionEntry"/>
+    <entryLink name="Wraithlord *" id="2c50-1003-abb5-6b30" hidden="false" import="true" targetId="a999-a1ea-6960-ac9c" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
-    <profile name="Ectoplasmic Blast" id="663f-70cd-9287-36a7" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath, Piercing (1)</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Curse of Ages" id="794e-e282-167b-fb80" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll required. Until the end of the Round, all enemy models within 6” of the caster suffer a -1 modifier to all their Melee and Ranged attacks. Mark the caster as Fatigued.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
     <profile name="Eldritch Warbow" id="8fe9-bd3f-4103-47c4" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
       <characteristics>
         <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">12&quot;</characteristic>
         <characteristic name="Dice" typeId="2088-497d-b499-8476"/>
         <characteristic name="Rules" typeId="b478-b971-cc61-444f"/>
-      </characteristics>
-    </profile>
-    <profile name="Raise Dead (long)" id="b0d7-f296-d8c0-fa32" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">3&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Place a new Skeleton model (not an Archer) anywhere within 3” of the Caster and more than 1” from any enemy models. Mark the new model as Activated. The newly raised Skeleton is now a member of the warband for the duration of the current game only.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
       </characteristics>
     </profile>
     <profile name="Armoured Zombie Orc" id="4de4-2932-6791-e6ff" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
@@ -445,57 +421,12 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Curse of Ages" id="af9e-7d88-3263-3052" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell - Faction" id="06f8-bd67-be74-85f0" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-        <categoryLink name="Spell" id="bebe-eeba-9fea-b96d" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="69d1-c49a-705f-f6c3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Curse of Ages" id="5396-9bcf-c1fd-e4dd" hidden="false" targetId="794e-e282-167b-fb80" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Ectoplasmic Blast" id="5418-c010-dc81-0e82" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="6e31-7542-e9c6-84ce" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="7b5f-c97b-cf4f-9a59" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="d6b7-25fd-820c-672b" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Ectoplasmic Blast" id="2dc5-0300-d75c-4e97" hidden="false" targetId="663f-70cd-9287-36a7" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Eldritch Warbow" id="8f2b-ae39-805c-08ec" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
       <costs>
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="2"/>
       </costs>
       <infoLinks>
         <infoLink name="Eldritch Warbow" id="03bd-cfac-8f2c-1b90" hidden="false" targetId="8fe9-bd3f-4103-47c4" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Raise Dead" id="9913-ed45-c064-0bc7" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="813f-f103-5574-3123" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Basic" id="dd6f-0d33-2340-e705" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="08db-e609-edda-887f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Raise Dead (long)" id="d034-ab94-b50b-a5ca" hidden="false" targetId="b0d7-f296-d8c0-fa32" type="profile"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Faction Abilities" id="3e4a-755a-c577-0e27" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue name="Elves" id="6b8c-7bea-1bbf-8c43" authorContact="
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Spells" id="dbf3-e60c-5467-0dbd" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
+    <catalogueLink name="Shared Units" id="667f-19d5-81ff-eab9" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
+  </catalogueLinks>
   <entryLinks>
     <entryLink name="Prince" id="0963-f971-b7d3-47aa" collective="false" hidden="false" targetId="fb72-7f0c-2213-becd" type="selectionEntry"/>
     <entryLink name="Guardian Shambler" id="118e-c591-0f97-2d56" collective="false" hidden="false" targetId="9953-23bd-d35f-ac13" type="selectionEntry"/>
@@ -23,39 +27,6 @@
         <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">6+</characteristic>
         <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
         <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">3</characteristic>
-        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
-        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
-        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">1D8</characteristic>
-        <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
-        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac"/>
-      </characteristics>
-    </profile>
-    <profile name="Astral Mirror" id="de57-2da8-dec5-4e8a" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target an enemy SPELLCASTER. For the remainder of the Round, roll a die each time that SPELLCASTER casts a spell. On a 6+ the spell fails with no effect. Any action (short or long) or Power the model used is still spent. In addition, the enemy SPELLCASTER must then make an Armour roll to avoid taking a wound.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Enchant Weapons" id="88af-9c15-96c7-ee7a" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly, un-activated model, even if it is Engaged. If a hit is scored, no wounds are caused. Instead, the model gains a +1 modifier to all its Melee and Ranged attack rolls in its new Turn.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Citizen Levy" id="5ec0-421c-e488-a6bd" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
-      <characteristics>
-        <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
-        <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
-        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">6+</characteristic>
-        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
-        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
-        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">1</characteristic>
         <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
         <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
         <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">1D8</characteristic>
@@ -123,21 +94,6 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Defender</characteristic>
       </characteristics>
     </profile>
-    <profile name="Battle-Cat" id="1433-50de-9c3a-0b61" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
-      <characteristics>
-        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
-        <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
-        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
-        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">6+</characteristic>
-        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
-        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
-        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
-        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
-        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
-        <characteristic name="Base" typeId="b790-5251-7057-2f74">Cavalry</characteristic>
-        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust</characteristic>
-      </characteristics>
-    </profile>
     <profile name="Kindred Gladestalker" id="30c0-130c-88e4-540c" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
@@ -199,36 +155,6 @@
     </profile>
   </sharedProfiles>
   <sharedSelectionEntries>
-    <selectionEntry name="Enchant Weapons" id="3c56-feb5-05c7-fa86" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="16e3-2196-71ed-8ca1" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="c7c1-e22a-a773-d6f2" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="f6eb-b254-b453-6c69" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Enchant Weapons" id="2b2a-874a-66f2-7bcc" hidden="false" targetId="88af-9c15-96c7-ee7a" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Astral Mirror" id="1931-d131-425e-79e1" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="537a-8afe-7983-0dba" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="ba04-de4c-a5ff-7b84" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="0b23-afd1-7b2d-dca2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Astral Mirror" id="8179-13e1-e42b-a5bf" hidden="false" targetId="de57-2da8-dec5-4e8a" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Battle-Mage" id="4ca2-b191-3281-5854" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Spellcaster" id="d5a5-d262-8c30-7e06" hidden="false" primary="true" targetId="e745-e5aa-ccb6-cecb"/>
@@ -257,33 +183,6 @@
       </infoLinks>
       <modifiers>
         <modifier field="4901-f82c-e995-7197" type="increment" value="1">
-          <repeats>
-            <repeat childId="model" field="limit::b888-e3bd-8798-6364" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
-          </repeats>
-        </modifier>
-      </modifiers>
-    </selectionEntry>
-    <selectionEntry name="Citizen Levy" id="b600-5890-cd7f-d964" collective="false" hidden="false" import="true" type="model">
-      <categoryLinks>
-        <categoryLink name="Grunt" id="bde7-9333-0eab-e896" hidden="false" primary="true" targetId="acf5-674c-f31b-80a2"/>
-        <categoryLink name="Troop" id="d4f2-8cc1-6c6b-c5e6" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
-        <categoryLink name="Elf" id="85ed-eae5-0a6e-0fe7" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
-        <categoryLink name="Model" id="3a1d-7940-cd97-78e1" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="7d97-651d-e086-57df" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="8"/>
-      </costs>
-      <entryLinks>
-        <entryLink name="Items" id="91c3-50f5-41c2-0b1f" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
-      </entryLinks>
-      <infoLinks>
-        <infoLink name="Citizen Levy" id="1b6e-2af6-d535-94f7" hidden="false" targetId="5ec0-421c-e488-a6bd" type="profile"/>
-      </infoLinks>
-      <modifiers>
-        <modifier field="7d97-651d-e086-57df" type="increment" value="1">
           <repeats>
             <repeat childId="model" field="limit::b888-e3bd-8798-6364" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
           </repeats>
@@ -430,30 +329,6 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Battle-Cat" id="8679-4b69-160c-85f3" collective="false" hidden="false" import="true" type="model">
-      <categoryLinks>
-        <categoryLink name="Support" id="b932-4e37-de68-a4a3" hidden="false" primary="true" targetId="c194-28e4-665e-319c"/>
-        <categoryLink name="Beast" id="8054-763c-178a-159c" hidden="false" primary="false" targetId="46ca-5ca3-a00c-938e"/>
-        <categoryLink name="Model" id="ec3e-75ef-a112-8b2d" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="dbdf-1884-4a9a-13fa" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="17"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Battle-Cat" id="122e-5464-0c80-1723" hidden="false" targetId="1433-50de-9c3a-0b61" type="profile"/>
-        <infoLink name="Bloodlust" id="03be-9552-06c9-0acf" hidden="false" targetId="4298-bc07-8bde-44db" type="rule"/>
-      </infoLinks>
-      <modifiers>
-        <modifier field="dbdf-1884-4a9a-13fa" type="increment" value="1">
-          <repeats>
-            <repeat childId="model" field="limit::b888-e3bd-8798-6364" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
-          </repeats>
-        </modifier>
-      </modifiers>
-    </selectionEntry>
     <selectionEntry name="Kindred Gladestalker" id="6edb-3abf-1d4b-f70e" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Support" id="e8a8-c853-94b7-0ba0" hidden="false" primary="true" targetId="c194-28e4-665e-319c"/>
@@ -546,7 +421,7 @@
         <infoLink name="Prince" id="ffdc-5f52-523e-0a09" hidden="false" targetId="efce-36b7-0ff1-c56c" type="profile"/>
         <infoLink name="Inspiring" id="06e1-5320-71ea-12a4" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
         <infoLink name="6th Sense" id="8315-d212-5b43-6e46" hidden="false" targetId="fa8a-67fe-b077-d4f8" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="91cf-a8a2-8738-6c4a" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="91cf-a8a2-8738-6c4a" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>

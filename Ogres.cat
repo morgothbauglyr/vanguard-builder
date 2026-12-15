@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue name="Ogres" id="fcbe-01ec-655a-a186" authorContact="
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="10" library="false" revision="11" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Spells" id="8b05-2a1d-0fde-7b4a" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
+  </catalogueLinks>
   <entryLinks>
     <entryLink name="Siege Breaker" id="4cf1-d00a-dc58-cbd9" collective="false" hidden="false" targetId="2344-f0a4-1a41-0d8a" type="selectionEntry"/>
     <entryLink name="Berserker Brave" id="0235-d92d-930e-34cd" collective="false" hidden="false" targetId="4fef-d987-fa61-1a13" type="selectionEntry"/>
@@ -26,15 +29,6 @@
         <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
         <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">Any time during one of your activations</characteristic>
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Until the end of the Round, all friendly OGRE models gain one free bonus die each time they make an Armour roll in response to a Melee or Ranged attack.</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Battle Fury" id="f489-bf45-d213-3316" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target an Engaged friendly model that is not Knocked-down. If any hits are scored, that model may immediately make a Melee action for free against any one model it is Engaged with, even if it is already Activated and/or Fatigued.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
       </characteristics>
     </profile>
     <profile name="Red Goblin" id="977e-afe5-c505-9494" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
@@ -397,18 +391,6 @@
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Battle Fury" id="1b32-27a2-3ffa-30c3" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="8fd6-fbdc-55bf-37b2" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="b848-daae-31c5-5836" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Battle Fury" id="5f4c-a759-485d-8b42" hidden="false" targetId="f489-bf45-d213-3316" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Might of the Tribes" id="eacf-5b2c-564e-59a9" collective="false" hidden="false" import="true" type="upgrade">
       <categoryLinks>
         <categoryLink name="Spell" id="c745-7b34-4a53-0f3b" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
@@ -439,7 +421,7 @@
       <infoLinks>
         <infoLink name="Boomstick" id="cde1-8737-7350-edea" hidden="false" targetId="f1eb-7827-4425-0284" type="profile"/>
         <infoLink name="Reload" id="f00b-5da5-a5e1-a225" hidden="false" targetId="607b-a841-9e41-92c0" type="rule"/>
-        <infoLink name="Piercing (1)" id="6e0c-46ce-1dbd-3d73" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+        <infoLink name="Piercing (n)" id="6e0c-46ce-1dbd-3d73" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -455,8 +437,12 @@
       </costs>
       <infoLinks>
         <infoLink name="Sawn-off" id="e46e-1c0d-ab44-8fba" hidden="false" targetId="d889-7c43-ce3e-f05a" type="profile"/>
-        <infoLink name="Breath" id="01ad-f1cd-7a57-d009" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule"/>
-        <infoLink name="Piercing (1)" id="2e65-b619-badb-3b3b" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+        <infoLink name="Breath" id="01ad-f1cd-7a57-d009" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Piercing (n)" id="2e65-b619-badb-3b3b" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -512,7 +498,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Brawler" id="1668-60ba-7425-42ce" hidden="false" targetId="c174-7a4e-a4a8-4fed" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="c522-9b91-aa48-3dea" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="c522-9b91-aa48-3dea" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -560,8 +546,8 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Hunter" id="182b-8a92-d3eb-bd1d" hidden="false" targetId="79f7-5f51-8751-4ebd" type="profile"/>
-        <infoLink name="Ensnare" id="03fc-bd02-cafb-9afb" hidden="false" targetId="7161-27b3-c5fe-64c7" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="3e85-e059-7871-17eb" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Tackle" id="03fc-bd02-cafb-9afb" hidden="false" targetId="7161-27b3-c5fe-64c7" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="3e85-e059-7871-17eb" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -591,7 +577,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Shooter" id="940c-becb-b71e-80f5" hidden="false" targetId="32cc-2446-684e-3ff6" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="9bfe-91ab-0201-ddb4" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="9bfe-91ab-0201-ddb4" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -615,7 +601,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Boomer" id="af4d-f088-49fd-7c4a" hidden="false" targetId="445a-4be4-b8ee-d379" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="18e5-e289-722a-fdc5" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="18e5-e289-722a-fdc5" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -647,7 +633,7 @@
         <infoLink name="Swarm" id="1106-07b0-af5c-197a" hidden="false" targetId="1025-9473-ccb9-71b5" type="rule"/>
         <infoLink name="BOUNTY" id="c077-02fa-1925-50ae" hidden="false" targetId="ea64-77d6-d2f8-6a64" type="profile"/>
         <infoLink name="Inspiring" id="8162-d514-8051-00d3" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="fa93-8233-97fa-28e8" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="fa93-8233-97fa-28e8" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -675,7 +661,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Red Goblin Biggit" id="456f-4f6b-05c4-cc0d" hidden="false" targetId="3b74-73df-6197-5355" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="bfce-fa4f-43bb-fdf4" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="bfce-fa4f-43bb-fdf4" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule"/>
         <infoLink name="Sneaky" id="63c1-2b7c-6f23-b819" hidden="false" targetId="e8ea-0d93-409b-b7ab" type="rule"/>
         <infoLink name="Inspiring" id="ffd0-b41c-763e-5c7c" hidden="false" targetId="c182-1549-6080-b945" type="rule">
           <modifiers>
@@ -772,7 +758,7 @@
       </entryLinks>
       <infoLinks>
         <infoLink name="Berserker Brave" id="cfcb-ed48-cfa3-7097" hidden="false" targetId="79e2-3be9-990e-77c9" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="12c9-96fe-0ebf-5a01" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="12c9-96fe-0ebf-5a01" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -810,7 +796,7 @@
       <infoLinks>
         <infoLink name="POINT BLANK" id="427f-ddd2-27cf-0d01" hidden="false" targetId="acf0-826e-e88f-eb94" type="profile"/>
         <infoLink name="Boomer Sergeant" id="c834-d375-7789-8cb1" hidden="false" targetId="bf24-af94-7195-fbc0" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="7c3c-270b-da36-91a1" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="7c3c-270b-da36-91a1" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -882,7 +868,7 @@
         <infoLink name="TRIBAL AUTHORITY" id="2661-e692-f5b1-d725" hidden="false" targetId="8d82-f46a-05d6-276c" type="profile"/>
         <infoLink name="SEIZE THE MOMENT" id="e12a-0395-7337-c4fc" hidden="false" targetId="cfe7-dafa-5343-4048" type="profile"/>
         <infoLink name="The Matriarch" id="3cce-2d0f-5542-f52a" hidden="false" targetId="c9ec-ece5-8c03-1eb4" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="3af2-c9a4-ad4f-9018" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="3af2-c9a4-ad4f-9018" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>

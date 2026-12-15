@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue name="Ratkin" id="1bf8-e261-53ce-da80" authorContact="
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Spells" id="5b69-d90c-b2b3-5109" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
+  </catalogueLinks>
   <entryLinks>
     <entryLink name="War Chief" id="bad0-2c36-2b0f-4b15" collective="false" hidden="false" targetId="63bb-24bf-dabd-5876" type="selectionEntry"/>
     <entryLink name="Wretch" id="0195-b028-e10c-f5cb" collective="false" hidden="false" targetId="1026-9544-ab4c-58e6" type="selectionEntry"/>
@@ -26,25 +29,6 @@
         <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
         <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">At the start of a Turn.</characteristic>
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Until the end of the Round, all models in the Warband of the race RATKIN gain Sneaky.</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Vermin Swarm" id="80c8-c94a-75d1-85cb" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Cast on any friendly model (even if it is Engaged). May also be cast on self, even if caster is Engaged. Each enemy model Engaged by or Engaging the target must make an immediate
-Fallback move of 3” following the normal rules. No Break Away tests are required. Knocked-down models are still moved and remain Knocked-down.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Engaged Cast</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Lair" id="f58e-a7f0-7515-7aca" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Instead of rolling to hit and wound as normal, every eligible target of the Breath attack must roll a D8 and add their Sp value. If the result is 8 or less, or a natural 1 was rolled, the model loses one wound with no Armour Roll possible.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath</characteristic>
       </characteristics>
     </profile>
     <profile name="Blight Cannon" id="393c-5bb2-d048-8c24" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
@@ -278,38 +262,6 @@ A Nest Entrance can be destroyed - an enemy model must be in base contact with t
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Vermin Swarm" id="2d4d-d388-47b7-c827" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="8b41-0962-4f2f-d601" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="e414-730e-c4e4-c933" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="70e5-d1ac-252d-6e31" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Vermin Swarm" id="463a-2e40-07e3-a338" hidden="false" targetId="80c8-c94a-75d1-85cb" type="profile"/>
-        <infoLink name="Engaged Cast" id="5e2c-3c3c-3ca3-e472" hidden="false" targetId="a8dc-9e80-db50-c93c" type="rule"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Lair" id="e34d-8e1a-40ba-7def" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="891d-0fd0-2e82-fce4" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="e3ca-3f14-9d44-ff19" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="e8ca-db0f-e3ae-fb4e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Lair" id="87d1-e6bc-95e8-ee62" hidden="false" targetId="f58e-a7f0-7515-7aca" type="profile"/>
-        <infoLink name="Breath" id="63f0-4929-70e7-72b1" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Blight Cannon" id="b023-c0f9-0cda-6278" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="eb99-3877-8a2e-3937-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
@@ -317,7 +269,7 @@ A Nest Entrance can be destroyed - an enemy model must be in base contact with t
       </constraints>
       <infoLinks>
         <infoLink name="Blight Cannon" id="9801-8fa2-b4b3-06e9" hidden="false" targetId="393c-5bb2-d048-8c24" type="profile"/>
-        <infoLink name="Piercing (1)" id="487c-681a-e030-e293" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+        <infoLink name="Piercing (n)" id="487c-681a-e030-e293" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -346,7 +298,7 @@ A Nest Entrance can be destroyed - an enemy model must be in base contact with t
       </entryLinks>
       <infoLinks>
         <infoLink name="Pound" id="978f-4796-ae83-9ea3" hidden="false" targetId="7fd8-583b-4c57-d0c9" type="rule"/>
-        <infoLink name="Regenerate (6+)" id="687d-9c40-34b5-696f" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="687d-9c40-34b5-696f" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6+"/>
           </modifiers>
@@ -410,7 +362,7 @@ A Nest Entrance can be destroyed - an enemy model must be in base contact with t
         <infoLink name="Vicious" id="368e-ea04-2ffa-bfcb" hidden="false" targetId="7ab6-3cc6-82ce-2437" type="rule"/>
         <infoLink name="Steady" id="3801-a80f-0248-c341" hidden="false" targetId="b26e-9018-2d56-fa19" type="rule"/>
         <infoLink name="Smash" id="9973-67e4-fb72-a52d" hidden="false" targetId="68df-368d-fd73-8e4b" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="122a-ccf5-31df-c106" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="122a-ccf5-31df-c106" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -429,7 +381,7 @@ A Nest Entrance can be destroyed - an enemy model must be in base contact with t
       </costs>
       <infoLinks>
         <infoLink name="Nightmare Driller" id="30fd-f862-be80-6477" hidden="false" targetId="df2b-b51b-64ce-0b86" type="profile"/>
-        <infoLink name="Crushing Strength (1)" id="50ed-c382-e506-afc7" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="50ed-c382-e506-afc7" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -575,7 +527,7 @@ A Nest Entrance can be destroyed - an enemy model must be in base contact with t
       <infoLinks>
         <infoLink name="Shock Trooper" id="8835-cb78-4f93-e726" hidden="false" targetId="bba8-9dc1-1a3a-a64f" type="profile"/>
         <infoLink name="Vicious" id="6801-b32e-a130-57f8" hidden="false" targetId="7ab6-3cc6-82ce-2437" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="5bf0-ec38-3ee8-a1d2" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="5bf0-ec38-3ee8-a1d2" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -610,7 +562,7 @@ A Nest Entrance can be destroyed - an enemy model must be in base contact with t
       </costs>
       <infoLinks>
         <infoLink name="Vermintide" id="b292-fbe9-19f1-05cb" hidden="false" targetId="37ee-f9a9-723d-84f5" type="profile"/>
-        <infoLink name="Regenerate (6+)" id="38fd-a197-f6d1-dac5" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="38fd-a197-f6d1-dac5" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>
@@ -665,7 +617,7 @@ A Nest Entrance can be destroyed - an enemy model must be in base contact with t
       </entryLinks>
       <infoLinks>
         <infoLink name="Will of the Brood" id="a504-6b91-6ea7-0995" hidden="false" targetId="84f4-e1f2-4549-493c" type="rule"/>
-        <infoLink name="Crushing Strength (1)" id="d31d-3233-c9bb-a8b2" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+        <infoLink name="Crushing Strength (n)" id="d31d-3233-c9bb-a8b2" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
@@ -818,7 +770,7 @@ A Nest Entrance can be destroyed - an enemy model must be in base contact with t
           </modifiers>
         </infoLink>
         <infoLink name="Smash" id="956c-6c30-8c74-9b8b" hidden="false" targetId="68df-368d-fd73-8e4b" type="rule"/>
-        <infoLink name="Regenerate (6+)" id="3128-9054-82c2-88b8" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
+        <infoLink name="Regenerate (n+)" id="3128-9054-82c2-88b8" hidden="false" targetId="2314-80d9-833b-9841" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(6"/>
           </modifiers>

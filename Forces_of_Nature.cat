@@ -4,6 +4,7 @@
   <catalogueLinks>
     <catalogueLink name="Shared Units" id="2210-1a26-3f4f-cc54" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
     <catalogueLink name="Salamanders" id="82ac-5207-0dc9-73a4" targetId="6a64-c3e7-75aa-c9d0" type="catalogue"/>
+    <catalogueLink name="Spells" id="c32f-8d33-5c47-50e2" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
   </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="Nature" id="d358-54b3-f464-d6b5" hidden="false"/>
@@ -209,27 +210,6 @@
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Before the spell is cast, but after any boosting is declared, roll a die. On a 5+, the spell fails with no effect. Any action (short or long) or Power the model used is still spent.</characteristic>
       </characteristics>
     </profile>
-    <profile name="Barrier of Vines" id="5bad-b486-b167-b3ba" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7"/>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Place a 1”x 6” marker anywhere within 12” of the caster, into Open Ground and clear of any models. The area described by the marker is Height 10 Impassable Terrain that blocks LOS. In the End Phase of each Round roll a die. On a 5+, the barrier is removed. The casting model can only have one such barrier in play at any time.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Vengeful Flock" id="761a-a4a2-08a0-f1b7" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">A blizzard of furious birds is summoned. Target a single enemy model within 6”. Roll 1D8 to see what happens:
-1-4 : the target and all models within 2&quot; of it suffer a 2D8 6+ Melee attack
-5-6 : the target and all models within 2&quot; of it suffer a 2D8 5+ Melee attack
-7-8 : the target model takes the full fury of the flock and suffers a 3D8 3+ Melee attack. In addition, if the model survives it is picked up and moved 6” in a direction of the casting player’s choice, and is then placed Knocked-down and Fatigued. The model cannot be placed in Impassable Terrain or within 1” of another model.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="FOREST DWELLERS (1)" id="6889-3e7a-80a7-c6ff" hidden="false">
@@ -287,36 +267,6 @@ Alternatively, the Lurker may be revealed (costing no Power) at any time during 
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Barrier of Vines" id="fab1-8e3a-f9f1-7091" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="8504-d794-103a-564f" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="71df-7329-6064-444c" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="306b-54f6-238f-f9ae" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Barrier of Vines" id="924b-c138-403f-0a1d" hidden="false" targetId="5bad-b486-b167-b3ba" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Vengeful Flock" id="c6f0-2536-e081-4b9a" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="67a6-9858-567a-a642" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="3b19-c6b2-f312-fc54" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="2e1a-312e-bbca-125c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Vengeful Flock" id="60e6-b5c2-dc77-431a" hidden="false" targetId="761a-a4a2-08a0-f1b7" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Centaur Bow" id="f043-4b32-20f5-de39" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="890f-1a8f-9c24-4284" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
