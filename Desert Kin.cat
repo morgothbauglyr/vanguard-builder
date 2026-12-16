@@ -32,13 +32,13 @@
         <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
         <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
         <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
-        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
         <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
         <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
-        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Lightning Reflexes, Stealthy</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust, Lightning Reflexes</characteristic>
       </characteristics>
     </profile>
-    <profile name="Blade Master" id="f35c-645c-9a0b-2291" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Sword Saint" id="f35c-645c-9a0b-2291" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">3+</characteristic>
@@ -50,10 +50,10 @@
         <characteristic name="Melee" typeId="01d6-153a-0767-f01e">5D8</characteristic>
         <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
         <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
-        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust, Dodge, Parry, Whirlwind of Steel</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust, Lightning Reflexes, Inspiring, Parry</characteristic>
       </characteristics>
     </profile>
-    <profile name="Warden Chief" id="cc16-8f2b-b6ac-bafe" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Guard Chief" id="cc16-8f2b-b6ac-bafe" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">3+</characteristic>
@@ -189,9 +189,10 @@
     </profile>
     <profile name="HUNDRED BLADES" id="4755-ab6a-2a0a-5dc0" hidden="false" publicationId="4a94-de20-b936-ea2d" typeId="39ba-3647-6510-7709" typeName="Ability">
       <characteristics>
-        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">n</characteristic>
-        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">Before making a melee attack.</characteristic>
-        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Make melee attacks against n different targets in base contact. Resolve the attacks one after the other including retaliations.</characteristic>
+        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">1+n</characteristic>
+        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">This model makes a Melee attack (including Retaliations) before dice are rolled.</characteristic>
+        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">The model may attack up to n enemy models it is Enaged with by dividing the attack dice between them. It gains n additional attack dice. Allocate the dice to be used for each enemy model before any are rolled. 
+If the model initiated the Fight, only one enemy model may Retaliate (enemy player’s choice) and only after all the model&apos;s attacks are resolved.</characteristic>
       </characteristics>
     </profile>
     <profile name="MURDER AT MIDNIGHT" id="2177-4d71-ac50-f714" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
@@ -256,7 +257,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         <constraint id="b25d-b190-dd0d-9419" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="15"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="16"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="aaff-d8c9-5e26-1edc" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
@@ -264,7 +265,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
       <infoLinks>
         <infoLink name="Sword Dancer" id="eda9-2c58-4226-ec60" hidden="false" targetId="4812-6af1-b10f-17c4" type="profile"/>
         <infoLink name="Lightning Reflexes" id="1c93-9f9a-678c-2377" hidden="false" targetId="ffc0-22d9-92b0-a78f" type="rule"/>
-        <infoLink name="Stealthy" id="607c-77cf-f4e5-db0c" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
+        <infoLink name="Bloodlust" id="9e40-d0ce-bd45-e814" hidden="false" targetId="4298-bc07-8bde-44db" type="rule"/>
       </infoLinks>
       <modifiers>
         <modifier field="b25d-b190-dd0d-9419" type="increment" value="1">
@@ -274,7 +275,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Blademaster *" id="4f9f-21c4-86be-98e4" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+    <selectionEntry name="Sword Saint *" id="4f9f-21c4-86be-98e4" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Command" id="596e-d184-79bd-d825" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
         <categoryLink name="Elf" id="78ef-d63f-46af-0a0d" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
@@ -284,7 +285,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         <constraint id="7055-b509-47c3-84ba" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="40"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="38"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="ff07-b319-f446-c7e8" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
@@ -298,10 +299,10 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
       <infoLinks>
         <infoLink name="HUNDRED BLADES" id="2628-3731-72dc-cbc5" hidden="false" targetId="4755-ab6a-2a0a-5dc0" type="profile"/>
         <infoLink name="Blade Master" id="1811-6a34-4229-f5be" hidden="false" publicationId="4a94-de20-b936-ea2d" targetId="f35c-645c-9a0b-2291" type="profile"/>
-        <infoLink name="Stealthy" id="2322-2773-d199-4b80" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
         <infoLink name="Lightning Reflexes" id="f0cb-be56-08c0-ff66" hidden="false" targetId="ffc0-22d9-92b0-a78f" type="rule"/>
         <infoLink name="Inspiring" id="2618-343d-8cc1-5809" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
         <infoLink name="Parry" id="3b34-c7aa-c7c8-73af" hidden="false" targetId="ae52-7371-2843-ca27" type="rule"/>
+        <infoLink name="Bloodlust" id="002a-f7da-430a-069e" hidden="false" targetId="4298-bc07-8bde-44db" type="rule"/>
       </infoLinks>
       <modifiers>
         <modifier field="7055-b509-47c3-84ba" type="increment" value="1">
@@ -311,7 +312,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Warden Chief *" id="56ec-9547-be24-3c7b" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
+    <selectionEntry name="Guard Chief *" id="56ec-9547-be24-3c7b" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
       <categoryLinks>
         <categoryLink name="Command" id="958c-066f-df79-7497" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
         <categoryLink name="Has Crushing Strength" id="f6a8-edad-aab9-86ba" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
@@ -478,11 +479,11 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         <constraint id="70b1-7be3-7b30-596b" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="38"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="36"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="e8ec-0cc7-3c5e-1f16" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
-        <entryLink name="Power Dice - (White/Orange)" id="83a3-1b02-3532-226c" hidden="false" import="true" targetId="7d3b-91eb-6c4d-4118" type="selectionEntry">
+        <entryLink name="Power Dice - (Red/Black)" id="83a3-1b02-3532-226c" hidden="false" import="true" targetId="5c3f-b3c5-55fe-5053" type="selectionEntry">
           <constraints>
             <constraint id="5e79-c849-b281-2ded" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="3807-90ee-bc09-1154" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>

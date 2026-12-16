@@ -43,7 +43,7 @@
         <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
         <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
         <characteristic name="Base" typeId="b790-5251-7057-2f74">Infantry</characteristic>
-        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust, Dodge, Whirlwind of Steel</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust, Dodge, Lightning Reflexes</characteristic>
       </characteristics>
     </profile>
     <profile name="Citizen Levy" id="3996-5894-4a4e-c025" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">

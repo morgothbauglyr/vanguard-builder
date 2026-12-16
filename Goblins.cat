@@ -3,6 +3,7 @@
 " battleScribeVersion="2.03" gameSystemId="37f5-f8f9-2ecf-9c36" gameSystemRevision="1" library="false" revision="9" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Shared Units" id="5edb-6518-e3cb-5bf1" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
+    <catalogueLink name="Spells" id="44d9-94ad-c921-a053" targetId="697c-3e0c-3074-dfc3" type="catalogue"/>
   </catalogueLinks>
   <entryLinks>
     <entryLink name="Banggit" id="0263-7e5e-d6b5-7f78" hidden="false" import="true" targetId="1181-5c57-3949-2788" type="selectionEntry"/>
