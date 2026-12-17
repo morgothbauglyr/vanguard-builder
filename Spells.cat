@@ -15,7 +15,7 @@
         <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly, un-activated model, even if it is Engaged. If a hit is scored, no wounds are caused. Instead, the model gains a +1 modifier to all its Melee and Ranged attack rolls in its new Turn.</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly, un-activated model, even if it is Engaged. If a hit is scored, no wounds are caused. Instead, the model gains a +1 modifier to all its Melee and Ranged attack rolls in its next Activation.</characteristic>
         <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
       </characteristics>
     </profile>
@@ -886,6 +886,15 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Enemy models targeting the caster, or friendly models that are within 9” of the caster, suffer a -1 modifier to hit with all attacks. This lasts until the end of the Round. Place a spell effect marker on the casting model as a reminder.</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
+      </characteristics>
+    </profile>
+    <profile name="Induce Battle Rage" id="2754-ed5e-9c57-78e1" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
+      <characteristics>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
+        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
+        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target up to 3 friendly, un-activated model, even if they are Engaged. If a hit is scored, no wounds are caused. Instead, the model gains +1D8 to its Melee Attack Dice until the end of the Round.</characteristic>
         <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
       </characteristics>
     </profile>
@@ -2036,6 +2045,21 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
             <modifier arg="(n" field="name" type="replace" value="(2"/>
           </modifiers>
         </infoLink>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Induce Battle Rage" id="0b8b-5fa3-27f3-3ff0" collective="false" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Spell" id="f775-e6cb-c4cf-2cd2" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
+        <categoryLink name="Spell - Faction" id="c8b4-06cb-2368-ee1f" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="7cd8-5f32-90b2-5e34" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Induce Battle Rage" id="de30-2dc7-9641-3114" hidden="false" targetId="2754-ed5e-9c57-78e1" type="profile"/>
       </infoLinks>
     </selectionEntry>
   </sharedSelectionEntries>

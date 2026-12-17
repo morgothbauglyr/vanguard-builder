@@ -11,8 +11,8 @@
     <entryLink name="Dunestalker *" id="767c-f971-c017-2d56" hidden="false" import="true" targetId="a08c-8826-cfe9-c062" type="selectionEntry"/>
     <entryLink name="Hydra" id="04c6-cf78-fae5-02f2" hidden="false" import="true" targetId="f361-7dd7-4e87-dfd5" type="selectionEntry"/>
     <entryLink name="Master Assassin *" id="4478-407f-9682-a506" hidden="false" import="true" targetId="f6b5-e9fb-d67e-f066" type="selectionEntry"/>
-    <entryLink name="Sand Witch" id="8da6-eca5-ee32-5b33" hidden="false" import="true" targetId="ff54-951b-eb8d-2ff9" type="selectionEntry"/>
-    <entryLink name="Sorceress *" id="1a2e-9a57-68d6-11ef" hidden="false" import="true" targetId="bf94-2a0b-7177-98a5" type="selectionEntry"/>
+    <entryLink name="Sand Mage" id="8da6-eca5-ee32-5b33" hidden="false" import="true" targetId="ff54-951b-eb8d-2ff9" type="selectionEntry"/>
+    <entryLink name="Desert Sorceress *" id="1a2e-9a57-68d6-11ef" hidden="false" import="true" targetId="bf94-2a0b-7177-98a5" type="selectionEntry"/>
     <entryLink name="Sunblaze Warden *" id="6237-9fc1-92df-1887" hidden="false" import="true" targetId="ac2d-f4a3-c019-6f37" type="selectionEntry"/>
     <entryLink name="Sword Dancer *" id="3b1c-f0c0-a511-5647" hidden="false" import="true" targetId="e257-608c-210d-be9a" type="selectionEntry"/>
     <entryLink name="Twilight Assassin *" id="fbec-ca65-532c-76b8" hidden="false" import="true" targetId="2540-bce5-6563-1689" type="selectionEntry"/>
@@ -158,7 +158,7 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Scout, Venom Arrows</characteristic>
       </characteristics>
     </profile>
-    <profile name="Twilight Assassin" id="b4d8-3ce1-7673-c4f8" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Nightshroud Assassin" id="b4d8-3ce1-7673-c4f8" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
@@ -526,7 +526,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
       </costs>
       <entryLinks>
         <entryLink name="Items" id="5c35-2e85-6f99-c8f6" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
-        <entryLink name="Spell Selection - Sorceress" id="2969-625b-8aff-2e56" collective="false" hidden="false" import="true" targetId="a415-1bcc-08f0-e780" type="selectionEntryGroup"/>
+        <entryLink name="Spell Selection - Desert Sorceress" id="2969-625b-8aff-2e56" collective="false" hidden="false" import="true" targetId="a415-1bcc-08f0-e780" type="selectionEntryGroup"/>
         <entryLink name="Power Dice - (Blue/Green)" id="a846-e864-687d-bdd3" hidden="false" import="true" targetId="cef6-f523-38be-0b4f" type="selectionEntry">
           <constraints>
             <constraint id="ea43-046f-9319-31f1" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
@@ -536,7 +536,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
       </entryLinks>
       <infoLinks>
         <infoLink name="Arcane Precision" id="5c1e-7c0a-71a8-bff4" hidden="false" targetId="04e4-f5c0-3ea1-edb9" type="rule"/>
-        <infoLink name="Sorceress" id="f8b2-0448-5e5a-ea82" hidden="false" targetId="2568-feee-b8b6-ab58" type="profile"/>
+        <infoLink name="Desert Sorceress" id="f8b2-0448-5e5a-ea82" hidden="false" targetId="2568-feee-b8b6-ab58" type="profile"/>
         <infoLink name="Inspiring" id="177f-0648-bcf1-3dbe" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
         <infoLink name="RANGE BOOST (3&quot;)" id="aa64-7867-c71c-6597" hidden="false" targetId="0a32-50d1-0ea3-830e" type="profile"/>
       </infoLinks>
@@ -571,7 +571,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Sand Witch" id="9ca5-7808-da13-fd65" hidden="false" targetId="70b8-34a5-3243-1e91" type="profile"/>
+        <infoLink name="Sand Mage" id="9ca5-7808-da13-fd65" hidden="false" targetId="70b8-34a5-3243-1e91" type="profile"/>
         <infoLink name="RANGE BOOST (3&quot;)" id="87f4-b2f6-d436-95f2" hidden="false" targetId="0a32-50d1-0ea3-830e" type="profile"/>
       </infoLinks>
       <modifiers>
@@ -617,7 +617,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Twilight Assassin *" id="2540-bce5-6563-1689" hidden="false" import="true" type="model">
+    <selectionEntry name="Nightshroud Assassin *" id="2540-bce5-6563-1689" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Elf" id="8f73-5100-84c9-ade0" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
         <categoryLink name="Model" id="959a-812b-a217-45bc" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>

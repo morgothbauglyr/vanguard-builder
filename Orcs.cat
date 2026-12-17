@@ -178,6 +178,21 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Headstrong</characteristic>
       </characteristics>
     </profile>
+    <profile name="Godcaller" id="22a0-717a-e102-fb3a" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">5</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">4+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">4</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">1D8</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Heavy Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Headstrong, Inspiring</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedRules>
     <rule name="Frenzy (1)" id="19ed-2e2a-44a9-25df" hidden="false">
@@ -524,6 +539,42 @@
         </modifier>
       </modifiers>
     </selectionEntry>
+    <selectionEntry name="Godcaller" id="0903-ea2d-0037-4ddf" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Spellcaster" id="d8ea-dcf6-33c8-b7d0" hidden="false" primary="false" targetId="e745-e5aa-ccb6-cecb"/>
+        <categoryLink name="Orc" id="834e-d17e-0939-bb84" hidden="false" primary="false" targetId="9f27-f0c3-8d43-5d51"/>
+        <categoryLink name="Model" id="72a9-3246-6a8d-6a0c" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Command" id="7b48-7f50-c481-fe30" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="ad6c-8cfd-58d9-87c0" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="31"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="a5c9-d002-405f-c95c" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name=" Spell Selection - Godcaller" id="92a7-c64d-9864-a69a" collective="false" hidden="false" import="true" targetId="5ccd-e72b-0dae-a5b0" type="selectionEntryGroup"/>
+        <entryLink name="Power Dice - (Blue/Green)" id="e43c-3eec-ec3e-962f" hidden="false" import="true" targetId="cef6-f523-38be-0b4f" type="selectionEntry">
+          <constraints>
+            <constraint id="b947-6385-1542-7492" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="7c0d-43f5-5c95-7ff4" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Godcaller" id="f38f-3b94-de8b-2941" hidden="false" targetId="22a0-717a-e102-fb3a" type="profile"/>
+        <infoLink name="Headstrong" id="6d96-2550-bb54-491c" hidden="false" targetId="895c-93e1-e820-84d0" type="rule"/>
+        <infoLink name="Inspiring" id="a45b-e44f-260b-07b9" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="ad6c-8cfd-58d9-87c0" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name=" Spellbook - Orcs" id="3e58-7c35-62d0-1808" collective="false" defaultSelectionEntryId="0adb-e6ce-073f-c3d3" hidden="false" import="true">
@@ -562,6 +613,28 @@
           <entryLinks>
             <entryLink name="Mind Storm" id="9407-90bb-fbbe-9ddb" collective="false" hidden="false" import="true" targetId="97d8-9273-1780-9e7b" type="selectionEntry"/>
             <entryLink name="Fireball" id="f6a5-6d88-6372-7e53" collective="false" hidden="false" import="true" targetId="1000-11e2-0937-9685" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spell Selection - Godcaller" id="5ccd-e72b-0dae-a5b0" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="2c78-8472-c439-032c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
+        <constraint id="55b8-e3f7-53a6-4b5b" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="4"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name=" Spellbook - Orcs" id="d907-01a4-63c8-81d4" hidden="false" import="true" targetId="3e58-7c35-62d0-1808" type="selectionEntryGroup"/>
+        <entryLink name="Spellbook - Corrupt" id="6fe5-03b9-7f38-2d81" hidden="false" import="true" targetId="2924-30ce-7cca-d3bc" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name=" Spellbook - Godcaller" id="1611-a7a7-5c6b-bd73" hidden="false">
+          <constraints>
+            <constraint id="c29c-1c1c-f39c-0001" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="28fc-2d0f-734c-b64b" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Induce Battle Rage" id="3e8e-88cd-9854-7789" collective="false" hidden="false" import="true" targetId="0b8b-5fa3-27f3-3ff0" type="selectionEntry"/>
+            <entryLink name="Zap" id="aa22-a654-51e7-b999" collective="false" hidden="false" import="true" targetId="8156-c369-ee4a-09ab" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>

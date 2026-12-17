@@ -20,6 +20,7 @@
     <entryLink name="Ravager *" id="3c88-44fc-1bc1-c7a3" hidden="false" import="true" targetId="efb2-f856-9e7c-11e8" type="selectionEntry"/>
     <entryLink name="Banshee" id="303c-d158-01c9-8273" collective="false" hidden="false" targetId="11da-f8a6-074f-4935" type="selectionEntry"/>
     <entryLink name="Butcher Fleshripper" id="4c3a-0a30-2cbe-2cdf" collective="false" hidden="false" targetId="ad19-df39-aadd-cfb2" type="selectionEntry"/>
+    <entryLink name="Tormentor *" id="cf5d-7dca-b379-83f0" hidden="false" import="true" targetId="89e7-348b-3ce7-b861" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
     <profile name="Reaper" id="15c7-9daa-a75b-b6ab" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
@@ -172,7 +173,7 @@
         <characteristic name="Ne" typeId="945e-25f3-67f4-228d">3+</characteristic>
         <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
         <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
-        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
         <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
         <characteristic name="Base" typeId="b790-5251-7057-2f74">Large Infantry</characteristic>
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (1), Stealthy</characteristic>
@@ -240,17 +241,17 @@
     </profile>
     <profile name="Fiend" id="6a67-006b-b4f3-2286" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
-        <characteristic name="Sp" typeId="cf71-9092-4511-812d">8</characteristic>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
         <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
         <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">4+</characteristic>
         <characteristic name="Ne" typeId="945e-25f3-67f4-228d">3+</characteristic>
         <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">6</characteristic>
         <characteristic name="H" typeId="492c-c3ca-0905-99c9">3</characteristic>
-        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
         <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
         <characteristic name="Base" typeId="b790-5251-7057-2f74">Monster</characteristic>
-        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (1), Pathfinder, Stealthy, Vicious Swipe, Weaken</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Cavalry, Crushing Strength (1), Pathfinder, Stealthy, Vicious, Vicious Swipe</characteristic>
       </characteristics>
     </profile>
     <profile name="ETHERIC CHARGE" id="f63e-3be9-bd8e-4b2a" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
@@ -265,6 +266,36 @@
         <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697"/>
         <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">As a Short Action</characteristic>
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Friendly NIGHTSTALKER models (but not the model itself), while within 6” of this model, gain 1 bonus die for any Melee attack they make until the end of the current Round.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Tormentor" id="520a-1f46-81dd-bca1" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">4+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">3+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">3</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Large Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (1), Pathfinder, Stealthy</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="The Dream Hunter" id="392a-bc35-33d4-3131" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+      <characteristics>
+        <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
+        <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
+        <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">4+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">3+</characteristic>
+        <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">4</characteristic>
+        <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
+        <characteristic name="Melee" typeId="01d6-153a-0767-f01e">4D8</characteristic>
+        <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
+        <characteristic name="Base" typeId="b790-5251-7057-2f74">Large Infantry</characteristic>
+        <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (2), Pathfinder, Stealthy</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -598,7 +629,7 @@
         <constraint id="fd7c-6049-8d58-e9c4" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="28"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="30"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="01d1-beee-1be9-5b2b" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
@@ -740,7 +771,6 @@
     <selectionEntry name="Mind-screech" id="1c05-bc74-3ef3-096d" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Spellcaster" id="da9b-2a7c-660a-9437" hidden="false" primary="true" targetId="e745-e5aa-ccb6-cecb"/>
-        <categoryLink name="Large" id="bb5f-43b1-fff7-706b" hidden="false" primary="false" targetId="5386-cda4-ccc0-f38d"/>
         <categoryLink name="Nightstalker" id="3975-d2cb-2a69-e6cc" hidden="false" primary="false" targetId="4100-0b22-ed1d-21f6"/>
         <categoryLink name="Model" id="a30a-bff1-d1fb-c9c8" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
       </categoryLinks>
@@ -826,10 +856,17 @@
         <categoryLink name="Large" id="6da3-db54-7213-47b2" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
         <categoryLink name="Nightstalker" id="a4e9-9648-d1e9-e674" hidden="false" primary="false" targetId="4100-0b22-ed1d-21f6"/>
         <categoryLink name="Model" id="386d-2444-f4a4-4873" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Cavalry" id="ae83-23e9-d2da-69e4" hidden="false" primary="false" targetId="f0be-5450-0ab7-43f6"/>
       </categoryLinks>
+      <constraints>
+        <constraint id="3f7e-e4e4-d70e-ec60" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
       <costs>
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="36"/>
       </costs>
+      <entryLinks>
+        <entryLink name="Items" id="3b98-659e-86e7-b9db" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+      </entryLinks>
       <infoLinks>
         <infoLink name="Fiend" id="a69a-190f-11b7-315d" hidden="false" targetId="6a67-006b-b4f3-2286" type="profile"/>
         <infoLink name="Crushing Strength (n)" id="a33b-6470-dd7e-7a3c" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
@@ -839,8 +876,84 @@
         </infoLink>
         <infoLink name="Stealthy" id="805a-57b1-0613-4439" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
         <infoLink name="Vicious Swipe" id="23ad-f07b-bc73-ae52" hidden="false" targetId="6b03-4684-97f3-c6a9" type="rule"/>
-        <infoLink name="Weaken" id="c68f-28c1-4fad-5b80" hidden="false" targetId="1c25-a379-3b06-355c" type="rule"/>
         <infoLink name="Pathfinder" id="4fa5-a197-4cc6-d5c0" hidden="false" targetId="d784-105b-8a37-5071" type="rule"/>
+        <infoLink name="Cavalry" id="347c-999c-f9bf-d157" hidden="false" targetId="8a34-74be-5d22-bf2e" type="rule"/>
+        <infoLink name="Vicious" id="7e70-23e5-8b4e-62c3" hidden="false" targetId="7ab6-3cc6-82ce-2437" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="3f7e-e4e4-d70e-ec60" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Tormentor *" id="89e7-348b-3ce7-b861" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Has Crushing Strength" id="fd19-f8f5-b5f2-1477" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
+        <categoryLink name="Nightstalker" id="d1d4-e1b2-541c-f935" hidden="false" primary="false" targetId="4100-0b22-ed1d-21f6"/>
+        <categoryLink name="Model" id="11c8-e3f3-9477-66dd" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Support" id="3d96-c1ea-c0d7-7610" hidden="false" primary="true" targetId="c194-28e4-665e-319c"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="0f21-1644-3c6d-f9b2" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="20"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="82c5-8643-f260-3491" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Tormentor" id="49cb-9644-5aa8-bda4" hidden="false" targetId="520a-1f46-81dd-bca1" type="profile"/>
+        <infoLink name="Stealthy" id="1e32-746f-5091-ee77" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="dc94-59f9-72f9-6834" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Pathfinder" id="3ad9-3738-d731-7f40" hidden="false" targetId="d784-105b-8a37-5071" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="0f21-1644-3c6d-f9b2" type="increment" value="1">
+          <repeats>
+            <repeat childId="any" field="limit::b888-e3bd-8798-6364" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="40"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="The Dream Hunter [1] *" id="63f7-cff3-bbd0-5de9" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+      <categoryLinks>
+        <categoryLink name="Has Crushing Strength" id="f9ef-4647-35f0-dfa7" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
+        <categoryLink name="Nightstalker" id="9f21-378e-1ff2-0414" hidden="false" primary="false" targetId="4100-0b22-ed1d-21f6"/>
+        <categoryLink name="Model" id="453f-70bf-527b-aa97" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
+        <categoryLink name="Command" id="e5bc-916a-b8da-1dac" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="c082-def5-b5b3-07d5" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="35"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Items" id="89a8-122f-fd43-a5b8" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name="Power Dice - (Red/Black)" id="ecb8-4360-9caa-6647" hidden="false" import="true" targetId="5c3f-b3c5-55fe-5053" type="selectionEntry">
+          <constraints>
+            <constraint id="f8bf-d7aa-c9e2-cf7d-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2"/>
+            <constraint id="f8bf-d7aa-c9e2-cf7d-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="The Dream Hunter" id="7918-d87a-f10a-5f29" hidden="false" targetId="392a-bc35-33d4-3131" type="profile"/>
+        <infoLink name="Stealthy" id="5c0a-7be7-a860-b9c6" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
+        <infoLink name="Crushing Strength (n)" id="dd0f-7d9d-b00a-7155" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(2"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Pathfinder" id="4eff-1767-c04e-4ccd" hidden="false" targetId="d784-105b-8a37-5071" type="rule"/>
+        <infoLink name="LIFELEECH" id="dfe9-6cbe-84c2-2d37" hidden="false" targetId="7dfb-f62b-52e8-1eb1" type="profile"/>
       </infoLinks>
     </selectionEntry>
   </sharedSelectionEntries>
