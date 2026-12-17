@@ -5,7 +5,7 @@
     <catalogueLink name="Shared Units" id="852d-a67f-cc24-89a4" targetId="8e84-5ffb-d7d7-2c21" type="catalogue"/>
   </catalogueLinks>
   <entryLinks>
-    <entryLink name="Blademaster *" id="382e-5991-31f5-42c7" hidden="false" import="true" targetId="4f9f-21c4-86be-98e4" type="selectionEntry"/>
+    <entryLink name="Sword Saint *" id="382e-5991-31f5-42c7" hidden="false" import="true" targetId="4f9f-21c4-86be-98e4" type="selectionEntry"/>
     <entryLink name="City Guard *" id="6d44-8a95-cd1d-2aff" hidden="false" import="true" targetId="92d8-9581-8ff6-2022" type="selectionEntry"/>
     <entryLink name="City Guard Deadeye *" id="5cd3-f636-344e-e975" hidden="false" import="true" targetId="1bd2-835a-f400-f6fe" type="selectionEntry"/>
     <entryLink name="Dunestalker *" id="767c-f971-c017-2d56" hidden="false" import="true" targetId="a08c-8826-cfe9-c062" type="selectionEntry"/>
@@ -16,7 +16,7 @@
     <entryLink name="Sunblaze Warden *" id="6237-9fc1-92df-1887" hidden="false" import="true" targetId="ac2d-f4a3-c019-6f37" type="selectionEntry"/>
     <entryLink name="Sword Dancer *" id="3b1c-f0c0-a511-5647" hidden="false" import="true" targetId="e257-608c-210d-be9a" type="selectionEntry"/>
     <entryLink name="Twilight Assassin *" id="fbec-ca65-532c-76b8" hidden="false" import="true" targetId="2540-bce5-6563-1689" type="selectionEntry"/>
-    <entryLink name="Warden Chief *" id="22f2-b681-d744-0ff7" hidden="false" import="true" targetId="56ec-9547-be24-3c7b" type="selectionEntry"/>
+    <entryLink name="Guard Chief *" id="22f2-b681-d744-0ff7" hidden="false" import="true" targetId="56ec-9547-be24-3c7b" type="selectionEntry"/>
     <entryLink name="Faction Abilities" id="c1b3-5950-9cc4-b214" hidden="false" import="true" targetId="5986-3a0d-6fa6-de94" type="selectionEntry"/>
     <entryLink name="Citizen Milita" id="5dba-e0f4-2857-336b" hidden="false" import="true" targetId="b600-5890-cd7f-d964" type="selectionEntry"/>
     <entryLink name="Citizen Watchman *" id="ccaa-5701-f3da-785b" hidden="false" import="true" targetId="afe1-0d2f-57f5-8402" type="selectionEntry"/>
@@ -113,7 +113,7 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Backstabber, Crushing Strength (1), Evasive, Sneaky, Stealthy, Vicious</characteristic>
       </characteristics>
     </profile>
-    <profile name="Sorceress" id="2568-feee-b8b6-ab58" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Desert Sorceress" id="2568-feee-b8b6-ab58" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
@@ -128,7 +128,7 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Inspiring</characteristic>
       </characteristics>
     </profile>
-    <profile name="Sand Witch" id="70b8-34a5-3243-1e91" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Sand Mage" id="70b8-34a5-3243-1e91" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
@@ -257,7 +257,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         <constraint id="b25d-b190-dd0d-9419" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="16"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="17"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="aaff-d8c9-5e26-1edc" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
@@ -285,7 +285,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         <constraint id="7055-b509-47c3-84ba" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="38"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="42"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="ff07-b319-f446-c7e8" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
@@ -298,7 +298,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
       </entryLinks>
       <infoLinks>
         <infoLink name="HUNDRED BLADES" id="2628-3731-72dc-cbc5" hidden="false" targetId="4755-ab6a-2a0a-5dc0" type="profile"/>
-        <infoLink name="Blade Master" id="1811-6a34-4229-f5be" hidden="false" publicationId="4a94-de20-b936-ea2d" targetId="f35c-645c-9a0b-2291" type="profile"/>
+        <infoLink name="Sword Saint" id="1811-6a34-4229-f5be" hidden="false" publicationId="4a94-de20-b936-ea2d" targetId="f35c-645c-9a0b-2291" type="profile"/>
         <infoLink name="Lightning Reflexes" id="f0cb-be56-08c0-ff66" hidden="false" targetId="ffc0-22d9-92b0-a78f" type="rule"/>
         <infoLink name="Inspiring" id="2618-343d-8cc1-5809" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
         <infoLink name="Parry" id="3b34-c7aa-c7c8-73af" hidden="false" targetId="ae52-7371-2843-ca27" type="rule"/>
@@ -335,7 +335,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Warden Chief" id="c772-14e2-f77f-f97f" hidden="false" targetId="cc16-8f2b-b6ac-bafe" type="profile"/>
+        <infoLink name="Guard Chief" id="c772-14e2-f77f-f97f" hidden="false" targetId="cc16-8f2b-b6ac-bafe" type="profile"/>
         <infoLink name="Very Inspiring" id="8f79-5a09-4ef3-fa20" hidden="false" targetId="67df-803d-48b0-1418" type="rule"/>
         <infoLink name="Crushing Strength (n)" id="281b-6b09-743d-ea40" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
@@ -511,7 +511,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Sorceress *" id="bf94-2a0b-7177-98a5" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
+    <selectionEntry name="Desert Sorceress *" id="bf94-2a0b-7177-98a5" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Elf" id="cfbb-3ad7-9050-5efe" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
         <categoryLink name="Command" id="8f94-769f-2056-6620" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
@@ -535,9 +535,9 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </entryLink>
       </entryLinks>
       <infoLinks>
+        <infoLink name="Arcane Precision" id="5c1e-7c0a-71a8-bff4" hidden="false" targetId="04e4-f5c0-3ea1-edb9" type="rule"/>
         <infoLink name="Sorceress" id="f8b2-0448-5e5a-ea82" hidden="false" targetId="2568-feee-b8b6-ab58" type="profile"/>
         <infoLink name="Inspiring" id="177f-0648-bcf1-3dbe" hidden="false" targetId="c182-1549-6080-b945" type="rule"/>
-        <infoLink name="DRAW POWER" id="cb7f-f291-a267-af4c" hidden="false" targetId="13b4-8630-5434-6ee2" type="profile"/>
         <infoLink name="RANGE BOOST (3&quot;)" id="aa64-7867-c71c-6597" hidden="false" targetId="0a32-50d1-0ea3-830e" type="profile"/>
       </infoLinks>
       <modifiers>
@@ -548,7 +548,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Sand Witch" id="ff54-951b-eb8d-2ff9" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
+    <selectionEntry name="Sand Mage" id="ff54-951b-eb8d-2ff9" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
       <categoryLinks>
         <categoryLink name="Spellcaster" id="ab8b-815b-02b5-c2f1" hidden="false" primary="true" targetId="e745-e5aa-ccb6-cecb"/>
         <categoryLink name="Elf" id="8002-e439-f8df-130f" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
@@ -671,9 +671,10 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         <constraint id="5fe4-d3c0-0e46-5291" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="40"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="42"/>
       </costs>
       <infoLinks>
+        <infoLink name="Enrage" id="cfd5-fe75-7e25-ff02" hidden="false" targetId="f07a-9ea5-3523-9502" type="rule"/>
         <infoLink name="Crushing Strength (n)" id="09ff-7717-fc04-549a" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(2"/>
@@ -706,15 +707,10 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
             <characteristic name="Melee" typeId="01d6-153a-0767-f01e">3D8</characteristic>
             <characteristic name="Ranged" typeId="0a27-40ac-5701-ef13">-</characteristic>
             <characteristic name="Base" typeId="b790-5251-7057-2f74">Titanic</characteristic>
-            <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (2), Enraged, Implacable, Regenerate (6+)</characteristic>
+            <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (2), Enrage, Implacable, Regenerate (6+)</characteristic>
           </characteristics>
         </profile>
       </profiles>
-      <rules>
-        <rule name="Enraged" id="f07a-9ea5-3523-9502" hidden="false">
-          <description>This unit gains additional Melee Attacks equal to the points of damage it has currently suffered.</description>
-        </rule>
-      </rules>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
@@ -723,22 +719,6 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         <constraint id="6ca6-b533-0b94-bb12" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
       </constraints>
       <entryLinks>
-        <entryLink name="Sand Storm" id="1d3e-6550-8482-a469" collective="false" hidden="false" import="true" targetId="e821-508e-28f1-7215" type="selectionEntry">
-          <categoryLinks>
-            <categoryLink name="Spell" id="caec-a4cf-fc5e-ac14" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-            <categoryLink name="Spell - Faction" id="ae96-d4c0-1c3a-fb94" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-          </categoryLinks>
-          <constraints>
-            <constraint id="9b0a-4aa8-9951-e009" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
         <entryLink name="Heal" id="b8b5-3f63-72a9-f4ca" collective="false" hidden="false" import="true" targetId="85f7-47a9-b45a-d785" type="selectionEntry">
           <constraints>
             <constraint id="9729-3d86-6dc6-1aca" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
@@ -758,6 +738,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
             <modifier field="category" type="remove" value="1d27-4644-eec1-0394"/>
           </modifiers>
         </entryLink>
+        <entryLink name="Shimmer" id="1c34-4538-0f8c-0f40" hidden="false" import="true" targetId="32da-238e-d143-6c98" type="selectionEntry"/>
       </entryLinks>
     </selectionEntryGroup>
     <selectionEntryGroup name="Spell Selection - Sand Witch" id="4da1-664b-1161-6e89" hidden="false">
@@ -783,7 +764,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Spell Selection - Sorceress" id="a415-1bcc-08f0-e780" hidden="false">
+    <selectionEntryGroup name="Spell Selection - Desert Sorceress" id="a415-1bcc-08f0-e780" hidden="false">
       <constraints>
         <constraint id="3b06-03f3-7805-fa2e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
         <constraint id="03d5-11f6-b4a4-2ede" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="4"/>

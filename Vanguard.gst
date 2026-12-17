@@ -1459,6 +1459,12 @@ player.</description>
     <rule name="Bulky" id="85da-ec46-39b1-f215" hidden="false">
       <description>This model cannot enter difficult terrain</description>
     </rule>
+    <rule name="Enrage" id="f07a-9ea5-3523-9502" hidden="false">
+      <description>This unit gains additional Melee Attacks equal to the points of damage it has currently suffered.</description>
+    </rule>
+    <rule name="Arcane Precision" id="04e4-f5c0-3ea1-edb9" hidden="false">
+      <description>A model with this rule can re-roll any 1s during a Cast action.</description>
+    </rule>
   </sharedRules>
   <sharedSelectionEntries>
     <selectionEntry name="Spear" id="da36-7b90-c7e5-26c1" collective="false" displayGroup="Equipment" hidden="false" import="true" type="upgrade">

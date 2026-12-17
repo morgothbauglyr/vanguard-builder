@@ -45,7 +45,7 @@
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">The target cannot make any Armour Roll to save against these hits.</characteristic>
       </characteristics>
     </profile>
-    <profile name="Pharaoh&apos;s champion" id="41e3-0f21-de79-7d0c" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Pharaoh&apos;s Champion" id="41e3-0f21-de79-7d0c" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">5</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">3+</characteristic>
@@ -75,7 +75,7 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (1), Regenerate (6+)</characteristic>
       </characteristics>
     </profile>
-    <profile name="Desert swarm" id="cd80-e4e0-18e5-0194" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Desert Swarm" id="cd80-e4e0-18e5-0194" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">7+</characteristic>
@@ -90,7 +90,7 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Swarm, Vicious</characteristic>
       </characteristics>
     </profile>
-    <profile name="High priest" id="3f64-379a-f865-b426" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="HighPriest" id="3f64-379a-f865-b426" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">5</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">6+</characteristic>
@@ -105,7 +105,7 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac"/>
       </characteristics>
     </profile>
-    <profile name="Tomb guardian" id="3928-c0e3-fe2e-a3fb" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Tomb Guardian" id="3928-c0e3-fe2e-a3fb" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">5</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
@@ -135,7 +135,7 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Entomb</characteristic>
       </characteristics>
     </profile>
-    <profile name="Revenant champion" id="3500-e2a2-0d52-855d" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Revenant Champion" id="3500-e2a2-0d52-855d" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">4</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
@@ -150,7 +150,7 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Crushing Strength (1), Direct Effort, Entomb</characteristic>
       </characteristics>
     </profile>
-    <profile name="Sand wraith" id="6528-b20f-1f79-3a99" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Sand Wraith" id="6528-b20f-1f79-3a99" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
@@ -180,7 +180,7 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Entomb</characteristic>
       </characteristics>
     </profile>
-    <profile name="Skeleton archer" id="b434-3b94-021d-3bff" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
+    <profile name="Skeleton Archer" id="b434-3b94-021d-3bff" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">4</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">6+</characteristic>
@@ -200,7 +200,7 @@
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">6</characteristic>
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">5+</characteristic>
         <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">-</characteristic>
-        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
+        <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">4+</characteristic>
         <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
         <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">4</characteristic>
         <characteristic name="H" typeId="492c-c3ca-0905-99c9">3</characteristic>
