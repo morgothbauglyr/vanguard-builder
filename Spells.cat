@@ -42,8 +42,9 @@
         <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any wounds are suffered by the target, choose another un-Engaged enemy model within 3” of the target and roll to attack again. Repeat this process until there are no eligible models. Each model can only be attacked once from a single casting of this spell. Targets beyond the first may be outside LOS of the
-casting model but must in LOS from the previous target.</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any wounds are suffered by the target, choose another un-Engaged enemy model within 3” of the target and roll to attack again. Repeat this process until there are no eligible models.
+Each model can only be attacked once from a single casting of this spell. Targets beyond the first may be outside LOS of the casting model but must in LOS from the previous target.
+Bonus Attack Dice (from clear LoS, Power etc.) can only be added for the initial target.</characteristic>
         <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (2)</characteristic>
       </characteristics>
     </profile>
