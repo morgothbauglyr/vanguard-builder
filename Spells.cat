@@ -73,17 +73,17 @@ The target doesn’t suffer any wounds.</characteristic>
         <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">May be targeted against enemy models that are Engaged. For each 6+ scored, the target’s Ar stat is worsened by 1 until the end of the Round (e.g. 4+ becomes 5+).</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">May target enemy models that are Engaged. For each 6+ scored, the target’s Ar stat is worsened by 1 until the end of the Round (e.g. 4+ becomes 5+).</characteristic>
         <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
       </characteristics>
     </profile>
     <profile name="Deteriorate (Boosted)" id="20e5-4091-359c-5155" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
       <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">May be targeted against enemy models that are Engaged. For each 5+ scored, the target’s Ar stat is worsened by 1 until the end of the Round (e.g. 4+ becomes 5+).</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (2)</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">May target enemy models that are Engaged. For each 6+ scored, the target’s Ar stat is worsened by 1 until the end of the Round (e.g. 4+ becomes 5+).</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (1)</characteristic>
       </characteristics>
     </profile>
     <profile name="Doomblast" id="2fdb-5316-8d15-155f" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
