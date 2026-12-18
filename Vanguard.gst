@@ -1458,6 +1458,9 @@ player.</description>
     <rule name="Arcane Precision" id="04e4-f5c0-3ea1-edb9" hidden="false">
       <description>A model with this rule can re-roll any 1s during a Cast action.</description>
     </rule>
+    <rule name="Burning" id="d893-3d17-5634-ba36" hidden="false">
+      <description>If one or more wounds are caused, the target suffers one additional automatic hit as the flames continue to burn. Repeat this process until the target is either dead or the flames are put out by a successful Armour roll.</description>
+    </rule>
   </sharedRules>
   <sharedSelectionEntries>
     <selectionEntry name="Spear" id="da36-7b90-c7e5-26c1" collective="false" displayGroup="Equipment" hidden="false" import="true" type="upgrade">

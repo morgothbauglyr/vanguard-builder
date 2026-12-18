@@ -118,7 +118,7 @@ The target doesn’t suffer any wounds.</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Area(1.5&quot;, 2D8)</characteristic>
       </characteristics>
     </profile>
     <profile name="Flame Tongue" id="7a6e-55d4-6c7c-059f" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -565,8 +565,8 @@ minimum of 0) until the end of the Round.</characteristic>
         <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll is required to hit the target. The target suffers 1 automatic hit. If a wound is caused, the target suffers another automatic hit as the flames continue to burn. Repeat this process until the target is either dead or the flames are put out by a successful Armour roll.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll is required to hit the target. The target suffers 1 automatic hit.</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Burning</characteristic>
       </characteristics>
     </profile>
     <profile name="Torment" id="31d5-848a-5e09-c81c" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
