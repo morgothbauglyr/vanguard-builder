@@ -746,11 +746,11 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
     </profile>
     <profile name="Ectoplasmic Blast" id="663f-70cd-9287-36a7" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
       <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath (1&quot;), Piercing (1)</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (2), Breath (1&quot;), Piercing (1)</characteristic>
       </characteristics>
     </profile>
     <profile name="Raise Dead (long)" id="b0d7-f296-d8c0-fa32" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -938,6 +938,15 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
 </characteristic>
         <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b">
 </characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Life Drain" id="1b85-a738-37c2-a419" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
+      <characteristics>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
+        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
+        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If this attack inflicts a wound, the caster recovers 1 wound previously suffered.</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1)</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -1901,7 +1910,11 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Breath (n)" id="ba79-99a0-13f8-cf01" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule"/>
+        <infoLink name="Breath (n)" id="ba79-99a0-13f8-cf01" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1&quot;"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Curse of Ages" id="af9e-7d88-3263-3052" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
@@ -2181,6 +2194,15 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
       <infoLinks>
         <infoLink name="Earthquake" id="867e-023f-8614-eb35" hidden="false" targetId="d11e-c5a1-5f6f-d1dc" type="profile"/>
         <infoLink name="Earthquake" id="9c7e-2b3a-1332-6ce7" hidden="false" targetId="8c67-3dc8-036f-ea6f" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Life Drain" id="fba5-567c-c175-bacb" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Spell" id="f325-86de-56dd-29c9" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
+        <categoryLink name="Spell - Faction" id="a79f-98fb-f514-5793" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
+      </categoryLinks>
+      <infoLinks>
+        <infoLink name="Life Drain" id="5414-15e6-b8cc-9f4f" hidden="false" targetId="1b85-a738-37c2-a419" type="profile"/>
       </infoLinks>
     </selectionEntry>
   </sharedSelectionEntries>
@@ -2513,7 +2535,7 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
     </selectionEntryGroup>
     <selectionEntryGroup name="Spellbook - Undead" id="fbb5-402e-6344-a1c8" collapsible="true" collective="false" hidden="false" import="true">
       <entryLinks>
-        <entryLink name="Ectoplasmic Blast" id="d9e1-e98f-e184-b4d2" collective="false" hidden="false" import="true" targetId="5418-c010-dc81-0e82" type="selectionEntry">
+        <entryLink name="Life Drain" id="d9e1-e98f-e184-b4d2" collective="false" hidden="false" import="true" targetId="fba5-567c-c175-bacb" type="selectionEntry">
           <constraints>
             <constraint id="1c2d-d321-a6e2-d8e7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
