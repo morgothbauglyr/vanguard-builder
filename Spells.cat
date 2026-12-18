@@ -136,7 +136,7 @@ The target doesn’t suffer any wounds.</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">3&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Area Effect (3&quot;, 3D8)</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Area Effect (2&quot;, 3D8)</characteristic>
       </characteristics>
     </profile>
     <profile name="Hammer" id="1270-9c77-eb21-68b4" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -490,7 +490,7 @@ and is Engaged.</characteristic>
     </profile>
     <profile name="Flameblast *" id="9f27-e1bc-16d4-b6af" hidden="false" typeId="4dc9-b7a9-fe41-a041" typeName="Area Effect">
       <characteristics>
-        <characteristic name="Range" typeId="f9c3-6e8c-513c-004c">3&quot;</characteristic>
+        <characteristic name="Range" typeId="f9c3-6e8c-513c-004c">2&quot;</characteristic>
         <characteristic name="Dice" typeId="2e7f-fdd0-d47c-b762">3D8</characteristic>
         <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b"/>
       </characteristics>
@@ -1100,24 +1100,8 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
         <constraint id="9f87-3144-ccc6-0600" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
       </constraints>
       <infoLinks>
-        <infoLink name="Flameblast *" id="9d5b-2b5d-8439-d840" hidden="false" targetId="2b46-6085-7569-37eb" type="profile">
-          <modifiers>
-            <modifier field="8297-1752-8ed2-7571" type="set" value="4D8">
-              <conditions>
-                <condition childId="a0ad-62cd-304f-2a6a" childName="Efreet" field="selections" includeChildSelections="true" scope="parent" shared="true" type="instanceOf" value="1"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </infoLink>
-        <infoLink name="Flameblast *" id="9b9f-7984-0705-a3a8" hidden="false" targetId="9f27-e1bc-16d4-b6af" type="profile">
-          <modifiers>
-            <modifier field="2e7f-fdd0-d47c-b762" type="set" value="4D8">
-              <conditions>
-                <condition childId="a0ad-62cd-304f-2a6a" childName="Efreet" field="selections" includeChildSelections="true" scope="parent" shared="true" type="instanceOf" value="1"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </infoLink>
+        <infoLink name="Flameblast *" id="9d5b-2b5d-8439-d840" hidden="false" targetId="2b46-6085-7569-37eb" type="profile"/>
+        <infoLink name="Flameblast *" id="9b9f-7984-0705-a3a8" hidden="false" targetId="9f27-e1bc-16d4-b6af" type="profile"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Heal" id="85f7-47a9-b45a-d785" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">

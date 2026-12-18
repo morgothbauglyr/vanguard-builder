@@ -324,7 +324,7 @@
       <description>While within 3” of one or more models in a warband with this rule, enemy models suffer a -1 modifier on their Melee attacks.</description>
     </rule>
     <rule name="Infernal Immolation" id="4d4d-f673-7c80-8104" hidden="false">
-      <description>The Efreet&apos;s Fireball and Flameblast spells gains +1D8 (Profile modified automatically).</description>
+      <description>The Efreet&apos;s Fireball spell gains +1D8 (Profile modified automatically).</description>
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
