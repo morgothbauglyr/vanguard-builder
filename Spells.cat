@@ -562,7 +562,7 @@ minimum of 0) until the end of the Round.</characteristic>
     </profile>
     <profile name="Immolation" id="a40c-5fdd-92aa-a823" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
       <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll is required to hit the target. The target suffers 1 automatic hit.</characteristic>
