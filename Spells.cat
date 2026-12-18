@@ -212,7 +212,7 @@ The marker is removed in the End Phase.</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (1), Piercing (1), Area Effect (3&quot; / 2D8)</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Area Effect (3&quot; / 2D8), Power Cost (1), Piercing (1), Pound</characteristic>
       </characteristics>
     </profile>
     <profile name="Meteor *" id="85ed-6229-b1f6-478b" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -221,7 +221,7 @@ The marker is removed in the End Phase.</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1)</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1), Pound</characteristic>
       </characteristics>
     </profile>
     <profile name="Mind Storm" id="9bb7-b067-32b0-0222" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -480,7 +480,8 @@ and is Engaged.</characteristic>
       <characteristics>
         <characteristic name="Range" typeId="f9c3-6e8c-513c-004c">3&quot;</characteristic>
         <characteristic name="Dice" typeId="2e7f-fdd0-d47c-b762">2D8</characteristic>
-        <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b"/>
+        <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b">
+</characteristic>
       </characteristics>
     </profile>
     <profile name="Thunderclap *" id="5380-53c9-c868-13b8" hidden="false" typeId="4dc9-b7a9-fe41-a041" typeName="Area Effect">
@@ -1241,6 +1242,7 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
           </modifiers>
         </infoLink>
         <infoLink name="Meteor *" id="06f8-4ea4-6bf3-0e53" hidden="false" targetId="85ed-6229-b1f6-478b" type="profile"/>
+        <infoLink name="Pound" id="f21a-543e-7d87-3f1e" hidden="false" targetId="7fd8-583b-4c57-d0c9" type="rule"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Mind Storm" id="97d8-9273-1780-9e7b" collective="false" displayGroup="Spell" hidden="false" import="true" publicationId="37f5-f8f9-pubN68000" type="upgrade">
