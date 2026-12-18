@@ -162,29 +162,6 @@ Mask of the Reaper – The model gains the Regenerate (7+) Special Rule for +5pt
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Shattering Blow" id="5806-0097-a181-b68f" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="e56f-af7e-9d88-ba21" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="ce9f-f4d0-5c53-9d84" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="4666-f27e-65b9-d738" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <profiles>
-        <profile name="Shattering Blow" id="96b7-d794-43ce-9408" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-          <characteristics>
-            <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-            <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-            <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-            <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If a hit is scored, instead of causing a wound, the target must instead roll a die. If they roll under their Ar stat (excluding Brace), it is permenently increased (gets  worse) for the remainder of the game (e.g. 5+ become 6+). A model can be affected by this multiple times.</characteristic>
-            <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-          </characteristics>
-        </profile>
-      </profiles>
-    </selectionEntry>
     <selectionEntry name="Brand of the Warrior" id="355e-b804-781a-6aac" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="1867-e527-e72d-5703" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
@@ -583,42 +560,6 @@ Mask of the Reaper – The model gains the Regenerate (7+) Special Rule for +5pt
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name=" Spellbook - Varangur" id="a3d7-cee2-712d-86a4" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="28e4-3ebe-19d6-07bf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Shattering Blow" id="5242-f932-7b41-7e4f" collective="false" hidden="false" import="true" targetId="5806-0097-a181-b68f" type="selectionEntry">
-          <constraints>
-            <constraint id="3e38-60aa-1799-4261" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Rage of Korgaan" id="0c1d-7ff8-953e-204d" collective="false" hidden="false" import="true" targetId="b208-20e5-4712-5bef" type="selectionEntry">
-          <constraints>
-            <constraint id="cb7e-41a4-179e-c57a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>

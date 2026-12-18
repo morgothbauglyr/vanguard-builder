@@ -577,24 +577,6 @@
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name=" Spellbook - Orcs" id="3e58-7c35-62d0-1808" collective="false" defaultSelectionEntryId="0adb-e6ce-073f-c3d3" hidden="false" import="true">
-      <constraints>
-        <constraint id="2a5d-242b-0ac7-0282" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
-        <constraint id="0a5c-6293-d9a6-755f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="God-fuel" id="0adb-e6ce-073f-c3d3" collective="false" hidden="false" import="true" targetId="0e5e-0f44-63f0-2d11" type="selectionEntry"/>
-        <entryLink name="Green Rage" id="6350-5fb8-204f-5504" collective="false" hidden="false" import="true" targetId="2d98-a0a4-6e86-14a5" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name=" Spell Selection - Godspeaker" id="c912-fb67-aa12-175d" collective="false" hidden="false" import="true">
       <constraints>
         <constraint id="4ee6-811b-b819-2ea6" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>

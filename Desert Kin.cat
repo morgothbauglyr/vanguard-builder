@@ -15,7 +15,7 @@
     <entryLink name="Desert Sorceress *" id="1a2e-9a57-68d6-11ef" hidden="false" import="true" targetId="bf94-2a0b-7177-98a5" type="selectionEntry"/>
     <entryLink name="Sunblaze Warden *" id="6237-9fc1-92df-1887" hidden="false" import="true" targetId="ac2d-f4a3-c019-6f37" type="selectionEntry"/>
     <entryLink name="Sword Dancer *" id="3b1c-f0c0-a511-5647" hidden="false" import="true" targetId="e257-608c-210d-be9a" type="selectionEntry"/>
-    <entryLink name="Twilight Assassin *" id="fbec-ca65-532c-76b8" hidden="false" import="true" targetId="2540-bce5-6563-1689" type="selectionEntry"/>
+    <entryLink name="Nightshroud Assassin *" id="fbec-ca65-532c-76b8" hidden="false" import="true" targetId="2540-bce5-6563-1689" type="selectionEntry"/>
     <entryLink name="Guard Chief *" id="22f2-b681-d744-0ff7" hidden="false" import="true" targetId="56ec-9547-be24-3c7b" type="selectionEntry"/>
     <entryLink name="Faction Abilities" id="c1b3-5950-9cc4-b214" hidden="false" import="true" targetId="5986-3a0d-6fa6-de94" type="selectionEntry"/>
     <entryLink name="Citizen Milita" id="5dba-e0f4-2857-336b" hidden="false" import="true" targetId="b600-5890-cd7f-d964" type="selectionEntry"/>
@@ -200,25 +200,6 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
         <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
         <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">This model takes a Melee Action or Retaliates</characteristic>
         <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">If this model is not in the target&apos;s rear arc, place it there. There must be sufficient room for this model to be placed.</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Summon the Reaper" id="0d79-8694-f206-7dc7" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Choose any enemy model within Range, even those out of LOS or that are Engaged. Place a Nightstalker Reaper model anywhere within 3” of the target model and not within 1” of any other models. It may be Activated in a subsequent Turn. While in play, the Reaper is part of the caster’s warband but doesn’t count towards the Warband’s break limit for making Fallback checks. While it is in play, in the End phase of each Round, roll a die. On a result
-of 1 or 2, the Reaper is removed from play. The casting model may only have one such Reaper model in play at any one time.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Weeping Sores" id="df05-5765-a03d-20ca" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Roll to hit and wound the target. In addition to any damage that may be caused, the target suffers a -1 modifier to all Melee and Ranged attacks it makes for the remainder of the Round.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
       </characteristics>
     </profile>
     <profile name="City Guard Arbalist" id="86c6-0e14-85c0-1562" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
@@ -634,7 +615,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
       </entryLinks>
       <infoLinks>
         <infoLink name="DEADLY BLADES" id="5977-702f-3c47-ee21" hidden="false" targetId="3496-d5f5-598c-f9ef" type="profile"/>
-        <infoLink name="Twilight Assassin" id="f8e3-8973-9b89-e56d" hidden="false" targetId="b4d8-3ce1-7673-c4f8" type="profile"/>
+        <infoLink name="Nightshroud Assassin" id="f8e3-8973-9b89-e56d" hidden="false" targetId="b4d8-3ce1-7673-c4f8" type="profile"/>
         <infoLink name="Vicious" id="02fd-5019-470d-4571" hidden="false" targetId="7ab6-3cc6-82ce-2437" type="rule"/>
         <infoLink name="Stealthy" id="df9f-3d07-6dcb-a137" hidden="false" targetId="079c-f110-bd18-b3d5" type="rule"/>
         <infoLink name="Sneaky" id="759d-8585-c50b-0fb4" hidden="false" targetId="e8ea-0d93-409b-b7ab" type="rule"/>
@@ -714,33 +695,6 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name=" Spellbook - Desert Kin" id="a8af-807c-a685-5851" collapsible="true" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="6ca6-b533-0b94-bb12" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Heal" id="b8b5-3f63-72a9-f4ca" collective="false" hidden="false" import="true" targetId="85f7-47a9-b45a-d785" type="selectionEntry">
-          <constraints>
-            <constraint id="9729-3d86-6dc6-1aca" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-            <modifier field="category" type="add" value="6abc-d2e3-789a-2564"/>
-            <modifier field="category" type="remove" value="1d27-4644-eec1-0394"/>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Shimmer" id="1c34-4538-0f8c-0f40" hidden="false" import="true" targetId="32da-238e-d143-6c98" type="selectionEntry"/>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name="Spell Selection - Sand Witch" id="4da1-664b-1161-6e89" hidden="false">
       <constraints>
         <constraint id="355c-8996-5f36-5326" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>

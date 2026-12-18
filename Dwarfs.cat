@@ -278,24 +278,6 @@ All models (including friendly ones) of up to Height 2 within 3” of the model 
         <characteristic name="Rules" typeId="b478-b971-cc61-444f">3D8, Piercing (1), Reload</characteristic>
       </characteristics>
     </profile>
-    <profile name="Forged Anew" id="346e-1dab-4a8a-3774" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Cast on self or target a single friendly model within range, even if it is Engaged. Roll 2D8. For each 7+ rolled, the Ar stat of the target is improved by 1 until the end of the Round. (e.g. 5+ becomes 4+), to a maximum of 3+.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-      </characteristics>
-    </profile>
-    <profile name="Earthquake" id="8c67-3dc8-036f-ea6f" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-      <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Each model under the area of the Breath attack must roll a die. If a model rolls equal to or under its Sp stat, it is Knocked-down and must make a single Armour Roll to avoid suffering a wound. Models that have the Steady special rule may re-roll the test against their Sp stat.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath</characteristic>
-      </characteristics>
-    </profile>
     <profile name="Dwarf Flame Thrower" id="9115-8aae-5804-2498" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
       <characteristics>
         <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">6&quot;</characteristic>
@@ -328,36 +310,6 @@ All models (including friendly ones) of up to Height 2 within 3” of the model 
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Earthquake" id="ec39-14a6-d6ed-70ea" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="3b60-8519-95a2-a61a" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="a33b-56fe-3f32-f0d1" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="3830-d507-6158-d535" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Earthquake" id="9c7e-2b3a-1332-6ce7" hidden="false" targetId="8c67-3dc8-036f-ea6f" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
-    <selectionEntry name="Forged Anew" id="49a1-8788-eb57-a63d" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="0c0e-0d46-aa48-7a91" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="87b3-d752-0665-92d5" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="d4a8-1c4a-b5e7-8fe6" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Forged Anew" id="663f-5b9a-88af-8dbf" hidden="false" targetId="346e-1dab-4a8a-3774" type="profile"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry name="Shieldbreaker Hammer" id="6830-fba8-662e-933e" collective="false" hidden="false" import="true" type="upgrade">
       <costs>
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
@@ -1028,36 +980,6 @@ All models (including friendly ones) of up to Height 2 within 3” of the model 
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name=" Spellbook - Dwarfs" id="3374-d57c-24bf-593a" collapsible="true" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="ecf4-8fed-ca9e-02cb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Earthquake" id="ad91-59b1-28b2-aac6" collective="false" hidden="false" import="true" targetId="ec39-14a6-d6ed-70ea" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Forged Anew" id="1686-4f34-17dd-99c4" collective="false" hidden="false" import="true" targetId="49a1-8788-eb57-a63d" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name=" Spell slection - Stone Priest" id="1efa-90a0-441e-0c53" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="8927-8290-pubN71629">
       <constraints>
         <constraint id="55b6-dce6-7c73-a14d" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>

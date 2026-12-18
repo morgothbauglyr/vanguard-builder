@@ -188,20 +188,6 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Inspiring</characteristic>
       </characteristics>
     </profile>
-    <profile name="MURDER AT MIDNIGHT" id="2fc7-ea80-e045-268d" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
-      <characteristics>
-        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
-        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">This model takes a Melee Action or Retaliates</characteristic>
-        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">If this model is not in the target&apos;s rear arc, place it there. There must be sufficient room for this model to be placed.</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="DEADLY BLADES" id="5400-aa6e-5e7d-1e9d" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
-      <characteristics>
-        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">1</characteristic>
-        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">This model makes a Melee Attack</characteristic>
-        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">This model gains Crushing Strength (+1).</characteristic>
-      </characteristics>
-    </profile>
     <profile name="Void Skiff" id="218f-ac7d-8141-96cc" hidden="false" typeId="8146-3b99-e6f9-d0a1" typeName=" Warband Member">
       <characteristics>
         <characteristic name="Sp" typeId="cf71-9092-4511-812d">7</characteristic>
@@ -232,13 +218,6 @@
         <characteristic name="Rules" typeId="f713-56af-9c2c-d9ac">Bloodlust, Dodge, Parry, Whirlwind of Steel</characteristic>
       </characteristics>
     </profile>
-    <profile name="HUNDRED BLADES" id="09c1-2a6b-e02e-80bf" hidden="false" publicationId="4a94-de20-b936-ea2d" typeId="39ba-3647-6510-7709" typeName="Ability">
-      <characteristics>
-        <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">n</characteristic>
-        <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">Before making a melee attack.</characteristic>
-        <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Make melee attacks against n different targets in base contact. Resolve the attacks one after the other including retaliations.</characteristic>
-      </characteristics>
-    </profile>
     <profile name="TACTICAL RETREAT" id="2a86-9081-1c03-6e20" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">
       <characteristics>
         <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">2</characteristic>
@@ -266,12 +245,6 @@
     <rule name="Summoned Reaper" id="6a78-9766-f139-71dd" hidden="false">
       <description>While this model is in play, in the End phase of each Round, roll a die. On a result
 of 1 or 2, the Reaper is removed from play.</description>
-    </rule>
-    <rule name="Backstabber" id="bcbb-1408-d84b-a612" hidden="false">
-      <description>While engaged with a target, as long as this model is in the target&apos;s rear arc, the target cannot retaliate.</description>
-    </rule>
-    <rule name="Venom Arrows" id="2a18-9269-6025-da6f" hidden="false">
-      <description>Ranged attacks with this unit&apos;s bow cause Weaken</description>
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
@@ -763,46 +736,6 @@ of 1 or 2, the Reaper is removed from play.</description>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name=" Spellbook - Twilight Kin" id="0ca4-940a-1d85-666d" collapsible="true" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="05b5-f939-0e64-aab9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Summon the Reaper" id="b48e-9462-603f-f2c1" collective="false" hidden="false" import="true" targetId="feab-38a0-cef0-0be8" type="selectionEntry">
-          <categoryLinks>
-            <categoryLink name="Spell" id="4489-8529-7505-c404" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-            <categoryLink name="Spell - Faction" id="1c8a-8bb1-9bed-1691" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-          </categoryLinks>
-          <constraints>
-            <constraint id="d208-cbd6-03fc-e28d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Weeping Sores" id="e8b3-b680-efbc-cbaa" collective="false" hidden="false" import="true" targetId="2b0a-998a-d6e3-c6f7" type="selectionEntry">
-          <constraints>
-            <constraint id="8aa7-2576-4ce6-3859" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name=" Spell selection - Summoner Crone" id="ef34-fb59-8c69-cd65" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="c0ab-ccb6-pubN68676">
       <constraints>
         <constraint id="99dc-e600-4d06-a5d6" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>

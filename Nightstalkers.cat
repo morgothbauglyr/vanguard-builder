@@ -958,33 +958,6 @@
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name=" Spellbook - Nightstalkers" id="fe7f-acbe-55f0-1f3b" collapsible="true" collective="false" hidden="false" import="true">
-      <entryLinks>
-        <entryLink name="Horrify" id="a227-ae18-51cc-0a4c" collective="false" hidden="false" import="true" targetId="0e0e-365d-8126-2e57" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Fear the Darkness" id="0ae6-c5d1-5d22-831f" collective="false" hidden="false" import="true" targetId="40bc-9298-4c5c-1816" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name=" Spell selection - Mind-screech" id="a4a7-2b8c-9e8b-68dd" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="1ecc-fae0-pubN70108">
       <entryLinks>
         <entryLink name=" Spellbook - Nightstalkers" id="e8c9-da1e-fe8a-62af" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="fe7f-acbe-55f0-1f3b" type="selectionEntryGroup"/>

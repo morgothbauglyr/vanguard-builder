@@ -816,67 +816,6 @@ A Nest Entrance can be destroyed - an enemy model must be in base contact with t
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntryGroup>
-    <selectionEntryGroup name=" Spellbook - Ratkin" id="b60f-43ba-f438-a55f" collapsible="true" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="ebad-e8b4-78d9-e742" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Vermin Swarm" id="e674-353b-b22e-4674" collective="false" hidden="false" import="true" targetId="2d4d-d388-47b7-c827" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Lair" id="f575-fe18-eced-3fa4" collective="false" hidden="false" import="true" targetId="e34d-8e1a-40ba-7def" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
-    <selectionEntryGroup name=" Spellbook - Ratkin" id="1e6e-bcde-8e43-861c" collapsible="true" collective="false" hidden="false" import="true">
-      <comment>- Twitch Keenear</comment>
-      <constraints>
-        <constraint id="caa4-1201-ccd3-8d86" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Vermin Swarm" id="dd8b-0738-b4f8-8bdb" collective="false" hidden="false" import="true" targetId="2d4d-d388-47b7-c827" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Lair" id="e661-7385-391c-4609" collective="false" hidden="false" import="true" targetId="e34d-8e1a-40ba-7def" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name="Spellbook - Twitch Keenear" id="6e1a-20dd-9c51-7683" hidden="false" sortIndex="1">
       <constraints>
         <constraint id="969f-1ee9-0e6b-f549" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>

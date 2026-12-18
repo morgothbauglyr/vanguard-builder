@@ -450,39 +450,6 @@
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Spellbook - Elves" id="e253-44ad-1e74-5363" collapsible="true" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="ef0c-4954-22ec-0bfa" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Astral Mirror" id="f1d5-fb85-4ea2-7cf5" collective="false" hidden="false" import="true" targetId="1931-d131-425e-79e1" type="selectionEntry">
-          <constraints>
-            <constraint id="932c-3ac0-36b8-7964" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Enchant Weapons" id="8adf-d3b6-5417-79a1" collective="false" hidden="false" import="true" targetId="3c56-feb5-05c7-fa86" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name="Spell Selection Batlle-Mage" id="a6f8-c40f-5da4-4f42" collapsible="true" collective="false" hidden="false" import="true">
       <constraints>
         <constraint id="83b4-7d95-b3ac-0f9c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>

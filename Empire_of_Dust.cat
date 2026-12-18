@@ -300,7 +300,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Pharaoh&apos;s champion" id="c1b9-c0c8-0542-f72b" hidden="false" targetId="41e3-0f21-de79-7d0c" type="profile"/>
+        <infoLink name="Pharaoh&apos;s Champion" id="c1b9-c0c8-0542-f72b" hidden="false" targetId="41e3-0f21-de79-7d0c" type="profile"/>
         <infoLink name="Crushing Strength (n)" id="2b7b-ff65-728e-5eae" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(2"/>
@@ -378,7 +378,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="10"/>
       </costs>
       <infoLinks>
-        <infoLink name="Desert swarm" id="a27f-c5a4-26ee-e81b" hidden="false" targetId="cd80-e4e0-18e5-0194" type="profile"/>
+        <infoLink name="Desert Swarm" id="a27f-c5a4-26ee-e81b" hidden="false" targetId="cd80-e4e0-18e5-0194" type="profile"/>
         <infoLink name="Swarm" id="9ac8-8d8e-142e-4c13" hidden="false" targetId="1025-9473-ccb9-71b5" type="rule"/>
         <infoLink name="Vicious" id="36f0-7704-9eda-950f" hidden="false" targetId="7ab6-3cc6-82ce-2437" type="rule"/>
         <infoLink name="THEY&apos;RE INSIDE MY ARMOUR!" id="5f65-67eb-1733-201c" hidden="false" targetId="09ac-a21d-97e5-cbeb" type="profile"/>
@@ -406,16 +406,15 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="44"/>
       </costs>
       <entryLinks>
-        <entryLink name=" Spellbook - Enslaved Guardian" id="661f-971a-d566-57be" collective="false" hidden="false" import="true" targetId="8dba-cce0-6eb7-6644" type="selectionEntryGroup">
+        <entryLink name="Items" id="e564-c580-f7f9-c5de" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
+        <entryLink name="Windblast" id="cdea-62a4-7631-c924" hidden="false" import="true" targetId="5fd3-a380-e44f-d9d2" type="selectionEntry">
           <constraints>
-            <constraint id="d346-5669-03c8-1caf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
-            <constraint id="3eb1-0d74-aa8c-7955" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="2290-6fce-00fc-0511" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
         </entryLink>
-        <entryLink name="Items" id="e564-c580-f7f9-c5de" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Tomb guardian" id="5e52-48d4-bbb3-a864" hidden="false" targetId="3928-c0e3-fe2e-a3fb" type="profile"/>
+        <infoLink name="Tomb Guardian" id="5e52-48d4-bbb3-a864" hidden="false" targetId="3928-c0e3-fe2e-a3fb" type="profile"/>
         <infoLink name="Crushing Strength (n)" id="8e7b-84c7-c62c-a3f8" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(2"/>
@@ -458,7 +457,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="High priest" id="23c3-30d2-a0c1-17be" hidden="false" targetId="3f64-379a-f865-b426" type="profile"/>
+        <infoLink name="HighPriest" id="23c3-30d2-a0c1-17be" hidden="false" targetId="3f64-379a-f865-b426" type="profile"/>
         <infoLink name="RANGE BOOST (6&quot;)" id="c724-3eb4-da26-af66" hidden="false" targetId="ec0a-6cfc-234e-3a25" type="profile"/>
       </infoLinks>
       <modifiers>
@@ -522,7 +521,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         </entryLink>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Revenant champion" id="1782-e55a-66aa-fc43" hidden="false" targetId="3500-e2a2-0d52-855d" type="profile"/>
+        <infoLink name="Revenant Champion" id="1782-e55a-66aa-fc43" hidden="false" targetId="3500-e2a2-0d52-855d" type="profile"/>
         <infoLink name="Crushing Strength (n)" id="5a2b-c62b-1699-df47" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
@@ -557,7 +556,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         <entryLink name="Items" id="aba7-1df0-b68e-7e73" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Sand wraith" id="19ca-aa54-9dca-6871" hidden="false" targetId="6528-b20f-1f79-3a99" type="profile"/>
+        <infoLink name="Sand Wraith" id="19ca-aa54-9dca-6871" hidden="false" targetId="6528-b20f-1f79-3a99" type="profile"/>
         <infoLink name="Crushing Strength (n)" id="f433-3b32-bda3-5e99" hidden="false" targetId="4c89-1651-1e0c-f54a" type="rule">
           <modifiers>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
@@ -602,7 +601,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         <entryLink name="Items" id="b774-7b9b-a5bc-e873" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Skeleton archer" id="2825-84a8-e2e2-aab6" hidden="false" targetId="b434-3b94-021d-3bff" type="profile"/>
+        <infoLink name="Skeleton Archer" id="2825-84a8-e2e2-aab6" hidden="false" targetId="b434-3b94-021d-3bff" type="profile"/>
         <infoLink name="Entomb" id="5ab4-67a1-7573-f62f" hidden="false" targetId="f132-80e5-8a95-bcb6" type="rule"/>
       </infoLinks>
       <modifiers>
@@ -735,36 +734,6 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name=" Spellbook - Empire of Dust" id="c033-2980-b549-f3c8" collapsible="true" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="03a4-a588-3fb0-da16" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Weakness" id="9cba-5a28-c817-7862" collective="false" hidden="false" import="true" targetId="e209-61f6-fcda-7924" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Sand Storm" id="cbc1-e3d2-0a35-c28d" collective="false" hidden="false" import="true" targetId="e821-508e-28f1-7215" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name=" Spell selection - High Priest" id="d4fd-7e38-9f21-f0e9" collapsible="true" collective="false" hidden="false" import="true">
       <constraints>
         <constraint id="1f9a-1ded-cbac-1e62" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
@@ -787,11 +756,6 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name=" Spellbook - Enslaved Guardian" id="8dba-cce0-6eb7-6644" collective="false" hidden="false" import="true">
-      <entryLinks>
-        <entryLink name="Windblast" id="f9f7-c264-e870-d0df" collective="false" hidden="false" import="true" targetId="5fd3-a380-e44f-d9d2" type="selectionEntry"/>
-      </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>

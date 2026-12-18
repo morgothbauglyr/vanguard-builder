@@ -441,41 +441,5 @@ Fatigued.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntryGroup>
-    <selectionEntryGroup name=" Spellbook - Brotherhood" id="bc01-f8dd-c68e-6c14" collapsible="true" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="45c0-8631-b4c1-8a41" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Mist of Faith" id="454b-15cc-0ff6-5523" collective="false" hidden="false" import="true" targetId="54c1-0b9b-d6c5-9617" type="selectionEntry">
-          <constraints>
-            <constraint id="9b9b-3ffd-5ecb-a1a6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Water’s Blessing" id="cb94-634d-96ed-fe7a" collective="false" hidden="false" import="true" targetId="b644-c2f0-94bc-8bdd" type="selectionEntry">
-          <constraints>
-            <constraint id="58e3-6215-c9d8-9d91" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>

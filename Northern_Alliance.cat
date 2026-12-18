@@ -729,42 +729,6 @@
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Spellbook - Northern Alliance" id="9bd4-dbdc-cec2-78ab" collapsible="true" collective="false" hidden="false" import="true">
-      <categoryLinks>
-        <categoryLink name="Spellcaster" id="7789-b9ee-84ef-c2bc" hidden="false" primary="true" targetId="e745-e5aa-ccb6-cecb"/>
-      </categoryLinks>
-      <constraints>
-        <constraint id="6032-4472-7a55-c528" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Hold Fast" id="5525-0edd-e3c8-dd73" collective="false" hidden="false" import="true" targetId="3d8c-4bad-b9e2-97ad" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Winter’s Bite" id="1002-06a5-b601-7ce3" collective="false" hidden="false" import="true" targetId="1a7a-2ab5-8462-8622" type="selectionEntry">
-          <constraints>
-            <constraint id="e327-e35c-9313-666b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name="Spell selection - Ice Queen" id="9255-ad3a-b198-7dac" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="ffea-0323-pubN70796">
       <entryLinks>
         <entryLink name="Spellbook - Northern Alliance" id="9d8b-ede0-7133-bc75" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="9bd4-dbdc-cec2-78ab" type="selectionEntryGroup"/>

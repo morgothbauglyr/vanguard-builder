@@ -496,36 +496,6 @@ HALFLING models that are killed by a Melee attack can make a Nerve test, even if
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name=" Spellbook - League of Rhordia" id="f0f2-f4c5-0df6-d7ca" collapsible="true" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="00ee-8266-3769-cc7a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Celestial Screen" id="c334-e7e4-a46f-9de8" collective="false" hidden="false" import="true" targetId="dd1c-5ff2-e105-2c2d" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Illusory Bombard" id="e089-0c32-68c3-af64" collective="false" hidden="false" import="true" targetId="c88a-b5c6-944d-c4a9" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name=" Spellbook - Basic Halfling Sorcerer" id="ca05-4079-1998-6762" collective="false" hidden="false" import="true" page="41" publicationId="ab31-6738-pubN69065">
       <constraints>
         <constraint id="7e47-54ba-c84c-00d3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>

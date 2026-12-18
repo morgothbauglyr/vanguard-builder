@@ -631,36 +631,6 @@ Alternatively, the Lurker may be revealed (costing no Power) at any time during 
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Spellbook - Forces of Nature" id="df99-79f1-525b-01fe" collapsible="true" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="482f-bed0-4ff4-5a69" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Vengeful Flock" id="8491-eb2c-9a6c-a631" collective="false" hidden="false" import="true" targetId="c6f0-2536-e081-4b9a" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Barrier of Vines" id="0d10-acf5-2a5c-f6a5" collective="false" hidden="false" import="true" targetId="fab1-8e3a-f9f1-7091" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name="Spell Selection - Druid" id="2de8-ecf1-9290-6485" collapsible="true" collective="false" hidden="false" import="true" publicationId="4c75-46a3-pubN69892">
       <constraints>
         <constraint id="9655-7a00-9f5a-89b3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>

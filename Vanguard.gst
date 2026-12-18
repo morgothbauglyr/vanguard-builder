@@ -590,13 +590,6 @@ the Headstrong special rule.</characteristic>
         <characteristic name="Notes" typeId="7735-767f-4672-87c8"/>
       </characteristics>
     </profile>
-    <profile name="Longbow" id="ee2f-bb5e-8def-7e75" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
-      <characteristics>
-        <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">15&quot;</characteristic>
-        <characteristic name="Dice" typeId="2088-497d-b499-8476"/>
-        <characteristic name="Rules" typeId="b478-b971-cc61-444f"/>
-      </characteristics>
-    </profile>
     <profile name="Potion of Concentration" id="61d7-4a5e-ff03-125b" hidden="false" typeId="b118-12cb-7836-115e" typeName="Item">
       <characteristics>
         <characteristic name="Type" typeId="55a7-a7a7-147b-28bc">Sundries</characteristic>
@@ -1760,7 +1753,7 @@ player.</description>
       </costs>
       <infoLinks>
         <infoLink name="Longbow" id="8dc9-5e2c-3786-d008" hidden="false" targetId="5354-9602-43d8-a77e" type="profile"/>
-        <infoLink name="Longbow" id="8cf3-391c-a120-d970" hidden="false" targetId="ee2f-bb5e-8def-7e75" type="profile"/>
+        <infoLink name="Longbow" id="8cf3-391c-a120-d970" hidden="false" targetId="bdbd-f56b-ad42-6c57" type="profile"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Rare Mount  (Rare)" id="94be-bb82-61cd-d1d3" collective="false" displayGroup="Items" hidden="false" import="true" page="121" publicationId="37f5-f8f9-pubN68000" type="upgrade">
@@ -2647,15 +2640,9 @@ player.</description>
       <costs>
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
       </costs>
-      <profiles>
-        <profile name="Throwing Knife" id="871a-7f8d-2510-3eb3" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
-          <characteristics>
-            <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">9&quot;</characteristic>
-            <characteristic name="Dice" typeId="2088-497d-b499-8476"/>
-            <characteristic name="Rules" typeId="b478-b971-cc61-444f"/>
-          </characteristics>
-        </profile>
-      </profiles>
+      <infoLinks>
+        <infoLink name="Throwing Knife *" id="b2d2-5372-cc0d-056b" hidden="false" targetId="ea2c-5a28-24ea-94a4" type="profile"/>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry name="Rifle" id="bd04-09be-458e-ae12" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
       <constraints>

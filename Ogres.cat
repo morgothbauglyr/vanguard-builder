@@ -391,26 +391,6 @@
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry name="Might of the Tribes" id="eacf-5b2c-564e-59a9" collective="false" hidden="false" import="true" type="upgrade">
-      <categoryLinks>
-        <categoryLink name="Spell" id="c745-7b34-4a53-0f3b" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
-        <categoryLink name="Spell - Faction" id="122a-f645-6076-c5ac" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
-      </categoryLinks>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <profiles>
-        <profile name="Might of the Tribes" id="7647-67d9-b5be-2640" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-          <characteristics>
-            <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-            <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-            <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-            <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly model, even if it is Engaged. That model may re-roll any failed Armour rolls until the end of the Round. In addition, the Crushing Strength and Piercing special rules are limited to (1) against this model until the end of the Round.</characteristic>
-            <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-          </characteristics>
-        </profile>
-      </profiles>
-    </selectionEntry>
     <selectionEntry name="Boomstick" id="bb18-9b8e-83e2-aeb5" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="fd48-c48b-d79d-f511" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
@@ -906,49 +886,13 @@
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name=" Spellbook - Ogres" id="c033-2980-b549-f3c8" collapsible="true" collective="false" hidden="false" import="true">
-      <constraints>
-        <constraint id="03a4-a588-3fb0-da16" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Battle Fury" id="f36b-4aef-a74e-a955" collective="false" hidden="false" import="true" targetId="1b32-27a2-3ffa-30c3" type="selectionEntry">
-          <constraints>
-            <constraint id="9285-c1d5-6340-c410" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Might of the Tribes" id="caed-7d8c-0d37-27d3" collective="false" hidden="false" import="true" targetId="eacf-5b2c-564e-59a9" type="selectionEntry">
-          <constraints>
-            <constraint id="6708-9e72-e2df-c8f1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name=" Spell Selection - Ogre Warlock" id="d4fd-7e38-9f21-f0e9" collapsible="true" collective="false" hidden="false" import="true">
       <constraints>
         <constraint id="1bef-0803-b69f-d5d8" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
         <constraint id="4a86-2e5d-0b85-f74f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="4"/>
       </constraints>
       <entryLinks>
-        <entryLink name=" Spellbook - Ogres" id="5413-fd9c-ad8f-db8d" hidden="false" import="true" sortIndex="2" targetId="c033-2980-b549-f3c8" type="selectionEntryGroup"/>
+        <entryLink name=" Spellbook - Empire of Dust" id="5413-fd9c-ad8f-db8d" hidden="false" import="true" sortIndex="2" targetId="c033-2980-b549-f3c8" type="selectionEntryGroup"/>
         <entryLink name="Spellbook - Primoridal" id="e88f-3c83-6c95-e40b" hidden="false" import="true" sortIndex="3" targetId="6890-416f-3aac-976f" type="selectionEntryGroup"/>
       </entryLinks>
       <selectionEntryGroups>

@@ -898,6 +898,33 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
         <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
       </characteristics>
     </profile>
+    <profile name="Might of the Tribes" id="7647-67d9-b5be-2640" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
+      <characteristics>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
+        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
+        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Target a friendly model, even if it is Engaged. That model may re-roll any failed Armour rolls until the end of the Round. In addition, the Crushing Strength and Piercing special rules are limited to (1) against this model until the end of the Round.</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
+      </characteristics>
+    </profile>
+    <profile name="Earthquake" id="8c67-3dc8-036f-ea6f" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
+      <characteristics>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
+        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
+        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Each model under the area of the Breath attack must roll a die. If a model rolls equal to or under its Sp stat, it is Knocked-down and must make a single Armour Roll to avoid suffering a wound. Models that have the Steady special rule may re-roll the test against their Sp stat.</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Forged Anew" id="346e-1dab-4a8a-3774" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
+      <characteristics>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
+        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
+        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Cast on self or target a single friendly model within range, even if it is Engaged. Roll 2D8. For each 7+ rolled, the Ar stat of the target is improved by 1 until the end of the Round. (e.g. 5+ becomes 4+), to a maximum of 3+.</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedSelectionEntries>
     <selectionEntry name="Sand Storm" id="e821-508e-28f1-7215" collective="false" hidden="false" import="true" type="upgrade">
@@ -2046,6 +2073,71 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
         <infoLink name="Induce Battle Rage" id="de30-2dc7-9641-3114" hidden="false" targetId="2754-ed5e-9c57-78e1" type="profile"/>
       </infoLinks>
     </selectionEntry>
+    <selectionEntry name="Shattering Blow" id="5806-0097-a181-b68f" collective="false" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Spell" id="e56f-af7e-9d88-ba21" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
+        <categoryLink name="Spell - Faction" id="ce9f-f4d0-5c53-9d84" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="4666-f27e-65b9-d738" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
+      </costs>
+      <profiles>
+        <profile name="Shattering Blow" id="96b7-d794-43ce-9408" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
+          <characteristics>
+            <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
+            <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
+            <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
+            <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If a hit is scored, instead of causing a wound, the target must instead roll a die. If they roll under their Ar stat (excluding Brace), it is permenently increased (gets  worse) for the remainder of the game (e.g. 5+ become 6+). A model can be affected by this multiple times.</characteristic>
+            <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Might of the Tribes" id="eacf-5b2c-564e-59a9" collective="false" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Spell" id="c745-7b34-4a53-0f3b" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
+        <categoryLink name="Spell - Faction" id="122a-f645-6076-c5ac" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Might of the Tribes" id="53b8-9d22-607f-0e71" hidden="false" targetId="7647-67d9-b5be-2640" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Forged Anew" id="49a1-8788-eb57-a63d" collective="false" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Spell" id="0c0e-0d46-aa48-7a91" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
+        <categoryLink name="Spell - Faction" id="87b3-d752-0665-92d5" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="d4a8-1c4a-b5e7-8fe6" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Forged Anew" id="663f-5b9a-88af-8dbf" hidden="false" targetId="346e-1dab-4a8a-3774" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Earthquake" id="ec39-14a6-d6ed-70ea" collective="false" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Spell" id="3b60-8519-95a2-a61a" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
+        <categoryLink name="Spell - Faction" id="a33b-56fe-3f32-f0d1" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="3830-d507-6158-d535" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Earthquake" id="9c7e-2b3a-1332-6ce7" hidden="false" targetId="8c67-3dc8-036f-ea6f" type="profile"/>
+      </infoLinks>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Spellbook - Basic " id="cff4-79e8-2c40-b46c" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="false">
@@ -2336,6 +2428,556 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
         <entryLink name="Transpose" id="7378-3b06-7348-a88d" hidden="false" import="true" targetId="6df9-6ad8-eef8-09f2" type="selectionEntry"/>
         <entryLink name="Blur" id="68c3-4bc6-4353-47ec" hidden="false" import="true" targetId="3601-86d0-95b0-fc28" type="selectionEntry"/>
         <entryLink name="Teleport" id="5147-21b9-fad3-d38d" hidden="false" import="true" targetId="01a6-2c13-d66c-4161" type="selectionEntry"/>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Varangur" id="a3d7-cee2-712d-86a4" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="28e4-3ebe-19d6-07bf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Shattering Blow" id="5242-f932-7b41-7e4f" collective="false" hidden="false" import="true" targetId="5806-0097-a181-b68f" type="selectionEntry">
+          <constraints>
+            <constraint id="3e38-60aa-1799-4261" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Rage of Korgaan" id="0c1d-7ff8-953e-204d" collective="false" hidden="false" import="true" targetId="b208-20e5-4712-5bef" type="selectionEntry">
+          <constraints>
+            <constraint id="cb7e-41a4-179e-c57a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Spellbook - Undead" id="fbb5-402e-6344-a1c8" collapsible="true" collective="false" hidden="false" import="true">
+      <entryLinks>
+        <entryLink name="Ectoplasmic Blast" id="d9e1-e98f-e184-b4d2" collective="false" hidden="false" import="true" targetId="5418-c010-dc81-0e82" type="selectionEntry">
+          <constraints>
+            <constraint id="1c2d-d321-a6e2-d8e7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Curse of Ages" id="db58-8ba1-591a-e762" collective="false" hidden="false" import="true" targetId="af9e-7d88-3263-3052" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Twilight Kin" id="0ca4-940a-1d85-666d" collapsible="true" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="05b5-f939-0e64-aab9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Summon the Reaper" id="b48e-9462-603f-f2c1" collective="false" hidden="false" import="true" targetId="feab-38a0-cef0-0be8" type="selectionEntry">
+          <categoryLinks>
+            <categoryLink name="Spell" id="4489-8529-7505-c404" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
+            <categoryLink name="Spell - Faction" id="1c8a-8bb1-9bed-1691" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>
+          </categoryLinks>
+          <constraints>
+            <constraint id="d208-cbd6-03fc-e28d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Weeping Sores" id="e8b3-b680-efbc-cbaa" collective="false" hidden="false" import="true" targetId="2b0a-998a-d6e3-c6f7" type="selectionEntry">
+          <constraints>
+            <constraint id="8aa7-2576-4ce6-3859" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - The Trident Realm" id="7006-4753-dc92-1c1c" collapsible="true" collective="false" hidden="false" import="true">
+      <comment>Mythican</comment>
+      <constraints>
+        <constraint id="03a4-a588-3fb0-da16" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Crushing Pressure" id="25a6-6c1c-c3c1-03ea" collective="false" hidden="false" import="true" targetId="3e97-62a4-37d3-7986" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Riptide" id="ac51-b8dd-b323-4846" collective="false" hidden="false" import="true" targetId="d1e0-1b53-1c49-d174" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - The Trident Realm" id="0ef2-8b2c-6cd6-7ba3" collapsible="true" collective="false" defaultSelectionEntryId="6a12-db36-4aaa-31bb" hidden="false" import="true">
+      <comment>Aquamage</comment>
+      <constraints>
+        <constraint id="0122-fcd2-9c06-1eb8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+        <constraint id="dbf3-e866-9600-ae52" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Crushing Pressure" id="1472-4143-495c-ddea" collective="false" hidden="false" import="true" targetId="3e97-62a4-37d3-7986" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Riptide" id="6a12-db36-4aaa-31bb" collective="false" hidden="false" import="true" targetId="d1e0-1b53-1c49-d174" type="selectionEntry"/>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Ratkin" id="b60f-43ba-f438-a55f" collapsible="true" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="ebad-e8b4-78d9-e742" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Vermin Swarm" id="e674-353b-b22e-4674" collective="false" hidden="false" import="true" targetId="2d4d-d388-47b7-c827" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Lair" id="f575-fe18-eced-3fa4" collective="false" hidden="false" import="true" targetId="e34d-8e1a-40ba-7def" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Ratkin" id="1e6e-bcde-8e43-861c" collapsible="true" collective="false" hidden="false" import="true">
+      <comment>- Twitch Keenear</comment>
+      <constraints>
+        <constraint id="caa4-1201-ccd3-8d86" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Vermin Swarm" id="dd8b-0738-b4f8-8bdb" collective="false" hidden="false" import="true" targetId="2d4d-d388-47b7-c827" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Lair" id="e661-7385-391c-4609" collective="false" hidden="false" import="true" targetId="e34d-8e1a-40ba-7def" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Orcs" id="3e58-7c35-62d0-1808" collective="false" defaultSelectionEntryId="0adb-e6ce-073f-c3d3" hidden="false" import="true">
+      <constraints>
+        <constraint id="2a5d-242b-0ac7-0282" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="0a5c-6293-d9a6-755f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="God-fuel" id="0adb-e6ce-073f-c3d3" collective="false" hidden="false" import="true" targetId="0e5e-0f44-63f0-2d11" type="selectionEntry"/>
+        <entryLink name="Green Rage" id="6350-5fb8-204f-5504" collective="false" hidden="false" import="true" targetId="2d98-a0a4-6e86-14a5" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Ogres" id="cc4c-1079-aa43-d291" collapsible="true" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="03a4-a588-3fb0-da16" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Battle Fury" id="f36b-4aef-a74e-a955" collective="false" hidden="false" import="true" targetId="1b32-27a2-3ffa-30c3" type="selectionEntry">
+          <constraints>
+            <constraint id="9285-c1d5-6340-c410" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Might of the Tribes" id="caed-7d8c-0d37-27d3" collective="false" hidden="false" import="true" targetId="eacf-5b2c-564e-59a9" type="selectionEntry">
+          <constraints>
+            <constraint id="6708-9e72-e2df-c8f1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Spellbook - Northern Alliance" id="9bd4-dbdc-cec2-78ab" collapsible="true" collective="false" hidden="false" import="true">
+      <categoryLinks>
+        <categoryLink name="Spellcaster" id="7789-b9ee-84ef-c2bc" hidden="false" primary="true" targetId="e745-e5aa-ccb6-cecb"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="6032-4472-7a55-c528" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Hold Fast" id="5525-0edd-e3c8-dd73" collective="false" hidden="false" import="true" targetId="3d8c-4bad-b9e2-97ad" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Winter’s Bite" id="1002-06a5-b601-7ce3" collective="false" hidden="false" import="true" targetId="1a7a-2ab5-8462-8622" type="selectionEntry">
+          <constraints>
+            <constraint id="e327-e35c-9313-666b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Nightstalkers" id="fe7f-acbe-55f0-1f3b" collapsible="true" collective="false" hidden="false" import="true">
+      <entryLinks>
+        <entryLink name="Horrify" id="a227-ae18-51cc-0a4c" collective="false" hidden="false" import="true" targetId="0e0e-365d-8126-2e57" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Fear the Darkness" id="0ae6-c5d1-5d22-831f" collective="false" hidden="false" import="true" targetId="40bc-9298-4c5c-1816" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - League of Rhordia" id="f0f2-f4c5-0df6-d7ca" collapsible="true" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="00ee-8266-3769-cc7a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Celestial Screen" id="c334-e7e4-a46f-9de8" collective="false" hidden="false" import="true" targetId="dd1c-5ff2-e105-2c2d" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Illusory Bombard" id="e089-0c32-68c3-af64" collective="false" hidden="false" import="true" targetId="c88a-b5c6-944d-c4a9" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Spellbook - Forces of Nature" id="df99-79f1-525b-01fe" collapsible="true" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="482f-bed0-4ff4-5a69" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Vengeful Flock" id="8491-eb2c-9a6c-a631" collective="false" hidden="false" import="true" targetId="c6f0-2536-e081-4b9a" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Barrier of Vines" id="0d10-acf5-2a5c-f6a5" collective="false" hidden="false" import="true" targetId="fab1-8e3a-f9f1-7091" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Empire of Dust" id="c033-2980-b549-f3c8" collapsible="true" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="03a4-a588-3fb0-da16" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Weakness" id="9cba-5a28-c817-7862" collective="false" hidden="false" import="true" targetId="e209-61f6-fcda-7924" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Sand Storm" id="cbc1-e3d2-0a35-c28d" collective="false" hidden="false" import="true" targetId="e821-508e-28f1-7215" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Spellbook - Elves" id="e253-44ad-1e74-5363" collapsible="true" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="ef0c-4954-22ec-0bfa" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Astral Mirror" id="f1d5-fb85-4ea2-7cf5" collective="false" hidden="false" import="true" targetId="1931-d131-425e-79e1" type="selectionEntry">
+          <constraints>
+            <constraint id="932c-3ac0-36b8-7964" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Enchant Weapons" id="8adf-d3b6-5417-79a1" collective="false" hidden="false" import="true" targetId="3c56-feb5-05c7-fa86" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Dwarfs" id="3374-d57c-24bf-593a" collapsible="true" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="ecf4-8fed-ca9e-02cb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Earthquake" id="ad91-59b1-28b2-aac6" collective="false" hidden="false" import="true" targetId="ec39-14a6-d6ed-70ea" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Forged Anew" id="1686-4f34-17dd-99c4" collective="false" hidden="false" import="true" targetId="49a1-8788-eb57-a63d" type="selectionEntry">
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Desert Kin" id="a8af-807c-a685-5851" collapsible="true" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="6ca6-b533-0b94-bb12" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Heal" id="b8b5-3f63-72a9-f4ca" collective="false" hidden="false" import="true" targetId="85f7-47a9-b45a-d785" type="selectionEntry">
+          <constraints>
+            <constraint id="9729-3d86-6dc6-1aca" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="category" type="add" value="6abc-d2e3-789a-2564"/>
+            <modifier field="category" type="remove" value="1d27-4644-eec1-0394"/>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Shimmer" id="1c34-4538-0f8c-0f40" hidden="false" import="true" targetId="32da-238e-d143-6c98" type="selectionEntry"/>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name=" Spellbook - Brotherhood" id="bc01-f8dd-c68e-6c14" collapsible="true" collective="false" hidden="false" import="true">
+      <constraints>
+        <constraint id="45c0-8631-b4c1-8a41" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Mist of Faith" id="454b-15cc-0ff6-5523" collective="false" hidden="false" import="true" targetId="54c1-0b9b-d6c5-9617" type="selectionEntry">
+          <constraints>
+            <constraint id="9b9b-3ffd-5ecb-a1a6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditions>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Water’s Blessing" id="cb94-634d-96ed-fe7a" collective="false" hidden="false" import="true" targetId="b644-c2f0-94bc-8bdd" type="selectionEntry">
+          <constraints>
+            <constraint id="58e3-6215-c9d8-9d91" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
       </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>

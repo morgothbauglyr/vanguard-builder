@@ -932,37 +932,6 @@ with Crushing Strength (2).</description>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name=" Spellbook - The Trident Realm" id="7006-4753-dc92-1c1c" collapsible="true" collective="false" hidden="false" import="true">
-      <comment>Mythican</comment>
-      <constraints>
-        <constraint id="03a4-a588-3fb0-da16" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Crushing Pressure" id="25a6-6c1c-c3c1-03ea" collective="false" hidden="false" import="true" targetId="3e97-62a4-37d3-7986" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Riptide" id="ac51-b8dd-b323-4846" collective="false" hidden="false" import="true" targetId="d1e0-1b53-1c49-d174" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name=" Spell Selection - Thuul Mythican" id="9d50-15cd-cc21-61c9" collapsible="true" collective="false" hidden="false" import="true">
       <constraints>
         <constraint id="44a0-09f5-9460-287f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="3"/>
@@ -1025,25 +994,6 @@ with Crushing Strength (2).</description>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name=" Spellbook - The Trident Realm" id="0ef2-8b2c-6cd6-7ba3" collapsible="true" collective="false" defaultSelectionEntryId="6a12-db36-4aaa-31bb" hidden="false" import="true">
-      <comment>Aquamage</comment>
-      <constraints>
-        <constraint id="0122-fcd2-9c06-1eb8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
-        <constraint id="dbf3-e866-9600-ae52" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
-      </constraints>
-      <entryLinks>
-        <entryLink name="Crushing Pressure" id="1472-4143-495c-ddea" collective="false" hidden="false" import="true" targetId="3e97-62a4-37d3-7986" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Riptide" id="6a12-db36-4aaa-31bb" collective="false" hidden="false" import="true" targetId="d1e0-1b53-1c49-d174" type="selectionEntry"/>
-      </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>

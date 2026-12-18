@@ -1198,36 +1198,6 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Spellbook - Undead" id="c033-2980-b549-f3c8" collapsible="true" collective="false" hidden="false" import="true">
-      <entryLinks>
-        <entryLink name="Ectoplasmic Blast" id="d9e1-e98f-e184-b4d2" collective="false" hidden="false" import="true" targetId="5418-c010-dc81-0e82" type="selectionEntry">
-          <constraints>
-            <constraint id="1c2d-d321-a6e2-d8e7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-          </modifiers>
-        </entryLink>
-        <entryLink name="Curse of Ages" id="db58-8ba1-591a-e762" collective="false" hidden="false" import="true" targetId="af9e-7d88-3263-3052" type="selectionEntry">
-          <modifiers>
-            <modifier field="b888-e3bd-8798-6364" type="set" value="10">
-              <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="4"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-        </entryLink>
-      </entryLinks>
-    </selectionEntryGroup>
     <selectionEntryGroup name="Spell selection - Necromancer" id="b223-67e5-a489-372e" collapsible="true" collective="false" hidden="false" import="true" page="41" publicationId="6a99-197b-pubN69080">
       <constraints>
         <constraint id="11b3-90c8-1fcf-cf01" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="4"/>
@@ -1235,7 +1205,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
       </constraints>
       <entryLinks>
         <entryLink name="Spellbook - Corrupt" id="d55c-f7e3-7956-75bd" collapsible="true" hidden="false" import="true" sortIndex="3" targetId="2924-30ce-7cca-d3bc" type="selectionEntryGroup"/>
-        <entryLink name="Spellbook - Undead" id="8504-0b59-ada9-636e" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="c033-2980-b549-f3c8" type="selectionEntryGroup"/>
+        <entryLink name=" Spellbook - Empire of Dust" id="8504-0b59-ada9-636e" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="c033-2980-b549-f3c8" type="selectionEntryGroup"/>
       </entryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup name="Spellbook - Necromancer" id="f56d-e6f4-8738-e96d" hidden="false" sortIndex="1">
