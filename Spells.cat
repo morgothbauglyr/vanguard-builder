@@ -282,7 +282,7 @@ just remove the token.</characteristic>
     </profile>
     <profile name="Shatter" id="17cd-eac2-da19-e136" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
       <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">3&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If the target model is hit, no wounds are caused. Instead, the target model’s Ar stat is worsened by 1 (to a maximum of 8+) for the remainder of the game. Multiple castings on the same model do not have a cumulative effect.</characteristic>
