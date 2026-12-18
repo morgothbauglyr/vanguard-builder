@@ -275,8 +275,9 @@ just remove the token.</characteristic>
         <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If the target suffers any wounds, it is marked as Fatigued.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1)</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">
+</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1), Weaken</characteristic>
       </characteristics>
     </profile>
     <profile name="Shatter" id="17cd-eac2-da19-e136" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -748,7 +749,7 @@ of 1 or 2, the Reaper is removed from play. The casting model may only have one 
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath, Piercing (1)</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath (1&quot;), Piercing (1)</characteristic>
       </characteristics>
     </profile>
     <profile name="Raise Dead (long)" id="b0d7-f296-d8c0-fa32" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -958,6 +959,7 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
             <modifier arg="(n" field="name" type="replace" value="(1"/>
           </modifiers>
         </infoLink>
+        <infoLink name="Weaken" id="ecc8-f852-2c2d-0285" hidden="false" targetId="1c25-a379-3b06-355c" type="rule"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Astral Mirror" id="1931-d131-425e-79e1" collective="false" hidden="false" import="true" type="upgrade">
@@ -1551,6 +1553,17 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
       <infoLinks>
         <infoLink name="Shield" id="4244-bb0f-bafd-baa9" hidden="false" targetId="e0d7-fee1-45e8-331b" type="profile"/>
       </infoLinks>
+      <profiles>
+        <profile name="Shield (boosted)" id="d72d-acef-3750-a712" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
+          <characteristics>
+            <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
+            <characteristic name="Range" typeId="c023-a997-9c10-c42c"/>
+            <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
+            <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll required. All friendly units 3&quot; from the Caster gain the Stealthy special rule and improves their Armour value by 1 until the end of the round (e.g. Ar 5+ becomes 4+). Place a Spell Effect marker on the caster as a reminder.</characteristic>
+            <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
+          </characteristics>
+        </profile>
+      </profiles>
     </selectionEntry>
     <selectionEntry name="Immolation" id="7784-ddd2-5aec-93d0" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
       <categoryLinks>
@@ -1881,6 +1894,12 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
       </costs>
       <infoLinks>
         <infoLink name="Ectoplasmic Blast" id="2dc5-0300-d75c-4e97" hidden="false" targetId="663f-70cd-9287-36a7" type="profile"/>
+        <infoLink name="Piercing (n)" id="bd55-bd6a-9353-dedd" hidden="false" targetId="c368-af1a-68cf-2b9b" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Breath (n)" id="ba79-99a0-13f8-cf01" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Curse of Ages" id="af9e-7d88-3263-3052" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
