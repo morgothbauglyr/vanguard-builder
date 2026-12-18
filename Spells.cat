@@ -109,16 +109,16 @@ The target doesn’t suffer any wounds.</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Burning</characteristic>
       </characteristics>
     </profile>
     <profile name="Fireball (Boosted)" id="b810-d5ea-5d87-057c" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
       <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Area(1.5&quot;, 2D8)</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Burning, Area(1.5&quot;, 1D8), Power Cost (1)</characteristic>
       </characteristics>
     </profile>
     <profile name="Flame Tongue" id="7a6e-55d4-6c7c-059f" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -1085,11 +1085,6 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
       </costs>
       <infoLinks>
-        <infoLink name="Breath (n)" id="3218-b537-41ec-f536" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
-          <modifiers>
-            <modifier arg="(n" field="name" type="replace" value="(1"/>
-          </modifiers>
-        </infoLink>
         <infoLink name="Fireball (Boosted)" id="edf6-2ad6-546c-ba50" hidden="false" targetId="b810-d5ea-5d87-057c" type="profile">
           <modifiers>
             <modifier field="8297-1752-8ed2-7571" type="set" value="3D8">
@@ -1108,7 +1103,17 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
             </modifier>
           </modifiers>
         </infoLink>
+        <infoLink name="Burning" id="8756-48f9-3d6f-0636" hidden="false" targetId="d893-3d17-5634-ba36" type="rule"/>
       </infoLinks>
+      <profiles>
+        <profile name="Fireball (Boosted)" id="044a-a94d-91e6-134b" hidden="false" typeId="4dc9-b7a9-fe41-a041" typeName="Area Effect">
+          <characteristics>
+            <characteristic name="Range" typeId="f9c3-6e8c-513c-004c">1.5&quot;</characteristic>
+            <characteristic name="Dice" typeId="2e7f-fdd0-d47c-b762">1D8</characteristic>
+            <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b">Burning</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
     </selectionEntry>
     <selectionEntry name="Flame Tongue *" id="82f1-5445-2efb-4372" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
       <costs>
