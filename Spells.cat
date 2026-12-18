@@ -293,9 +293,8 @@ just remove the token.</characteristic>
         <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">self</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll required. Caster gains the Stealthy special rule and improves its
-Armour value by 1 until the end of the round (e.g. Ar 5+ becomes 4+). Place a Spell Effect marker on the caster as a reminder.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll required. The Caster or another friendly model 3&quot; from the Caster gains the Stealthy special rule and improves its Armour value by 1 until the end of the round (e.g. Ar 5+ becomes 4+). Place a Spell Effect marker on the model as a reminder.</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Engaged Cast</characteristic>
       </characteristics>
     </profile>
     <profile name="Shockwave" id="abda-29e8-853c-3aef" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -1558,6 +1557,7 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
       </costs>
       <infoLinks>
         <infoLink name="Shield" id="4244-bb0f-bafd-baa9" hidden="false" targetId="e0d7-fee1-45e8-331b" type="profile"/>
+        <infoLink name="Engaged Cast" id="6c19-a5c4-48fa-8c60" hidden="false" targetId="a8dc-9e80-db50-c93c" type="rule"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Immolation" id="7784-ddd2-5aec-93d0" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">

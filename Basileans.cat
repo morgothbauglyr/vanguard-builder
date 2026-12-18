@@ -596,7 +596,7 @@ Boosted version: Cost 1 Power. As above but the target model may make a second 2
           <characteristics>
             <characteristic name="Power Cost" typeId="1bf9-e90f-6415-1697">1</characteristic>
             <characteristic name="Timing" typeId="4502-0f40-9d79-bc93">Use when casting Shield.</characteristic>
-            <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Cast the Shield spell as normal but then also apply the same spell effect to 1 friendly model within 6” of the War-Wizard, even if that model is Engaged.</characteristic>
+            <characteristic name="Effect" typeId="b9cf-1e25-5292-ae34">Cast the Shield spell as normal but then also apply the same spell effect to 1 additional friendly model within 6” of the War-Wizard, even if that model is Engaged.</characteristic>
           </characteristics>
         </profile>
       </profiles>
