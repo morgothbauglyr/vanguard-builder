@@ -602,7 +602,7 @@ minimum of 0) until the end of the Round.</characteristic>
         <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">-</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Cost 1 Power. Choose a friendly model within range of the caster as the target. No dice roll is required. The target model may make a single 2D8 Melee attack at Me 3+ on up to two different enemy models using any Crushing Strength the target model normally has. The enemy model may already be Engaged with the target or up to 1” away. The target model must have a Melee stat to be able to use this spell.</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Choose a friendly model within range of the caster as the target. No dice roll is required. The target model may make a single 2D8 Melee attack at Me 3+ on up to two different enemy models using any Crushing Strength the target model normally has. The enemy model may already be Engaged with the target or up to 1” away. The target model must have a Melee stat to be able to use this spell.</characteristic>
         <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Power Cost (1)</characteristic>
       </characteristics>
     </profile>
@@ -911,10 +911,13 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
     <profile name="Earthquake" id="8c67-3dc8-036f-ea6f" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
       <characteristics>
         <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">6&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Each model under the area of the Breath attack must roll a die. If a model rolls equal to or under its Sp stat, it is Knocked-down and must make a single Armour Roll to avoid suffering a wound. Models that have the Steady special rule may re-roll the test against their Sp stat.</characteristic>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath</characteristic>
+        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
+        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">
+</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Roll (1+n)D8 for each model targeted by the attack or it&apos;s Area Effect. If any of these rolls is 5+, it is Knocked-Down, special rules that prevent being Knocked-Down apply as normal. 
+All Models Knocked-Down by this spell must then make a single Armour Roll to avoid suffering a wound.
+The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Area Effect (3&quot;), Power Cost (n)</characteristic>
       </characteristics>
     </profile>
     <profile name="Forged Anew" id="346e-1dab-4a8a-3774" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -924,6 +927,15 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Cast on self or target a single friendly model within range, even if it is Engaged. Roll 2D8. For each 7+ rolled, the Ar stat of the target is improved by 1 until the end of the Round. (e.g. 5+ becomes 4+), to a maximum of 3+.</characteristic>
         <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
+      </characteristics>
+    </profile>
+    <profile name="Earthquake" id="d11e-c5a1-5f6f-d1dc" hidden="false" typeId="4dc9-b7a9-fe41-a041" typeName="Area Effect">
+      <characteristics>
+        <characteristic name="Range" typeId="f9c3-6e8c-513c-004c">3&quot;</characteristic>
+        <characteristic name="Dice" typeId="2e7f-fdd0-d47c-b762">
+</characteristic>
+        <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b">
+</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -2146,6 +2158,7 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
       </costs>
       <infoLinks>
+        <infoLink name="Earthquake" id="867e-023f-8614-eb35" hidden="false" targetId="d11e-c5a1-5f6f-d1dc" type="profile"/>
         <infoLink name="Earthquake" id="9c7e-2b3a-1332-6ce7" hidden="false" targetId="8c67-3dc8-036f-ea6f" type="profile"/>
       </infoLinks>
     </selectionEntry>

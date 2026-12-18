@@ -1330,10 +1330,14 @@ when rolling for hits (including casting spells).</description>
       <description>After both sides have finished deployment, you may redeploy up to 2 of your models. If both sides have models with this ability, then they alternate redeployments starting with the side which finished deployment first. The redeployments do not count towards determining who finished first.</description>
     </rule>
     <rule name="Area Effect" id="77ba-b2d8-11ad-a1c9" hidden="false">
-      <description>Attacks that have the Area Effect rule may also hit models near to the original target and at the same Terrain Height the target is currently on or in. 
-The Area Effect profile of the same name will detail the radius of the affected area, how many attack dice are rolled and any Special Rules that may apply (note that the Special Rules from the initial attack don’t automatically apply). 
+      <description>Attacks that have the Area Effect rule may also hit models near to the original target and at the same Terrain Height the target is currently on. Area Effect attacks hit all models whose bases are touched, not just enemy ones.
+
+The Area Effect profile of the same name will detail the radius of the affected area, how many Attack Dice are rolled and any Special Rules that may apply (note that the Special Rules from the initial attack don’t automatically apply).
+If the Area Effect profile lists an entry with &quot;as source&quot;, use the Attack Dice and/or Special Rules from the original attack.
+
 Once any damage and effects on the original target are resolved, the extended area effect attacks are then resolved in any order the player using the attack wishes. 
-Unlike normal Ranged attacks, you may not spend Power to gain additional dice on Area Effect attacks.</description>
+Area Effect attacks cannot gain additional Attack Dice in any way.</description>
+      <alias>Area Effect</alias>
     </rule>
     <rule name="Polearm" id="a345-368f-6337-e54d" hidden="false" publicationId="4a94-de20-b936-ea2d">
       <description>The model has the Crushing Strength (1) and Vicious special rules when making a free Melee attack after a qualifying charge. In addition, enemy models that have the Cavalry special rule, do not get the +1 to-hit bonus for attacking this model in its front arc in Melee.</description>
