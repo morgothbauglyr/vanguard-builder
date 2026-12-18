@@ -1559,17 +1559,6 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
       <infoLinks>
         <infoLink name="Shield" id="4244-bb0f-bafd-baa9" hidden="false" targetId="e0d7-fee1-45e8-331b" type="profile"/>
       </infoLinks>
-      <profiles>
-        <profile name="Shield (boosted)" id="d72d-acef-3750-a712" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
-          <characteristics>
-            <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-            <characteristic name="Range" typeId="c023-a997-9c10-c42c"/>
-            <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
-            <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">No dice roll required. All friendly units 3&quot; from the Caster gain the Stealthy special rule and improves their Armour value by 1 until the end of the round (e.g. Ar 5+ becomes 4+). Place a Spell Effect marker on the caster as a reminder.</characteristic>
-            <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
-          </characteristics>
-        </profile>
-      </profiles>
     </selectionEntry>
     <selectionEntry name="Immolation" id="7784-ddd2-5aec-93d0" collective="false" displayGroup="Spell" hidden="false" import="true" type="upgrade">
       <categoryLinks>
