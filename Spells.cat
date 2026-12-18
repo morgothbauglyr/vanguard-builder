@@ -142,8 +142,8 @@ The target doesn’t suffer any wounds.</characteristic>
     </profile>
     <profile name="Hammer" id="1270-9c77-eb21-68b4" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
       <characteristics>
-        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
-        <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
+        <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">short</characteristic>
+        <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">2D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">If any hits are scored, no wounds are caused. Instead, the target is Knocked-down.</characteristic>
         <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5"/>
@@ -275,8 +275,7 @@ just remove the token.</characteristic>
         <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">12&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">3D8</characteristic>
-        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">
-</characteristic>
+        <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
         <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Piercing (1), Weaken</characteristic>
       </characteristics>
     </profile>
@@ -480,8 +479,7 @@ and is Engaged.</characteristic>
       <characteristics>
         <characteristic name="Range" typeId="f9c3-6e8c-513c-004c">3&quot;</characteristic>
         <characteristic name="Dice" typeId="2e7f-fdd0-d47c-b762">2D8</characteristic>
-        <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b">
-</characteristic>
+        <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b"/>
       </characteristics>
     </profile>
     <profile name="Thunderclap *" id="5380-53c9-c868-13b8" hidden="false" typeId="4dc9-b7a9-fe41-a041" typeName="Area Effect">
@@ -914,8 +912,7 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
       <characteristics>
         <characteristic name="Action" typeId="4e66-0225-3cc6-27c7">long</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">9&quot;</characteristic>
-        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">
-</characteristic>
+        <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571"/>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949">Roll (1+n)D8 for each model targeted by the attack or it&apos;s Area Effect. If any of these rolls is 5+, it is Knocked-Down, special rules that prevent being Knocked-Down apply as normal. 
 All Models Knocked-Down by this spell must then make a single Armour Roll to avoid suffering a wound.
 The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
@@ -934,10 +931,8 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
     <profile name="Earthquake" id="d11e-c5a1-5f6f-d1dc" hidden="false" typeId="4dc9-b7a9-fe41-a041" typeName="Area Effect">
       <characteristics>
         <characteristic name="Range" typeId="f9c3-6e8c-513c-004c">3&quot;</characteristic>
-        <characteristic name="Dice" typeId="2e7f-fdd0-d47c-b762">
-</characteristic>
-        <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b">
-</characteristic>
+        <characteristic name="Dice" typeId="2e7f-fdd0-d47c-b762"/>
+        <characteristic name="Rules" typeId="db39-0dbc-ae1f-4d0b"/>
       </characteristics>
     </profile>
     <profile name="Life Drain" id="1b85-a738-37c2-a419" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
