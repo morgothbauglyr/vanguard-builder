@@ -127,7 +127,7 @@ The target doesn’t suffer any wounds.</characteristic>
         <characteristic name="Range" typeId="c023-a997-9c10-c42c">3&quot;</characteristic>
         <characteristic name="Dice Roll" typeId="8297-1752-8ed2-7571">1D8</characteristic>
         <characteristic name="Effect" typeId="1a53-41d9-8d96-a949"/>
-        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath, Piercing (4)</characteristic>
+        <characteristic name="Rules" typeId="8b19-fa5a-3224-b8b5">Breath (1&quot;), Piercing (4)</characteristic>
       </characteristics>
     </profile>
     <profile name="Flameblast *" id="2b46-6085-7569-37eb" hidden="false" typeId="33dc-fb92-76ea-f796" typeName="Spell">
@@ -1121,6 +1121,11 @@ Fallback move of 3” following the normal rules. No Break Away tests are requir
       </costs>
       <infoLinks>
         <infoLink name="Flame Tongue" id="1871-24fc-4960-fe15" hidden="false" targetId="7a6e-55d4-6c7c-059f" type="profile"/>
+        <infoLink name="Breath (n)" id="0526-1148-10c2-28a5" hidden="false" targetId="8e13-f6c7-f62e-6a82" type="rule">
+          <modifiers>
+            <modifier arg="(n" field="name" type="replace" value="(1&quot;"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Flameblast *" id="57f1-eb55-0275-ef61" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
