@@ -1005,8 +1005,8 @@ All group members must finish their movement within 6” of each other.</charact
       <selectionEntryGroups>
         <selectionEntryGroup name="Spellbook - Mage-Priest" id="1be4-d977-7bda-565c" hidden="false" sortIndex="1">
           <constraints>
-            <constraint id="12f7-c707-5cbb-d578" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2"/>
-            <constraint id="ea61-a2d6-6dc4-d608" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="3"/>
+            <constraint id="12f7-c707-5cbb-d578" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="ea61-a2d6-6dc4-d608" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2"/>
           </constraints>
           <entryLinks>
             <entryLink name="Fireball" id="4c43-6399-a95a-bbd9" collective="false" hidden="false" import="true" targetId="1000-11e2-0937-9685" type="selectionEntry"/>

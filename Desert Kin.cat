@@ -266,7 +266,7 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
         <constraint id="7055-b509-47c3-84ba" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="42"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="40"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="ff07-b319-f446-c7e8" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>

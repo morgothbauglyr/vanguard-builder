@@ -2299,8 +2299,8 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
               <conditionGroups>
                 <conditionGroup type="or">
                   <conditions>
-                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" scope="parent" shared="true" type="atLeast" value="2"/>
-                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" scope="parent" shared="true" type="atLeast" value="3"/>
+                    <condition childId="6abc-d2e3-789a-2564" childName="Spell - Faction" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="2"/>
+                    <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -2311,7 +2311,7 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
           <modifiers>
             <modifier field="b888-e3bd-8798-6364" type="set" value="10">
               <conditions>
-                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" scope="parent" shared="true" type="atLeast" value="3"/>
+                <condition childId="1d27-4644-eec1-0394" childName="Spell - Basic" field="selections" includeChildSelections="true" scope="parent" shared="true" type="atLeast" value="3"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -2471,6 +2471,9 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
       <entryLinks>
         <entryLink name="Chain Lightning" id="5ab0-eea8-d502-fea9" hidden="false" import="true" targetId="3c3a-f11b-6b5c-6355" type="selectionEntry"/>
         <entryLink name="Dazzle" id="9e9d-35ed-3fb0-cdcc" hidden="false" import="true" targetId="c2b8-c293-d9ce-92da" type="selectionEntry">
+          <categoryLinks>
+            <categoryLink name="Spell - Basic" id="98a1-1839-4803-7531" hidden="false" primary="false" targetId="1d27-4644-eec1-0394"/>
+          </categoryLinks>
           <costs>
             <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
           </costs>
