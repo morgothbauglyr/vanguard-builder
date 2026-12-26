@@ -20,6 +20,7 @@
     <entryLink name="Ax" id="faf6-81df-a114-0e67" collective="false" hidden="false" targetId="096a-3465-bd6d-2ff7" type="selectionEntry"/>
     <entryLink name="Orclings" id="1594-3f43-95ce-4dce" collective="false" hidden="false" targetId="a49b-da25-eabc-7ce4" type="selectionEntry"/>
     <entryLink name="Troll" id="033b-5497-2efc-009a" hidden="false" import="true" targetId="ec50-2bdc-3864-2472" type="selectionEntry"/>
+    <entryLink name="Faction Abilities" id="96ea-f084-7b34-0cd2" hidden="false" import="true" targetId="0033-7107-c974-ead6" type="selectionEntry"/>
   </entryLinks>
   <sharedProfiles>
     <profile name="GREEN TIDE" id="d768-1d48-c98d-0232" hidden="false" typeId="39ba-3647-6510-7709" typeName="Ability">

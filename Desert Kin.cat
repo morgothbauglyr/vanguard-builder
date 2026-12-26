@@ -74,7 +74,7 @@
         <characteristic name="Me" typeId="2554-7056-7252-7cb0">4+</characteristic>
         <characteristic name="Ra" typeId="bc43-4f04-cc0b-d5a1">6+</characteristic>
         <characteristic name="Ar" typeId="cbb8-58cf-daa7-a95a">5+</characteristic>
-        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">5+</characteristic>
+        <characteristic name="Ne" typeId="945e-25f3-67f4-228d">4+</characteristic>
         <characteristic name="Wn" typeId="0d6a-358f-3234-b66b">2</characteristic>
         <characteristic name="H" typeId="492c-c3ca-0905-99c9">2</characteristic>
         <characteristic name="Melee" typeId="01d6-153a-0767-f01e">2D8</characteristic>
@@ -345,7 +345,7 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
         <constraint id="552f-ba56-5c6c-57a2" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="13"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="14"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="3621-b68d-fd30-cddb" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
