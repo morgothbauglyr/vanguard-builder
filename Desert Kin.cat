@@ -219,10 +219,10 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
     </profile>
   </sharedProfiles>
   <sharedRules>
-    <rule name="Backstabber" id="fd0e-f471-6396-2193" hidden="false">
+    <rule name="Backstabber" id="fd0e-f471-6396-2193" hidden="false" publicationId="4a94-de20-b936-ea2d">
       <description>While engaged with a target, as long as this model is in the target&apos;s rear arc, the target cannot retaliate.</description>
     </rule>
-    <rule name="Venom Arrows" id="4887-bdc0-0e3b-679e" hidden="false">
+    <rule name="Venom Arrows" id="4887-bdc0-0e3b-679e" hidden="false" publicationId="4a94-de20-b936-ea2d">
       <description>Ranged attacks with this unit&apos;s bow cause Weaken</description>
     </rule>
   </sharedRules>

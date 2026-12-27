@@ -415,7 +415,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
     <rule name="Chilling Presence" id="77cc-7ee8-a477-8446" hidden="false">
       <description>When an enemy model activates within  3&quot; of this model, it must make a Fallback! check, as though its warband were broken, before it makes any actions or uses abilities.</description>
     </rule>
-    <rule name="Uncanny Presence *" id="4e6f-0f4f-b4c5-b9a6" hidden="false">
+    <rule name="Uncanny Presence *" id="4e6f-0f4f-b4c5-b9a6" hidden="false" publicationId="4a94-de20-b936-ea2d">
       <description>Enemy models within 3&quot; of this model reduce their Ne by 1. If an enemy model is in range of multiple sources of this effect, only one is applied.</description>
       <alias>Uncanny Presence</alias>
     </rule>
@@ -1160,7 +1160,12 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="43"/>
       </costs>
       <entryLinks>
-        <entryLink name="Power Dice - (White/Orange)" id="8cd1-30ed-fe52-267f" hidden="false" targetId="6b5f-6c8a-4220-75fc" type="selectionEntry"/>
+        <entryLink name="Power Dice - (White/Orange)" id="8cd1-30ed-fe52-267f" hidden="false" targetId="6b5f-6c8a-4220-75fc" type="selectionEntry">
+          <constraints>
+            <constraint id="21ee-5110-f5e6-a71d-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="21ee-5110-f5e6-a71d-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
         <entryLink name="Items" id="0acf-dc1e-4dbf-5de5" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>

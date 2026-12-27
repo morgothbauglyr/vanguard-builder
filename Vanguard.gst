@@ -2620,7 +2620,7 @@ player.</description>
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
       </costs>
       <infoLinks>
-        <infoLink name="Throwing Knife" id="b2d2-5372-cc0d-056b" hidden="false" targetId="ea2c-5a28-24ea-94a4" type="profile"/>
+        <infoLink name="Throwing Knife *" id="b2d2-5372-cc0d-056b" hidden="false" targetId="ea2c-5a28-24ea-94a4" type="profile"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Rifle" id="bd04-09be-458e-ae12" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
@@ -2638,7 +2638,7 @@ player.</description>
         <infoLink name="Reload" id="05e0-3d08-6188-2291" hidden="false" targetId="607b-a841-9e41-92c0" type="rule"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Phothep&apos;s Ring of Invincibility (Unique)" id="ddf5-9710-ee08-8d4b" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Phothep&apos;s Ring of Invincibility (Unique) *" id="ddf5-9710-ee08-8d4b" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
       <categoryLinks>
         <categoryLink name="Item - Unique" id="a4dd-48f1-30ec-e2b3" hidden="false" primary="false" targetId="af77-71a6-ae26-6c62"/>
         <categoryLink name="Item - Magic" id="f0da-9698-0a96-bba4" hidden="false" primary="true" targetId="f483-9016-24b0-c0d4"/>
@@ -2959,7 +2959,7 @@ player.</description>
         </infoLink>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Jezzail" id="3b86-04d6-c2d7-cf94" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Jezzail" id="3b86-04d6-c2d7-cf94" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
       <constraints>
         <constraint id="6e7c-dec4-3d02-ebeb" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
       </constraints>
@@ -2977,12 +2977,7 @@ player.</description>
         <infoLink name="Reload" id="9113-8c3e-5404-971e" hidden="false" targetId="607b-a841-9e41-92c0" type="rule"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Power Dice - (White/Orange)" id="6b5f-6c8a-4220-75fc" hidden="false" import="true" type="upgrade">
-      <constraints>
-        <constraint id="bc93-d2d8-dfd6-32a3-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
-        <constraint id="bc93-d2d8-dfd6-32a3-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-    </selectionEntry>
+    <selectionEntry name="Power Dice - (White/Orange)" id="6b5f-6c8a-4220-75fc" hidden="false" import="true" type="upgrade"/>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Items" id="c9c8-ac7b-333d-0312" collapsible="true" collective="false" hidden="false" import="true">
