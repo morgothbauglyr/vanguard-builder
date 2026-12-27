@@ -9,9 +9,9 @@
     <entryLink name="City Guard *" id="6d44-8a95-cd1d-2aff" hidden="false" import="true" targetId="92d8-9581-8ff6-2022" type="selectionEntry"/>
     <entryLink name="City Guard Deadeye *" id="5cd3-f636-344e-e975" hidden="false" import="true" targetId="1bd2-835a-f400-f6fe" type="selectionEntry"/>
     <entryLink name="Dunestalker *" id="767c-f971-c017-2d56" hidden="false" import="true" targetId="a08c-8826-cfe9-c062" type="selectionEntry"/>
-    <entryLink name="Hydra" id="04c6-cf78-fae5-02f2" hidden="false" import="true" targetId="f361-7dd7-4e87-dfd5" type="selectionEntry"/>
+    <entryLink name="Hydra *" id="04c6-cf78-fae5-02f2" hidden="false" import="true" targetId="f361-7dd7-4e87-dfd5" type="selectionEntry"/>
     <entryLink name="Master Assassin *" id="4478-407f-9682-a506" hidden="false" import="true" targetId="f6b5-e9fb-d67e-f066" type="selectionEntry"/>
-    <entryLink name="Sand Mage" id="8da6-eca5-ee32-5b33" hidden="false" import="true" targetId="ff54-951b-eb8d-2ff9" type="selectionEntry"/>
+    <entryLink name="Sand Mage *" id="8da6-eca5-ee32-5b33" hidden="false" import="true" targetId="ff54-951b-eb8d-2ff9" type="selectionEntry"/>
     <entryLink name="Desert Sorceress *" id="1a2e-9a57-68d6-11ef" hidden="false" import="true" targetId="bf94-2a0b-7177-98a5" type="selectionEntry"/>
     <entryLink name="Sunblaze Warden *" id="6237-9fc1-92df-1887" hidden="false" import="true" targetId="ac2d-f4a3-c019-6f37" type="selectionEntry"/>
     <entryLink name="Sword Dancer *" id="3b1c-f0c0-a511-5647" hidden="false" import="true" targetId="e257-608c-210d-be9a" type="selectionEntry"/>
@@ -238,7 +238,7 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
         <constraint id="b25d-b190-dd0d-9419" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="17"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="15"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="aaff-d8c9-5e26-1edc" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
@@ -304,7 +304,7 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
         <constraint id="03ae-1a19-4910-1578" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="42"/>
+        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="44"/>
       </costs>
       <entryLinks>
         <entryLink name="Items" id="81f8-5dbe-fd8b-9606" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
