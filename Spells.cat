@@ -2180,7 +2180,7 @@ The Power spent on n can be 0 and cannot be higher than 2.</characteristic>
         <infoLink name="Earthquake" id="9c7e-2b3a-1332-6ce7" hidden="false" targetId="8c67-3dc8-036f-ea6f" type="profile"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Life Drain" id="fba5-567c-c175-bacb" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Life Drain *" id="fba5-567c-c175-bacb" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
       <categoryLinks>
         <categoryLink name="Spell" id="f325-86de-56dd-29c9" hidden="false" primary="true" targetId="4e84-0897-bccf-7442"/>
         <categoryLink name="Spell - Faction" id="a79f-98fb-f514-5793" hidden="false" primary="false" targetId="6abc-d2e3-789a-2564"/>

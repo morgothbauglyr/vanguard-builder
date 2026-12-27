@@ -447,6 +447,7 @@
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="38"/>
       </costs>
       <entryLinks>
+        <entryLink name="Void Blaster" id="ddfc-493b-6e46-0c9d" hidden="false" publicationId="4a94-de20-b936-ea2d" targetId="1179-9684-cc81-dd35" type="selectionEntry"/>
         <entryLink name="Items" id="d647-8957-266e-16e9" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
@@ -462,23 +463,6 @@
           </repeats>
         </modifier>
       </modifiers>
-      <selectionEntries>
-        <selectionEntry name="Void Blaster" id="1179-9684-cc81-dd35" hidden="false" import="true" type="upgrade">
-          <constraints>
-            <constraint id="432c-12d2-194c-f708-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
-            <constraint id="432c-12d2-194c-f708-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <profiles>
-            <profile name="Void Blaster" id="739f-81d8-3beb-eb80" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
-              <characteristics>
-                <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">9&quot;</characteristic>
-                <characteristic name="Dice" typeId="2088-497d-b499-8476"/>
-                <characteristic name="Rules" typeId="b478-b971-cc61-444f"/>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-      </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Shadowhound" id="84d0-e79f-f11f-677e" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -851,7 +835,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Fiend" id="5724-87d4-671d-36a0" hidden="false" import="true" type="model">
+    <selectionEntry name="Fiend *" id="5724-87d4-671d-36a0" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Large" id="6da3-db54-7213-47b2" hidden="false" primary="true" targetId="5386-cda4-ccc0-f38d"/>
         <categoryLink name="Nightstalker" id="a4e9-9648-d1e9-e674" hidden="false" primary="false" targetId="4100-0b22-ed1d-21f6"/>
@@ -955,6 +939,21 @@
         <infoLink name="Pathfinder" id="4eff-1767-c04e-4ccd" hidden="false" targetId="d784-105b-8a37-5071" type="rule"/>
         <infoLink name="LIFELEECH" id="dfe9-6cbe-84c2-2d37" hidden="false" targetId="7dfb-f62b-52e8-1eb1" type="profile"/>
       </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Void Blaster" id="1179-9684-cc81-dd35" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="432c-12d2-194c-f708-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="432c-12d2-194c-f708-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <profiles>
+        <profile name="Void Blaster" id="739f-81d8-3beb-eb80" hidden="false" typeId="3cda-8938-b7d6-58ab" typeName="Attack - Ranged">
+          <characteristics>
+            <characteristic name="Range" typeId="41f5-319f-6ccd-eaec">9&quot;</characteristic>
+            <characteristic name="Dice" typeId="2088-497d-b499-8476"/>
+            <characteristic name="Rules" typeId="b478-b971-cc61-444f"/>
+          </characteristics>
+        </profile>
+      </profiles>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

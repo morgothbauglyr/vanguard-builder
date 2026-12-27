@@ -1105,7 +1105,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         <infoLink name="Terror Shriek" id="2659-3d13-5dd3-6f60" hidden="false" targetId="d28b-92e0-5932-52e2" type="profile"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Ghast *" id="d298-3552-1509-f39c" hidden="false" import="true" type="model">
+    <selectionEntry name="Ghast *" id="d298-3552-1509-f39c" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Grunt" id="72d0-6dd9-c942-6c14" hidden="false" primary="true" targetId="acf5-674c-f31b-80a2"/>
         <categoryLink name="Troop" id="cab0-00e7-ff93-2ec0" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
@@ -1149,7 +1149,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Wraithlord *" id="a999-a1ea-6960-ac9c" hidden="false" import="true" type="model">
+    <selectionEntry name="Wraithlord *" id="a999-a1ea-6960-ac9c" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Command" id="938a-3743-f79a-a4dd" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
         <categoryLink name="Undead" id="6d09-e4e7-13c1-9315" hidden="false" primary="false" targetId="c2fc-83d5-89a9-568a"/>
@@ -1160,6 +1160,7 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="43"/>
       </costs>
       <entryLinks>
+        <entryLink name="Power Dice - (White/Orange)" id="8cd1-30ed-fe52-267f" hidden="false" targetId="6b5f-6c8a-4220-75fc" type="selectionEntry"/>
         <entryLink name="Items" id="0acf-dc1e-4dbf-5de5" collective="false" hidden="false" import="true" targetId="c9c8-ac7b-333d-0312" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
@@ -1187,14 +1188,6 @@ Once the warband is broken however, all UNDEAD models that are reduced to zero (
           </characteristics>
         </profile>
       </profiles>
-      <selectionEntries>
-        <selectionEntry name="Power Dice - (White/Orange)" id="6b5f-6c8a-4220-75fc" hidden="false" import="true" type="upgrade">
-          <constraints>
-            <constraint id="bc93-d2d8-dfd6-32a3-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
-            <constraint id="bc93-d2d8-dfd6-32a3-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-        </selectionEntry>
-      </selectionEntries>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

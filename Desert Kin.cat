@@ -293,7 +293,7 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Guard Chief *" id="56ec-9547-be24-3c7b" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
+    <selectionEntry name="Guard Chief *" id="56ec-9547-be24-3c7b" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Command" id="958c-066f-df79-7497" hidden="false" primary="true" targetId="8fce-4123-76c7-3f6f"/>
         <categoryLink name="Has Crushing Strength" id="f6a8-edad-aab9-86ba" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>
@@ -333,7 +333,7 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Sunblaze Warden *" id="ac2d-f4a3-c019-6f37" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
+    <selectionEntry name="Sunblaze Warden *" id="ac2d-f4a3-c019-6f37" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Warrior" id="a681-489f-2b2c-13b3" hidden="false" primary="true" targetId="29ef-0bb1-9ab6-8e5c"/>
         <categoryLink name="Troop" id="b93c-e44b-782c-7804" hidden="false" primary="false" targetId="681e-00ba-4082-fb91"/>
@@ -529,7 +529,7 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Sand Mage" id="ff54-951b-eb8d-2ff9" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="model">
+    <selectionEntry name="Sand Mage *" id="ff54-951b-eb8d-2ff9" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Spellcaster" id="ab8b-815b-02b5-c2f1" hidden="false" primary="true" targetId="e745-e5aa-ccb6-cecb"/>
         <categoryLink name="Elf" id="8002-e439-f8df-130f" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
@@ -598,7 +598,7 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Nightshroud Assassin *" id="2540-bce5-6563-1689" hidden="false" import="true" type="model">
+    <selectionEntry name="Nightshroud Assassin *" id="2540-bce5-6563-1689" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Elf" id="8f73-5100-84c9-ade0" hidden="false" primary="false" targetId="c28f-4b04-8d39-6762"/>
         <categoryLink name="Model" id="959a-812b-a217-45bc" hidden="false" primary="false" targetId="957c-0d8a-3170-73d3"/>
@@ -628,7 +628,7 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Faction Abilities" id="5986-3a0d-6fa6-de94" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Faction Abilities" id="5986-3a0d-6fa6-de94" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
       <categoryLinks>
         <categoryLink name="Faction Ability" id="eb57-7710-8951-21d8" hidden="false" primary="true" targetId="b736-f2bd-d93d-6b4d"/>
       </categoryLinks>
@@ -640,7 +640,7 @@ If the model initiated the Fight, only one enemy model may Retaliate (enemy play
         <infoLink name="SWIFT ADVANCE" id="6076-97ed-14a1-8956" hidden="false" targetId="b002-b4d9-33cd-19db" type="profile"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Hydra" id="f361-7dd7-4e87-dfd5" hidden="false" import="true" type="model">
+    <selectionEntry name="Hydra *" id="f361-7dd7-4e87-dfd5" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Beast" id="f23c-6270-0108-d056" hidden="false" primary="false" targetId="46ca-5ca3-a00c-938e"/>
         <categoryLink name="Has Crushing Strength" id="3f1f-d5dc-2e15-a3d0" hidden="false" primary="false" targetId="c023-9db1-28d3-470e"/>

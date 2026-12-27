@@ -388,9 +388,6 @@
       <costs>
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="35"/>
       </costs>
-      <entryLinks>
-        <entryLink name="Rule Check - Allows 1 more Large then Normal" id="33bd-7a35-ad7a-758f" collective="false" hidden="false" import="true" targetId="36af-b45d-473d-d895" type="selectionEntry"/>
-      </entryLinks>
       <infoLinks>
         <infoLink name="Frostfang Cavalry" id="4c3f-4021-bc03-a6a3" hidden="false" targetId="296b-68f8-88d8-9be5" type="profile"/>
         <infoLink name="Bloodlust" id="7ebe-3db7-e61f-af17" hidden="false" targetId="4298-bc07-8bde-44db" type="rule"/>

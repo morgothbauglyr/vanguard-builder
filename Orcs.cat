@@ -540,7 +540,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Godcaller" id="0903-ea2d-0037-4ddf" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Godcaller *" id="0903-ea2d-0037-4ddf" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Spellcaster" id="d8ea-dcf6-33c8-b7d0" hidden="false" primary="false" targetId="e745-e5aa-ccb6-cecb"/>
         <categoryLink name="Orc" id="834e-d17e-0939-bb84" hidden="false" primary="false" targetId="9f27-f0c3-8d43-5d51"/>

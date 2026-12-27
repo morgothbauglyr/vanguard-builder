@@ -1797,34 +1797,6 @@ player.</description>
         <infoLink name="Deadly *" id="c34e-9101-c12f-11f7" hidden="false" targetId="1ecc-286f-cb53-764b" type="rule"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Rule Check - Is Faction Spell" id="8264-6e8e-3e44-c2c9" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
-      <constraints>
-        <constraint id="799a-8bc3-9a31-8326" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
-        <constraint id="4ea0-9163-ca82-f346" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <rules>
-        <rule name="Rule Check - Is Faction Spell" id="ebd6-a925-b0f1-244e" hidden="true">
-          <description>Indicates that the given spell is a faction specific spell</description>
-        </rule>
-      </rules>
-    </selectionEntry>
-    <selectionEntry name="Rule Check - Allows 1 more Large then Normal" id="36af-b45d-473d-d895" collective="false" hidden="false" import="true" type="upgrade">
-      <constraints>
-        <constraint id="4fef-b70e-c24e-786f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
-        <constraint id="faf7-4a4a-fcf9-391b" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
-      </constraints>
-      <costs>
-        <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
-      </costs>
-      <rules>
-        <rule name="Rule Check - Allows 1 more Large then Normal" id="e036-4e93-c458-b7dd" hidden="true" publicationId="37f5-f8f9-pubN68000">
-          <description>Checks the rule that some war bands are allowed to take 1 more Large model</description>
-        </rule>
-      </rules>
-    </selectionEntry>
     <selectionEntry name="Spear (Common)" id="7da7-23d4-56b5-549d" collective="false" displayGroup="Items" hidden="false" import="true" page="120" publicationId="37f5-f8f9-pubN68000" type="upgrade">
       <categoryLinks>
         <categoryLink name="Item - Melee" id="f4c6-4335-bdc8-5300" hidden="false" primary="true" targetId="939e-8f40-e91b-75c9"/>
@@ -2643,12 +2615,12 @@ player.</description>
         <infoLink name="Riposting Rapier" id="1d2b-8a3e-caa4-dac7" hidden="false" targetId="cfeb-8928-25a8-7f77" type="profile"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Throwing Knife" id="73a7-6dbd-4dfa-a544" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Throwing Knife *" id="73a7-6dbd-4dfa-a544" collective="false" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
       <costs>
         <cost name=" Points" typeId="b888-e3bd-8798-6364" value="0"/>
       </costs>
       <infoLinks>
-        <infoLink name="Throwing Knife *" id="b2d2-5372-cc0d-056b" hidden="false" targetId="ea2c-5a28-24ea-94a4" type="profile"/>
+        <infoLink name="Throwing Knife" id="b2d2-5372-cc0d-056b" hidden="false" targetId="ea2c-5a28-24ea-94a4" type="profile"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Rifle" id="bd04-09be-458e-ae12" collective="false" hidden="false" import="true" publicationId="a3d2-75b6-8c4e-cbde" type="upgrade">
@@ -3004,6 +2976,12 @@ player.</description>
         </infoLink>
         <infoLink name="Reload" id="9113-8c3e-5404-971e" hidden="false" targetId="607b-a841-9e41-92c0" type="rule"/>
       </infoLinks>
+    </selectionEntry>
+    <selectionEntry name="Power Dice - (White/Orange)" id="6b5f-6c8a-4220-75fc" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="bc93-d2d8-dfd6-32a3-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="bc93-d2d8-dfd6-32a3-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>

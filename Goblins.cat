@@ -537,7 +537,7 @@ Additionally rolls of 7 and 8 count as exploding dice.</characteristic>
         <infoLink name="Vicious Swipe" id="84df-8e95-7360-e0c9" hidden="false" targetId="6b03-4684-97f3-c6a9" type="rule"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Web Spinner" id="a2e3-f653-62a8-66b3" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Web Spinner" id="a2e3-f653-62a8-66b3" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
       <constraints>
         <constraint id="4158-76ea-485a-7843-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
         <constraint id="4158-76ea-485a-7843-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>

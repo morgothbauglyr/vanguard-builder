@@ -808,7 +808,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Light Cavalrist *" id="0681-62da-ea91-9bfe" hidden="false" import="true" type="model">
+    <selectionEntry name="Light Cavalrist *" id="0681-62da-ea91-9bfe" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Cavalry" id="50db-aa4a-411a-c48b" hidden="false" primary="false" targetId="f0be-5450-0ab7-43f6"/>
         <categoryLink name="Human" id="33ef-1659-3a8e-2e49" hidden="false" primary="false" targetId="b96e-aef3-406c-e708"/>
@@ -930,7 +930,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Priest *" id="eec4-9d3b-8184-2521" hidden="false" import="true" type="model">
+    <selectionEntry name="Priest *" id="eec4-9d3b-8184-2521" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="model">
       <categoryLinks>
         <categoryLink name="Support" id="9dfc-750c-628f-6f25" hidden="false" primary="true" targetId="c194-28e4-665e-319c"/>
         <categoryLink name="Human" id="b7ec-dbf5-1360-770b" hidden="false" primary="false" targetId="b96e-aef3-406c-e708"/>
@@ -1008,7 +1008,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ballista Shot" id="217c-ed8e-128d-75a6" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Ballista Shot" id="217c-ed8e-128d-75a6" hidden="false" import="true" publicationId="4a94-de20-b936-ea2d" type="upgrade">
       <constraints>
         <constraint id="d598-76fc-7f0e-0378-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
         <constraint id="d598-76fc-7f0e-0378-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>

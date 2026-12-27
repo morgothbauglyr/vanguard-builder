@@ -432,7 +432,7 @@ A Nest Entrance can be destroyed - an enemy model must be in base contact with t
             </modifier>
             <modifier field="4003-43a5-dfc9-e982" type="decrement" value="1">
               <repeats>
-                <repeat childId="8264-6e8e-3e44-c2c9" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="093c-b3b3-10ad-f359" shared="true" value="1"/>
+                <repeat childId="b60f-43ba-f438-a55f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="093c-b3b3-10ad-f359" shared="true" value="1"/>
               </repeats>
             </modifier>
           </modifiers>
